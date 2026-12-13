@@ -8,17 +8,19 @@
   "from": 1992,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "jp-1992-142256",
    "year": 1992,
    "era": "pioneers",
    "title": {
-    "en": "IIJ, Japan's first commercial ISP"
+    "en": "IIJ, Japan's first commercial ISP",
+    "ru": "IIJ — первый коммерческий провайдер Японии"
    },
    "blurb": {
-    "en": "In December 1992 Jun Murai and partners found Internet Initiative Japan, the country's first commercial internet provider for companies."
+    "en": "In December 1992 Jun Murai and partners found Internet Initiative Japan, the country's first commercial internet provider for companies.",
+    "ru": "В декабре 1992 года Дзюн Мураи с партнёрами основал Internet Initiative Japan — первого в стране коммерческого интернет-провайдера для компаний."
    },
    "tags": [
     "hardware",
@@ -33,10 +35,12 @@
    "year": 1995,
    "era": "pioneers",
    "title": {
-    "en": "Windows 95 internet boom"
+    "en": "Windows 95 internet boom",
+    "ru": "Бум интернета после Windows 95"
    },
    "blurb": {
-    "en": "Windows 95 arrives in Japan in late 1995 and, with cheap dial-up, turns the internet from a university tool into a mass consumer habit."
+    "en": "Windows 95 arrives in Japan in late 1995 and, with cheap dial-up, turns the internet from a university tool into a mass consumer habit.",
+    "ru": "Windows 95 пришла в Японию в конце 1995 года и вместе с дешёвым dial-up превратила интернет из университетского инструмента в массовую привычку."
    },
    "tags": [
     "hardware",
@@ -51,10 +55,12 @@
    "year": 1996,
    "era": "pioneers",
    "title": {
-    "en": "Yahoo! Japan opens"
+    "en": "Yahoo! Japan opens",
+    "ru": "Открывается Yahoo! Japan"
    },
    "blurb": {
-    "en": "Yahoo! Japan launches in April 1996 as a joint venture with SoftBank and becomes the country's dominant portal and search entry point."
+    "en": "Yahoo! Japan launches in April 1996 as a joint venture with SoftBank and becomes the country's dominant portal and search entry point.",
+    "ru": "Yahoo! Japan стартовал в апреле 1996 года как совместное предприятие с SoftBank и стал главным порталом и точкой входа в поиск для страны."
    },
    "tags": [
     "search",
@@ -69,10 +75,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "en": "i-mode puts internet on phones"
+    "en": "i-mode puts internet on phones",
+    "ru": "i-mode выводит интернет в телефоны"
    },
    "blurb": {
-    "en": "NTT DoCoMo launches i-mode in February 1999, the world's first mass mobile internet service, reaching 40 million subscribers by 2004."
+    "en": "NTT DoCoMo launches i-mode in February 1999, the world's first mass mobile internet service, reaching 40 million subscribers by 2004.",
+    "ru": "NTT DoCoMo запустила i-mode в феврале 1999 года — первый в мире массовый мобильный интернет; к 2004 году 40 млн подписчиков."
    },
    "tags": [
     "mobile",
@@ -87,10 +95,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "en": "2channel opens"
+    "en": "2channel opens",
+    "ru": "Открывается 2channel"
    },
    "blurb": {
-    "en": "Hiroyuki Nishimura starts 2channel in 1999; the anonymous textboard creates Japanese net culture and the raw material of its memes."
+    "en": "Hiroyuki Nishimura starts 2channel in 1999; the anonymous textboard creates Japanese net culture and the raw material of its memes.",
+    "ru": "Хироюки Нисимура запустил 2channel в 1999 году: анонимный текстовый форум создал японскую сетевую культуру и сырьё для её мемов."
    },
    "tags": [
     "memes",
@@ -105,10 +115,12 @@
    "year": 2001,
    "era": "dial-up",
    "title": {
-    "en": "Yahoo! BB price war"
+    "en": "Yahoo! BB price war",
+    "ru": "Ценовая война Yahoo! BB"
    },
    "blurb": {
-    "en": "SoftBank launches Yahoo! BB ADSL in 2001 at a third of the going price, sparking a price war that made Japan one of the world's fastest nations."
+    "en": "SoftBank launches Yahoo! BB ADSL in 2001 at a third of the going price, sparking a price war that made Japan one of the world's fastest nations.",
+    "ru": "В 2001 году SoftBank выпустил ADSL Yahoo! BB по трети обычной цены — ценовая война сделала Японию одной из самых быстрых стран мира."
    },
    "tags": [
     "hardware",
@@ -123,10 +135,12 @@
    "year": 2004,
    "era": "forums",
    "title": {
-    "en": "mixi social network"
+    "en": "mixi social network",
+    "ru": "Соцсеть mixi"
    },
    "blurb": {
-    "en": "mixi launches in 2004 as an invite-only social network and grows past 20 million users, Japan's first mainstream SNS."
+    "en": "mixi launches in 2004 as an invite-only social network and grows past 20 million users, Japan's first mainstream SNS.",
+    "ru": "mixi появилась в 2004 году как соцсеть по приглашениям и перевалила за 20 млн пользователей — первая массовая SNS Японии."
    },
    "tags": [
     "social",
@@ -141,10 +155,12 @@
    "year": 2006,
    "era": "forums",
    "title": {
-    "en": "Niconico video"
+    "en": "Niconico video",
+    "ru": "Видео Niconico"
    },
    "blurb": {
-    "en": "Niconico Douga starts in December 2006 with comments scrolling over the video, inventing the danmaku format later copied worldwide."
+    "en": "Niconico Douga starts in December 2006 with comments scrolling over the video, inventing the danmaku format later copied worldwide.",
+    "ru": "Niconico Douga стартовал в декабре 2006 года с комментариями, ползущими поверх видео, и изобрёл формат данмаку, который потом копировали во всём мире."
    },
    "tags": [
     "video",
@@ -159,10 +175,12 @@
    "year": 2008,
    "era": "forums",
    "title": {
-    "en": "iPhone arrives in Japan"
+    "en": "iPhone arrives in Japan",
+    "ru": "iPhone приходит в Японию"
    },
    "blurb": {
-    "en": "SoftBank brings the iPhone 3G to Japan in July 2008, and app culture finally cracks a market built on carrier portals."
+    "en": "SoftBank brings the iPhone 3G to Japan in July 2008, and app culture finally cracks a market built on carrier portals.",
+    "ru": "SoftBank привёз iPhone 3G в Японию в июле 2008 года, и культура приложений наконец пробила рынок, построенный на порталах операторов."
    },
    "tags": [
     "mobile",
@@ -177,10 +195,12 @@
    "year": 2011,
    "era": "social",
    "title": {
-    "en": "LINE messenger"
+    "en": "LINE messenger",
+    "ru": "Мессенджер LINE"
    },
    "blurb": {
-    "en": "After the 2011 earthquake NHN Japan ships LINE in June 2011; stickers and free calls make it the country's default messenger."
+    "en": "After the 2011 earthquake NHN Japan ships LINE in June 2011; stickers and free calls make it the country's default messenger.",
+    "ru": "После землетрясения 2011 года NHN Japan выпустила LINE в июне 2011-го; стикеры и бесплатные звонки сделали его мессенджером по умолчанию."
    },
    "tags": [
     "messengers",
@@ -195,10 +215,12 @@
    "year": 2012,
    "era": "social",
    "title": {
-    "en": "Japan criminalises illegal downloading"
+    "en": "Japan criminalises illegal downloading",
+    "ru": "Япония вводит уголовную ответственность за скачивание"
    },
    "blurb": {
-    "en": "The Diet added prison terms of up to two years for knowingly downloading pirated music and video, a rule critics said could criminalise ordinary viewers."
+    "en": "The Diet added prison terms of up to two years for knowingly downloading pirated music and video, a rule critics said could criminalise ordinary viewers.",
+    "ru": "Парламент добавил до двух лет тюрьмы за сознательное скачивание пиратской музыки и видео — критики говорили, что так посадят обычных зрителей."
    },
    "tags": [
     "piracy",
@@ -213,10 +235,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "en": "Pokémon GO turns Japan's streets into a game board"
+    "en": "Pokémon GO turns Japan's streets into a game board",
+    "ru": "Pokémon GO превращает улицы в игровое поле"
    },
    "blurb": {
-    "en": "Released in Japan on 22 July 2016, the AR game sent millions walking into parks and stations and became the country's defining mobile-meme moment of the decade."
+    "en": "Released in Japan on 22 July 2016, the AR game sent millions walking into parks and stations and became the country's defining mobile-meme moment of the decade.",
+    "ru": "Вышедшая в Японии 22 июля 2016 года AR-игра вывела миллионы людей в парки и на станции и стала главным мобильным мемом десятилетия."
    },
    "tags": [
     "games",
@@ -232,10 +256,12 @@
    "year": 2018,
    "era": "mobile",
    "title": {
-    "en": "PayPay brings QR payments to Japan"
+    "en": "PayPay brings QR payments to Japan",
+    "ru": "PayPay приносит QR-платежи в Японию"
    },
    "blurb": {
-    "en": "SoftBank and Yahoo Japan's joint venture put barcode payments in Japanese shops, then fuelled a cashback war that pushed a cash-loving country onto apps."
+    "en": "SoftBank and Yahoo Japan's joint venture put barcode payments in Japanese shops, then fuelled a cashback war that pushed a cash-loving country onto apps.",
+    "ru": "Совместное предприятие SoftBank и Yahoo Japan внедрило оплату по штрихкоду в японских магазинах, а затем кэшбэк-война вытащила страну из наличных."
    },
    "tags": [
     "payments",
@@ -250,10 +276,12 @@
    "year": 2019,
    "era": "mobile",
    "title": {
-    "en": "Z Holdings and LINE merge"
+    "en": "Z Holdings and LINE merge",
+    "ru": "Z Holdings и LINE объединяются"
    },
    "blurb": {
-    "en": "Yahoo Japan's parent and LINE agree in November 2019 to merge, creating one Japanese platform with search, payments and chat."
+    "en": "Yahoo Japan's parent and LINE agree in November 2019 to merge, creating one Japanese platform with search, payments and chat.",
+    "ru": "В ноябре 2019 года материнская компания Yahoo Japan и LINE договорились о слиянии, создав японскую платформу с поиском, платежами и чатом."
    },
    "tags": [
     "social",
@@ -268,10 +296,12 @@
    "year": 2020,
    "era": "mobile",
    "title": {
-    "en": "5G commercial launch"
+    "en": "5G commercial launch",
+    "ru": "Коммерческий запуск 5G"
    },
    "blurb": {
-    "en": "Japanese carriers launch 5G commercially in March 2020, after the government pressed operators to cut prices and speed up coverage."
+    "en": "Japanese carriers launch 5G commercially in March 2020, after the government pressed operators to cut prices and speed up coverage.",
+    "ru": "Японские операторы запустили 5G в марте 2020 года после того, как правительство потребовало снизить цены и ускорить покрытие."
    },
    "tags": [
     "mobile",
@@ -286,10 +316,12 @@
    "year": 2021,
    "era": "mobile",
    "title": {
-    "en": "Digital Agency created"
+    "en": "Digital Agency created",
+    "ru": "Создано Цифровое агентство"
    },
    "blurb": {
-    "en": "Japan launches its Digital Agency in September 2021 to fix fragmented government IT, after slow COVID systems exposed the problem."
+    "en": "Japan launches its Digital Agency in September 2021 to fix fragmented government IT, after slow COVID systems exposed the problem.",
+    "ru": "В сентябре 2021 года Япония создала Цифровое агентство, чтобы починить раздробленный ИТ государственных органов после провалов ковидных сервисов."
    },
    "tags": [
     "regulation",
@@ -304,10 +336,12 @@
    "year": 2023,
    "era": "ai",
    "title": {
-    "en": "Japan launches the Hiroshima AI Process"
+    "en": "Japan launches the Hiroshima AI Process",
+    "ru": "Япония запускает Хиросимский процесс по ИИ"
    },
    "blurb": {
-    "en": "Under its G7 presidency Japan drove the Hiroshima AI Process, which produced the first international code of conduct for advanced AI developers, backed by all G7 leaders."
+    "en": "Under its G7 presidency Japan drove the Hiroshima AI Process, which produced the first international code of conduct for advanced AI developers, backed by all G7 leaders.",
+    "ru": "В председательство в G7 Япония продвинула Хиросимский процесс по ИИ, давший первый международный кодекс поведения для разработчиков передовых моделей."
    },
    "tags": [
     "ai",
@@ -322,10 +356,12 @@
    "year": 2024,
    "era": "ai",
    "title": {
-    "en": "Sakana AI raises $200M, Japan's AI unicorn"
+    "en": "Sakana AI raises $200M, Japan's AI unicorn",
+    "ru": "Sakana AI — японский ИИ-«единорог»"
    },
    "blurb": {
-    "en": "Tokyo-based Sakana AI, founded by former Google researchers, raised about $200 million with NVIDIA among investors, becoming one of Japan's first AI unicorns."
+    "en": "Tokyo-based Sakana AI, founded by former Google researchers, raised about $200 million with NVIDIA among investors, becoming one of Japan's first AI unicorns.",
+    "ru": "Токийская Sakana AI, основанная выходцами из Google, привлекла около 200 млн долларов при участии NVIDIA и стала одним из первых японских ИИ-единорогов."
    },
    "tags": [
     "ai",

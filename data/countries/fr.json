@@ -8,17 +8,19 @@
   "from": 1988,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "fr-1988-ce4cd4",
    "year": 1988,
    "era": "pioneers",
    "title": {
-    "en": "France joins NSFNET by satellite"
+    "en": "France joins NSFNET by satellite",
+    "ru": "Франция подключается к NSFNET через спутник"
    },
    "blurb": {
-    "en": "On 8 August 1988 INRIA links Sophia-Antipolis to the NSFNET over a leased satellite line — the first international connection to the US research net."
+    "en": "On 8 August 1988 INRIA links Sophia-Antipolis to the NSFNET over a leased satellite line — the first international connection to the US research net.",
+    "ru": "8 августа 1988 года INRIA связала Софию-Антиполис с NSFNET по арендованному спутниковому каналу — первое международное подключение к исследовательской сети США."
    },
    "tags": [
     "hardware",
@@ -33,10 +35,12 @@
    "year": 1992,
    "era": "pioneers",
    "title": {
-    "en": "Public internet access begins"
+    "en": "Public internet access begins",
+    "ru": "Начинается публичный доступ в интернет"
    },
    "blurb": {
-    "en": "In 1992 French Data Network and Altern let ordinary users dial into the internet for email and Usenet, years before the web reached France."
+    "en": "In 1992 French Data Network and Altern let ordinary users dial into the internet for email and Usenet, years before the web reached France.",
+    "ru": "В 1992 году French Data Network и Altern дали обычным людям dial-up доступ к интернету — почта и Usenet за годы до того, как веб дошёл до Франции."
    },
    "tags": [
     "messengers",
@@ -51,10 +55,12 @@
    "year": 1994,
    "era": "pioneers",
    "title": {
-    "en": "First commercial ISPs open"
+    "en": "First commercial ISPs open",
+    "ru": "Открываются первые коммерческие провайдеры"
    },
    "blurb": {
-    "en": "WorldNet opens in February 1994 and FranceNet in June, the first French providers selling internet access to the general public."
+    "en": "WorldNet opens in February 1994 and FranceNet in June, the first French providers selling internet access to the general public.",
+    "ru": "WorldNet открылся в феврале 1994 года, FranceNet — в июне: первые французские провайдеры, продававшие доступ в интернет всем желающим."
    },
    "tags": [
     "hardware",
@@ -69,10 +75,12 @@
    "year": 1996,
    "era": "pioneers",
    "title": {
-    "en": "France Télécom launches Wanadoo"
+    "en": "France Télécom launches Wanadoo",
+    "ru": "France Télécom запускает Wanadoo"
    },
    "blurb": {
-    "en": "The state telco split its internet access business into a new company, betting French households would pay monthly for dial-up — the brand later renamed Orange."
+    "en": "The state telco split its internet access business into a new company, betting French households would pay monthly for dial-up — the brand later renamed Orange.",
+    "ru": "Гостелеком вынес интернет-доступ в отдельную компанию, поставив на то, что французы будут платить за dial-up помесячно. Позже бренд стал Orange."
    },
    "tags": [
     "social",
@@ -87,10 +95,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "en": "Free launches unmetered dial-up"
+    "en": "Free launches unmetered dial-up",
+    "ru": "Free отменяет повремённую оплату"
    },
    "blurb": {
-    "en": "Xavier Niel's Free offered dial-up with no subscription and no time limit, sparking a price war that made France one of Europe's biggest dial-up markets."
+    "en": "Xavier Niel's Free offered dial-up with no subscription and no time limit, sparking a price war that made France one of Europe's biggest dial-up markets.",
+    "ru": "Free Ксавье Ниэля предложил dial-up без абонплаты и лимита времени — началась ценовая война, сделавшая Францию одним из крупнейших рынков dial-up в Европе."
    },
    "tags": [
     "social",
@@ -105,10 +115,12 @@
    "year": 2002,
    "era": "dial-up",
    "title": {
-    "en": "Freebox invents triple play"
+    "en": "Freebox invents triple play",
+    "ru": "Freebox изобретает triple play"
    },
    "blurb": {
-    "en": "Free ships the Freebox in 2002, bundling broadband, VoIP calls and TV for one price and forcing every French ISP to copy the triple-play model."
+    "en": "Free ships the Freebox in 2002, bundling broadband, VoIP calls and TV for one price and forcing every French ISP to copy the triple-play model.",
+    "ru": "В 2002 году Free выпускает Freebox: интернет, звонки по VoIP и телевидение за одну цену. Вслед за ним triple play пришлось копировать всем провайдерам."
    },
    "tags": [
     "hardware",
@@ -123,10 +135,12 @@
    "year": 2005,
    "era": "forums",
    "title": {
-    "en": "Dailymotion launches"
+    "en": "Dailymotion launches",
+    "ru": "Запуск Dailymotion"
    },
    "blurb": {
-    "en": "Dailymotion goes live in March 2005 as a French answer to YouTube and grows into one of the largest video sites in Europe."
+    "en": "Dailymotion goes live in March 2005 as a French answer to YouTube and grows into one of the largest video sites in Europe.",
+    "ru": "Dailymotion вышел в марте 2005 года как французский ответ YouTube и вырос в один из крупнейших видеосайтов Европы."
    },
    "tags": [
     "video",
@@ -141,10 +155,12 @@
    "year": 2009,
    "era": "forums",
    "title": {
-    "en": "Hadopi anti-piracy law"
+    "en": "Hadopi anti-piracy law",
+    "ru": "Закон Hadopi против пиратства"
    },
    "blurb": {
-    "en": "In 2009 France passes Hadopi, cutting internet access for repeat file-sharers after warnings — the strictest graduated-response law in Europe."
+    "en": "In 2009 France passes Hadopi, cutting internet access for repeat file-sharers after warnings — the strictest graduated-response law in Europe.",
+    "ru": "В 2009 году Франция приняла Hadopi: злостным файлообменщикам после предупреждений отключали интернет. Самая строгая такая норма в Европе."
    },
    "tags": [
     "piracy",
@@ -159,10 +175,12 @@
    "year": 2012,
    "era": "social",
    "title": {
-    "en": "France switches off the Minitel"
+    "en": "France switches off the Minitel",
+    "ru": "Франция отключает Minitel"
    },
    "blurb": {
-    "en": "France Télécom shut the Minitel after 30 years; at its peak 20 million people a day used the beige terminal that taught France to bank, shop and chat online."
+    "en": "France Télécom shut the Minitel after 30 years; at its peak 20 million people a day used the beige terminal that taught France to bank, shop and chat online.",
+    "ru": "France Télécom закрыла Minitel через 30 лет. В пик им ежедневно пользовались 20 млн человек: бежевый терминал научил Францию банкингу, покупкам и чатам."
    },
    "tags": [
     "culture",
@@ -177,10 +195,12 @@
    "year": 2015,
    "era": "social",
    "title": {
-    "en": "Loi renseignement"
+    "en": "Loi renseignement",
+    "ru": "Закон о разведке"
    },
    "blurb": {
-    "en": "The 2015 intelligence law legalises bulk collection of connection metadata and lets the prime minister authorise taps without a judge."
+    "en": "The 2015 intelligence law legalises bulk collection of connection metadata and lets the prime minister authorise taps without a judge.",
+    "ru": "Закон 2015 года разрешил массовый сбор метаданных о подключениях и позволил премьер-министру санкционировать прослушку без суда."
    },
    "tags": [
     "regulation",
@@ -195,10 +215,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "en": "Loi République numérique"
+    "en": "Loi République numérique",
+    "ru": "Закон «Цифровая республика»"
    },
    "blurb": {
-    "en": "The 2016 digital republic law opens public data, writes net neutrality into statute and adds a right to control your accounts after death."
+    "en": "The 2016 digital republic law opens public data, writes net neutrality into statute and adds a right to control your accounts after death.",
+    "ru": "Закон 2016 года открыл госданные, закрепил сетевой нейтралитет в законе и дал право распоряжаться своими аккаунтами после смерти."
    },
    "tags": [
     "regulation",
@@ -213,10 +235,12 @@
    "year": 2019,
    "era": "mobile",
    "title": {
-    "en": "Taxe GAFA enacted"
+    "en": "Taxe GAFA enacted",
+    "ru": "Введён налог GAFA"
    },
    "blurb": {
-    "en": "France imposes a 3% tax on large platforms' local revenue in 2019, triggering a US trade threat and opening the global digital-tax debate."
+    "en": "France imposes a 3% tax on large platforms' local revenue in 2019, triggering a US trade threat and opening the global digital-tax debate.",
+    "ru": "В 2019 году Франция ввела 3% налог на локальную выручку крупных платформ. США пригрозили торговыми мерами, и мир начал спорить о цифровом налоге."
    },
    "tags": [
     "payments",
@@ -231,10 +255,12 @@
    "year": 2020,
    "era": "mobile",
    "title": {
-    "en": "Loi Avia struck down"
+    "en": "Loi Avia struck down",
+    "ru": "Закон Авиа отменён"
    },
    "blurb": {
-    "en": "The 2020 hate-speech law obliging platforms to delete flagged content within 24 hours is struck down by the Constitutional Council as disproportionate."
+    "en": "The 2020 hate-speech law obliging platforms to delete flagged content within 24 hours is struck down by the Constitutional Council as disproportionate.",
+    "ru": "Закон 2020 года обязывал платформы удалять помеченный контент за 24 часа; Конституционный совет счёл меру несоразмерной и отменил её."
    },
    "tags": [
     "regulation",
@@ -249,10 +275,12 @@
    "year": 2022,
    "era": "ai",
    "title": {
-    "en": "ARCOM replaces CSA and Hadopi"
+    "en": "ARCOM replaces CSA and Hadopi",
+    "ru": "ARCOM вместо CSA и Hadopi"
    },
    "blurb": {
-    "en": "On 1 January 2022 ARCOM merges the broadcast regulator and Hadopi, becoming France's single watchdog for platforms, piracy and media."
+    "en": "On 1 January 2022 ARCOM merges the broadcast regulator and Hadopi, becoming France's single watchdog for platforms, piracy and media.",
+    "ru": "1 января 2022 года ARCOM объединил регулятора вещания и Hadopi и стал единым надзором Франции за платформами, пиратством и медиа."
    },
    "tags": [
     "regulation",
@@ -267,10 +295,12 @@
    "year": 2024,
    "era": "ai",
    "title": {
-    "en": "Loi SREN"
+    "en": "Loi SREN",
+    "ru": "Закон SREN"
    },
    "blurb": {
-    "en": "The 2024 SREN law adds mandatory age verification for porn sites, cloud-sovereignty rules and new powers against online scams."
+    "en": "The 2024 SREN law adds mandatory age verification for porn sites, cloud-sovereignty rules and new powers against online scams.",
+    "ru": "Закон SREN 2024 года ввёл обязательную проверку возраста на порносайтах, правила облачного суверенитета и новые полномочия против онлайн-мошенников."
    },
    "tags": [
     "regulation",

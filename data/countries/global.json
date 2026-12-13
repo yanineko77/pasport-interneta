@@ -8,17 +8,19 @@
   "from": 1989,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "xx-1989-f8c618",
    "year": 1989,
    "era": "pioneers",
    "title": {
-    "en": "Berners-Lee proposes the web"
+    "en": "Berners-Lee proposes the web",
+    "ru": "Бернерс-Ли предлагает веб"
    },
    "blurb": {
-    "en": "In March 1989 Tim Berners-Lee circulates a proposal at CERN for a hypertext system over the internet, the document that becomes the World Wide Web."
+    "en": "In March 1989 Tim Berners-Lee circulates a proposal at CERN for a hypertext system over the internet, the document that becomes the World Wide Web.",
+    "ru": "В марте 1989 года Тим Бернерс-Ли рассылает в CERN проект системы гипертекста поверх интернета — документ, из которого вырастет World Wide Web."
    },
    "tags": [
     "search",
@@ -33,10 +35,12 @@
    "year": 1991,
    "era": "pioneers",
    "title": {
-    "en": "First website goes online"
+    "en": "First website goes online",
+    "ru": "Первая страница в сети"
    },
    "blurb": {
-    "en": "On 6 August 1991 the first public web page appears at CERN, explaining what the web is and how anyone can run their own server."
+    "en": "On 6 August 1991 the first public web page appears at CERN, explaining what the web is and how anyone can run their own server.",
+    "ru": "6 августа 1991 года в CERN появляется первая публичная веб-страница: она объясняет, что такое веб и как поставить свой сервер."
    },
    "tags": [
     "domains",
@@ -51,10 +55,12 @@
    "year": 1993,
    "era": "pioneers",
    "title": {
-    "en": "CERN gives the web away"
+    "en": "CERN gives the web away",
+    "ru": "CERN отдаёт веб всем"
    },
    "blurb": {
-    "en": "On 30 April 1993 CERN puts the web software in the public domain, so anybody can run a server for free and the web explodes."
+    "en": "On 30 April 1993 CERN puts the web software in the public domain, so anybody can run a server for free and the web explodes.",
+    "ru": "30 апреля 1993 года CERN передаёт программное обеспечение веба в общественное достояние: сервер может поднять любой, и веб взрывается."
    },
    "tags": [
     "hardware",
@@ -69,10 +75,12 @@
    "year": 1995,
    "era": "pioneers",
    "title": {
-    "en": "Netscape's IPO"
+    "en": "Netscape's IPO",
+    "ru": "IPO Netscape"
    },
    "blurb": {
-    "en": "Netscape's August 1995 IPO values the two-year-old browser firm at 2.9 billion dollars on day one and starts the browser war with Microsoft."
+    "en": "Netscape's August 1995 IPO values the two-year-old browser firm at 2.9 billion dollars on day one and starts the browser war with Microsoft.",
+    "ru": "Размещение Netscape в августе 1995 года оценивает двухлетнюю компанию в 2,9 млрд долларов в первый день и запускает войну браузеров с Microsoft."
    },
    "tags": [
     "payments",
@@ -87,10 +95,12 @@
    "year": 1998,
    "era": "dial-up",
    "title": {
-    "en": "Google and PageRank"
+    "en": "Google and PageRank",
+    "ru": "Google и PageRank"
    },
    "blurb": {
-    "en": "Google is incorporated in September 1998; ranking pages by inbound links turns search from a directory into a global utility."
+    "en": "Google is incorporated in September 1998; ranking pages by inbound links turns search from a directory into a global utility.",
+    "ru": "Google регистрируется в сентябре 1998 года; ранжирование по входящим ссылкам превращает поиск из каталога в глобальную службу."
    },
    "tags": [
     "search",
@@ -105,10 +115,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "en": "Napster and file sharing"
+    "en": "Napster and file sharing",
+    "ru": "Napster и обмен файлами"
    },
    "blurb": {
-    "en": "Napster launches in June 1999 and lets millions swap MP3 files for free, forcing the music industry into a decade of lawsuits and reinvention."
+    "en": "Napster launches in June 1999 and lets millions swap MP3 files for free, forcing the music industry into a decade of lawsuits and reinvention.",
+    "ru": "Napster запускается в июне 1999 года и даёт миллионам бесплатно обмениваться MP3, втягивая музыкальную индустрию в десятилетие судов и перестройки."
    },
    "tags": [
     "piracy",
@@ -123,10 +135,12 @@
    "year": 2001,
    "era": "dial-up",
    "title": {
-    "en": "Wikipedia launches"
+    "en": "Wikipedia launches",
+    "ru": "Запуск Wikipedia"
    },
    "blurb": {
-    "en": "Wikipedia goes live on 15 January 2001 as a freely editable encyclopedia and becomes the most consulted reference work on the web."
+    "en": "Wikipedia goes live on 15 January 2001 as a freely editable encyclopedia and becomes the most consulted reference work on the web.",
+    "ru": "15 января 2001 года Wikipedia открывается как свободно редактируемая энциклопедия и становится самым востребованным справочником в сети."
    },
    "tags": [
     "search",
@@ -141,10 +155,12 @@
    "year": 2005,
    "era": "forums",
    "title": {
-    "en": "YouTube starts video hosting"
+    "en": "YouTube starts video hosting",
+    "ru": "YouTube начинает хостинг видео"
    },
    "blurb": {
-    "en": "YouTube launches in February 2005, making video upload and embedding free; Google buys it for 1.65 billion dollars the next year."
+    "en": "YouTube launches in February 2005, making video upload and embedding free; Google buys it for 1.65 billion dollars the next year.",
+    "ru": "YouTube запускается в феврале 2005 года: видео можно бесплатно загружать и встраивать, а через год Google покупает сервис за 1,65 млрд долларов."
    },
    "tags": [
     "video",
@@ -159,10 +175,12 @@
    "year": 2007,
    "era": "forums",
    "title": {
-    "en": "The iPhone changes the web"
+    "en": "The iPhone changes the web",
+    "ru": "iPhone меняет интернет"
    },
    "blurb": {
-    "en": "Apple's iPhone, on sale 29 June 2007, brings a real browser to phones and forces every website to become mobile-first."
+    "en": "Apple's iPhone, on sale 29 June 2007, brings a real browser to phones and forces every website to become mobile-first.",
+    "ru": "iPhone от Apple, поступивший в продажу 29 июня 2007 года, приносит настоящий браузер в телефоны, и все сайты вынуждены стать mobile-first."
    },
    "tags": [
     "mobile",
@@ -177,10 +195,12 @@
    "year": 2008,
    "era": "forums",
    "title": {
-    "en": "Bitcoin whitepaper"
+    "en": "Bitcoin whitepaper",
+    "ru": "Белая книга Bitcoin"
    },
    "blurb": {
-    "en": "On 31 October 2008 an anonymous author posts the Bitcoin paper, launching peer-to-peer money without a bank and the whole crypto wave."
+    "en": "On 31 October 2008 an anonymous author posts the Bitcoin paper, launching peer-to-peer money without a bank and the whole crypto wave.",
+    "ru": "31 октября 2008 года анонимный автор публикует статью о Bitcoin: деньги без банка напрямую между людьми и начало всей криптоволны."
    },
    "tags": [
     "payments",
@@ -195,10 +215,12 @@
    "year": 2012,
    "era": "social",
    "title": {
-    "en": "SOPA and PIPA blackout"
+    "en": "SOPA and PIPA blackout",
+    "ru": "Забастовка SOPA и PIPA"
    },
    "blurb": {
-    "en": "On 18 January 2012 Wikipedia and thousands of sites go dark against US anti-piracy bills, the first mass online protest to kill legislation."
+    "en": "On 18 January 2012 Wikipedia and thousands of sites go dark against US anti-piracy bills, the first mass online protest to kill legislation.",
+    "ru": "18 января 2012 года Wikipedia и тысячи сайтов уходят в темноту против американских антипиратских законов — первый массовый протест, отменивший закон."
    },
    "tags": [
     "regulation",
@@ -213,10 +235,12 @@
    "year": 2013,
    "era": "social",
    "title": {
-    "en": "Snowden and mass surveillance"
+    "en": "Snowden and mass surveillance",
+    "ru": "Сноуден и массовая слежка"
    },
    "blurb": {
-    "en": "Edward Snowden's June 2013 leaks reveal PRISM and bulk data collection, triggering mass encryption adoption and new privacy laws."
+    "en": "Edward Snowden's June 2013 leaks reveal PRISM and bulk data collection, triggering mass encryption adoption and new privacy laws.",
+    "ru": "Публикации Эдварда Сноудена в июне 2013 года раскрывают PRISM и сбор данных целиком, вызывая волну шифрования и новые законы о приватности."
    },
    "tags": [
     "regulation",
@@ -231,10 +255,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "en": "WhatsApp switches on end-to-end encryption"
+    "en": "WhatsApp switches on end-to-end encryption",
+    "ru": "WhatsApp включает сквозное шифрование"
    },
    "blurb": {
-    "en": "In April 2016 messages, calls and media are encrypted by default for a billion users, putting the Signal protocol into pockets from Delhi to Sao Paulo."
+    "en": "In April 2016 messages, calls and media are encrypted by default for a billion users, putting the Signal protocol into pockets from Delhi to Sao Paulo.",
+    "ru": "В апреле 2016 года сообщения, звонки и медиа шифруются по умолчанию для миллиарда человек: протокол Signal попадает в карманы от Дели до Сан-Паулу."
    },
    "tags": [
     "messengers",
@@ -249,10 +275,12 @@
    "year": 2018,
    "era": "mobile",
    "title": {
-    "en": "GDPR takes effect"
+    "en": "GDPR takes effect",
+    "ru": "Вступает в силу GDPR"
    },
    "blurb": {
-    "en": "On 25 May 2018 the EU's GDPR applies, forcing consent banners and data-protection officers on sites worldwide and setting a global standard."
+    "en": "On 25 May 2018 the EU's GDPR applies, forcing consent banners and data-protection officers on sites worldwide and setting a global standard.",
+    "ru": "25 мая 2018 года в ЕС начинает действовать GDPR: баннеры согласия и офицеры по защите данных появляются на сайтах по всему миру, задавая стандарт."
    },
    "tags": [
     "regulation",
@@ -267,10 +295,12 @@
    "year": 2022,
    "era": "ai",
    "title": {
-    "en": "ChatGPT goes public"
+    "en": "ChatGPT goes public",
+    "ru": "ChatGPT выходит в люди"
    },
    "blurb": {
-    "en": "ChatGPT opens to the public on 30 November 2022 and reaches 100 million users within two months, starting the generative-AI race."
+    "en": "ChatGPT opens to the public on 30 November 2022 and reaches 100 million users within two months, starting the generative-AI race.",
+    "ru": "30 ноября 2022 года ChatGPT открывается для всех и за два месяца добирается до 100 млн пользователей, запуская гонку генеративного ИИ."
    },
    "tags": [
     "ai",

@@ -8,17 +8,19 @@
   "from": 1995,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "in-1995-d7dc95",
    "year": 1995,
    "era": "pioneers",
    "title": {
-    "en": "VSNL opens public internet"
+    "en": "VSNL opens public internet",
+    "ru": "VSNL открывает публичный интернет"
    },
    "blurb": {
-    "en": "On 15 August 1995 state-owned VSNL launches dial-up internet at 9.6 kbit/s for the public, ending a research-only network."
+    "en": "On 15 August 1995 state-owned VSNL launches dial-up internet at 9.6 kbit/s for the public, ending a research-only network.",
+    "ru": "15 августа 1995 года государственная VSNL запускает коммутируемый доступ на 9,6 кбит/с для всех, и сеть перестаёт быть исследовательской."
    },
    "tags": [
     "hardware",
@@ -33,10 +35,12 @@
    "year": 1998,
    "era": "dial-up",
    "title": {
-    "en": "Private ISPs allowed"
+    "en": "Private ISPs allowed",
+    "ru": "Разрешены частные провайдеры"
    },
    "blurb": {
-    "en": "In 1998 the government ends VSNL's monopoly and licenses private ISPs, opening the market just as cybercafes spread across cities."
+    "en": "In 1998 the government ends VSNL's monopoly and licenses private ISPs, opening the market just as cybercafes spread across cities.",
+    "ru": "В 1998 году правительство отменяет монополию VSNL и выдаёт лицензии частным интернет-провайдерам, а по городам тем временем расползаются интернет-кафе."
    },
    "tags": [
     "regulation",
@@ -51,10 +55,12 @@
    "year": 2000,
    "era": "dial-up",
    "title": {
-    "en": "IT Act creates cyberlaw"
+    "en": "IT Act creates cyberlaw",
+    "ru": "Закон об IT создаёт киберправо"
    },
    "blurb": {
-    "en": "India's Information Technology Act 2000 gives legal force to electronic records and signatures and defines cyber offences for the first time."
+    "en": "India's Information Technology Act 2000 gives legal force to electronic records and signatures and defines cyber offences for the first time.",
+    "ru": "Закон об информационных технологиях 2000 года придаёт юридическую силу электронным документам и подписям и впервые описывает киберпреступления."
    },
    "tags": [
     "regulation",
@@ -69,10 +75,12 @@
    "year": 2004,
    "era": "forums",
    "title": {
-    "en": "India announces its first Broadband Policy"
+    "en": "India announces its first Broadband Policy",
+    "ru": "Первая национальная политика широкополосного доступа"
    },
    "blurb": {
-    "en": "New Delhi defines broadband as an always-on 256 kbps line and sets subscriber targets, while most Indians still reach the web through cyber cafes and dial-up."
+    "en": "New Delhi defines broadband as an always-on 256 kbps line and sets subscriber targets, while most Indians still reach the web through cyber cafes and dial-up.",
+    "ru": "Дели определяет широкополосный доступ как постоянную линию на 256 кбит/с и ставит цели по абонентам, хотя большинство индийцев ещё ходят в интернет-кафе и на dial-up."
    },
    "tags": [
     "regulation",
@@ -87,10 +95,12 @@
    "year": 2008,
    "era": "forums",
    "title": {
-    "en": "Orkut peaks as India's favourite network"
+    "en": "Orkut peaks as India's favourite network",
+    "ru": "Orkut — любимая сеть Индии на пике"
    },
    "blurb": {
-    "en": "ComScore counts 12.8 million Orkut visitors in December 2008, up 81 percent in a year, with India and Brazil the site's two biggest markets on earth."
+    "en": "ComScore counts 12.8 million Orkut visitors in December 2008, up 81 percent in a year, with India and Brazil the site's two biggest markets on earth.",
+    "ru": "ComScore насчитал в декабре 2008 года 12,8 млн посетителей Orkut — плюс 81% за год; Индия и Бразилия стали двумя крупнейшими рынками сайта в мире."
    },
    "tags": [
     "social",
@@ -105,10 +115,12 @@
    "year": 2010,
    "era": "social",
    "title": {
-    "en": "3G auction and mobile data"
+    "en": "3G auction and mobile data",
+    "ru": "Аукцион 3G и мобильный интернет"
    },
    "blurb": {
-    "en": "India auctions 3G spectrum in 2010 for 67,719 crore rupees, letting operators sell mobile data and starting the smartphone internet."
+    "en": "India auctions 3G spectrum in 2010 for 67,719 crore rupees, letting operators sell mobile data and starting the smartphone internet.",
+    "ru": "В 2010 году Индия продаёт частоты 3G за 67 719 крор рупий, операторы получают право продавать мобильные данные, и начинается интернет в смартфоне."
    },
    "tags": [
     "mobile",
@@ -123,10 +135,12 @@
    "year": 2010,
    "era": "social",
    "title": {
-    "en": "Aadhaar digital identity"
+    "en": "Aadhaar digital identity",
+    "ru": "Aadhaar: цифровая идентификация"
    },
    "blurb": {
-    "en": "The UIDAI issues the first Aadhaar number in September 2010; the biometric ID later underpins e-KYC and direct benefit payments."
+    "en": "The UIDAI issues the first Aadhaar number in September 2010; the biometric ID later underpins e-KYC and direct benefit payments.",
+    "ru": "В сентябре 2010 года UIDAI выдаёт первый номер Aadhaar; биометрическое удостоверение позже становится опорой для e-KYC и прямых выплат."
    },
    "tags": [
     "payments",
@@ -141,10 +155,12 @@
    "year": 2012,
    "era": "social",
    "title": {
-    "en": "Palghar women arrested for a Facebook post"
+    "en": "Palghar women arrested for a Facebook post",
+    "ru": "Женщин из Палгхара арестовали за пост"
    },
    "blurb": {
-    "en": "Police in Thane district arrest two women under Section 66A for a comment about a shutdown; the outcry brings the Supreme Court into India's online speech debate."
+    "en": "Police in Thane district arrest two women under Section 66A for a comment about a shutdown; the outcry brings the Supreme Court into India's online speech debate.",
+    "ru": "Полиция округа Тхане арестовывает двух женщин по статье 66A за комментарий о забастовке; скандал приводит Верховный суд в спор о речи в сети."
    },
    "tags": [
     "regulation",
@@ -159,10 +175,12 @@
    "year": 2015,
    "era": "social",
    "title": {
-    "en": "Digital India programme"
+    "en": "Digital India programme",
+    "ru": "Программа Digital India"
    },
    "blurb": {
-    "en": "The government launches Digital India in July 2015 to connect villages, push e-governance and digitise payments."
+    "en": "The government launches Digital India in July 2015 to connect villages, push e-governance and digitise payments.",
+    "ru": "В июле 2015 года правительство запускает Digital India: связать деревни, продвинуть электронное управление и перевести платежи в цифру."
    },
    "tags": [
     "regulation",
@@ -177,10 +195,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "en": "Jio makes data cheap"
+    "en": "Jio makes data cheap",
+    "ru": "Jio делает данные дешёвыми"
    },
    "blurb": {
-    "en": "Reliance Jio launches 4G on 5 September 2016 with free calls and dirt-cheap data, cutting prices over 90% and adding 100 million users in months."
+    "en": "Reliance Jio launches 4G on 5 September 2016 with free calls and dirt-cheap data, cutting prices over 90% and adding 100 million users in months.",
+    "ru": "5 сентября 2016 года Reliance Jio запускает 4G с бесплатными звонками и дешёвыми данными: цены падают больше чем на 90%, за месяцы приходят 100 млн абонентов."
    },
    "tags": [
     "mobile",
@@ -195,10 +215,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "en": "Net neutrality rules"
+    "en": "Net neutrality rules",
+    "ru": "Правила сетевого нейтралитета"
    },
    "blurb": {
-    "en": "In February 2016 TRAI bans discriminatory data pricing, after a campaign against Facebook's Free Basics kills the zero-rating plan."
+    "en": "In February 2016 TRAI bans discriminatory data pricing, after a campaign against Facebook's Free Basics kills the zero-rating plan.",
+    "ru": "В феврале 2016 года TRAI запрещает дискриминационные тарифы на данные после кампании против Free Basics от Facebook, похоронившей zero-rating."
    },
    "tags": [
     "regulation",
@@ -213,10 +235,12 @@
    "year": 2018,
    "era": "mobile",
    "title": {
-    "en": "WhatsApp rumours and lynchings"
+    "en": "WhatsApp rumours and lynchings",
+    "ru": "Слухи в WhatsApp и самосуды"
    },
    "blurb": {
-    "en": "In 2018 viral WhatsApp rumours lead to mob lynchings; WhatsApp caps forwards and India drafts stricter intermediary rules."
+    "en": "In 2018 viral WhatsApp rumours lead to mob lynchings; WhatsApp caps forwards and India drafts stricter intermediary rules.",
+    "ru": "В 2018 году вирусные слухи в WhatsApp приводят к самосудам; WhatsApp ограничивает пересылку, а Индия готовит жёсткие правила для посредников."
    },
    "tags": [
     "messengers",
@@ -231,10 +255,12 @@
    "year": 2020,
    "era": "mobile",
    "title": {
-    "en": "TikTok and 58 apps banned"
+    "en": "TikTok and 58 apps banned",
+    "ru": "TikTok и ещё 58 приложений под запретом"
    },
    "blurb": {
-    "en": "On 29 June 2020 India bans TikTok and 58 Chinese apps over data concerns, later making the ban permanent and boosting local rivals."
+    "en": "On 29 June 2020 India bans TikTok and 58 Chinese apps over data concerns, later making the ban permanent and boosting local rivals.",
+    "ru": "29 июня 2020 года Индия запрещает TikTok и 58 китайских приложений из-за данных, затем делает запрет бессрочным и поднимает местных конкурентов."
    },
    "tags": [
     "regulation",
@@ -249,10 +275,12 @@
    "year": 2021,
    "era": "mobile",
    "title": {
-    "en": "IT Rules 2021"
+    "en": "IT Rules 2021",
+    "ru": "IT Rules 2021"
    },
    "blurb": {
-    "en": "The 2021 IT Rules require large platforms to appoint India-based officers and trace message originators, tightening control over social media."
+    "en": "The 2021 IT Rules require large platforms to appoint India-based officers and trace message originators, tightening control over social media.",
+    "ru": "Правила 2021 года обязывают крупные платформы назначать офицеров в Индии и раскрывать автора сообщения, ужесточая контроль над соцсетями."
    },
    "tags": [
     "regulation",
@@ -267,10 +295,12 @@
    "year": 2022,
    "era": "ai",
    "title": {
-    "en": "5G services launch"
+    "en": "5G services launch",
+    "ru": "Запуск 5G"
    },
    "blurb": {
-    "en": "India starts 5G in October 2022 after a 1.5 lakh crore rupee auction and rolls out the fastest 5G build anywhere in the world."
+    "en": "India starts 5G in October 2022 after a 1.5 lakh crore rupee auction and rolls out the fastest 5G build anywhere in the world.",
+    "ru": "В октябре 2022 года Индия запускает 5G после аукциона на 1,5 лакха крор рупий и проводит самую быструю в мире стройку сетей 5G."
    },
    "tags": [
     "mobile",
@@ -285,10 +315,12 @@
    "year": 2023,
    "era": "ai",
    "title": {
-    "en": "DPDP Act"
+    "en": "DPDP Act",
+    "ru": "Закон DPDP"
    },
    "blurb": {
-    "en": "The Digital Personal Data Protection Act passes in August 2023, India's first comprehensive privacy law built on consent-based processing."
+    "en": "The Digital Personal Data Protection Act passes in August 2023, India's first comprehensive privacy law built on consent-based processing.",
+    "ru": "В августе 2023 года принят Digital Personal Data Protection Act — первый всеобъемлющий закон Индии о приватности, основанный на согласии на обработку."
    },
    "tags": [
     "regulation",

@@ -8,17 +8,19 @@
   "from": 1994,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "de-1994-35372c",
    "year": 1994,
    "era": "pioneers",
    "title": {
-    "en": "Spiegel Online goes live"
+    "en": "Spiegel Online goes live",
+    "ru": "Spiegel Online выходит в сеть"
    },
    "blurb": {
-    "en": "On 25 October 1994 Der Spiegel puts its magazine on the web, the first news magazine online, one day before Time — German web journalism starts here."
+    "en": "On 25 October 1994 Der Spiegel puts its magazine on the web, the first news magazine online, one day before Time — German web journalism starts here.",
+    "ru": "25 октября 1994 года Der Spiegel выложил журнал в веб — первым среди новостных изданий, на день раньше Time. С этого началась немецкая веб-журналистика."
    },
    "tags": [
     "regulation",
@@ -33,10 +35,12 @@
    "year": 1996,
    "era": "pioneers",
    "title": {
-    "en": "T-Online starts service"
+    "en": "T-Online starts service",
+    "ru": "T-Online начинает работу"
    },
    "blurb": {
-    "en": "Deutsche Telekom launches T-Online in 1996, bundling email, news and banking for its phone customers and taking millions of Germans online."
+    "en": "Deutsche Telekom launches T-Online in 1996, bundling email, news and banking for its phone customers and taking millions of Germans online.",
+    "ru": "Deutsche Telekom запустила T-Online в 1996 году: почта, новости и банк в одном пакете для телефонных абонентов — миллионы немцев впервые вышли в сеть."
    },
    "tags": [
     "messengers",
@@ -51,10 +55,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "en": "T-DSL brings broadband"
+    "en": "T-DSL brings broadband",
+    "ru": "T-DSL приносит широкополосный доступ"
    },
    "blurb": {
-    "en": "On 1 July 1999 Deutsche Telekom starts T-DSL at 768 kbit/s, replacing dial-up and making Germany one of Europe's fastest broadband adopters."
+    "en": "On 1 July 1999 Deutsche Telekom starts T-DSL at 768 kbit/s, replacing dial-up and making Germany one of Europe's fastest broadband adopters.",
+    "ru": "1 июля 1999 года Deutsche Telekom запустила T-DSL на 768 кбит/с: диалап начал уходить, и Германия стала одной из самых быстрых стран Европы по broadband."
    },
    "tags": [
     "hardware",
@@ -69,10 +75,12 @@
    "year": 2000,
    "era": "dial-up",
    "title": {
-    "en": "UMTS spectrum auction"
+    "en": "UMTS spectrum auction",
+    "ru": "Аукцион частот UMTS"
    },
    "blurb": {
-    "en": "In August 2000 German carriers bid 50.8 billion euros for 3G licences, a world record that loaded them with debt but funded mobile data rollout."
+    "en": "In August 2000 German carriers bid 50.8 billion euros for 3G licences, a world record that loaded them with debt but funded mobile data rollout.",
+    "ru": "В августе 2000 года немецкие операторы заплатили 50,8 млрд евро за лицензии 3G — мировой рекорд, который вогнал их в долги, но оплатил мобильный интернет."
    },
    "tags": [
     "mobile",
@@ -87,10 +95,12 @@
    "year": 2003,
    "era": "dial-up",
    "title": {
-    "en": "openBC, later Xing, launches"
+    "en": "openBC, later Xing, launches",
+    "ru": "Запуск openBC, будущего Xing"
    },
    "blurb": {
-    "en": "In 2003 Lars Hinrichs founds openBC, renamed Xing in 2006: Europe's first big business network, years before LinkedIn reached Germany."
+    "en": "In 2003 Lars Hinrichs founds openBC, renamed Xing in 2006: Europe's first big business network, years before LinkedIn reached Germany.",
+    "ru": "В 2003 году Ларс Хинрихс основал openBC, переименованный в 2006-м в Xing: первая большая деловая сеть Европы, задолго до прихода LinkedIn в Германию."
    },
    "tags": [
     "social",
@@ -105,10 +115,12 @@
    "year": 2005,
    "era": "forums",
    "title": {
-    "en": "StudiVZ clones Facebook"
+    "en": "StudiVZ clones Facebook",
+    "ru": "StudiVZ копирует Facebook"
    },
    "blurb": {
-    "en": "StudiVZ opens in October 2005 for German students and grows past 15 million members, becoming the country's biggest social network for a while."
+    "en": "StudiVZ opens in October 2005 for German students and grows past 15 million members, becoming the country's biggest social network for a while.",
+    "ru": "StudiVZ открылся в октябре 2005 года для немецких студентов и перевалил за 15 миллионов участников, на время став крупнейшей соцсетью страны."
    },
    "tags": [
     "social",
@@ -123,10 +135,12 @@
    "year": 2009,
    "era": "forums",
    "title": {
-    "en": "Access-blocking law passed"
+    "en": "Access-blocking law passed",
+    "ru": "Принят закон о блокировках"
    },
    "blurb": {
-    "en": "In 2009 the Bundestag passes a law to block child-abuse sites by DNS, sparking the 'Zensursula' protests against state internet filtering."
+    "en": "In 2009 the Bundestag passes a law to block child-abuse sites by DNS, sparking the 'Zensursula' protests against state internet filtering.",
+    "ru": "В 2009 году бундестаг принял закон о DNS-блокировке сайтов с детской порнографией — и получил протест «Zensursula» против государственной фильтрации."
    },
    "tags": [
     "regulation",
@@ -141,10 +155,12 @@
    "year": 2011,
    "era": "social",
    "title": {
-    "en": "Blocking law repealed"
+    "en": "Blocking law repealed",
+    "ru": "Закон о блокировках отменён"
    },
    "blurb": {
-    "en": "In 2011 the government scraps the access-blocking law after mass protests and deletes the blacklists — a rare win for German net activism."
+    "en": "In 2011 the government scraps the access-blocking law after mass protests and deletes the blacklists — a rare win for German net activism.",
+    "ru": "В 2011 году правительство отменило закон о блокировке доступа и удалило чёрные списки — редкая победа немецкого сетевого активизма."
    },
    "tags": [
     "regulation",
@@ -159,10 +175,12 @@
    "year": 2013,
    "era": "social",
    "title": {
-    "en": "NSA scandal hits Berlin"
+    "en": "NSA scandal hits Berlin",
+    "ru": "Скандал вокруг АНБ доходит до Берлина"
    },
    "blurb": {
-    "en": "After Snowden, reports that the NSA tapped Angela Merkel's phone trigger a parliamentary inquiry and a push for European data protection."
+    "en": "After Snowden, reports that the NSA tapped Angela Merkel's phone trigger a parliamentary inquiry and a push for European data protection.",
+    "ru": "После Сноудена выяснилось, что АНБ прослушивало телефон Ангелы Меркель: разразился парламентский запрос и пошёл разговор о европейской защите данных."
    },
    "tags": [
     "regulation",
@@ -177,10 +195,12 @@
    "year": 2015,
    "era": "social",
    "title": {
-    "en": "Data retention returns"
+    "en": "Data retention returns",
+    "ru": "Возвращается хранение данных"
    },
    "blurb": {
-    "en": "In 2015 Germany reintroduces data retention after the EU directive fell, forcing providers to store telecom metadata for ten weeks."
+    "en": "In 2015 Germany reintroduces data retention after the EU directive fell, forcing providers to store telecom metadata for ten weeks.",
+    "ru": "В 2015 году Германия вновь ввела хранение данных после отмены директивы ЕС: провайдеры обязаны держать телеком-метаданные десять недель."
    },
    "tags": [
     "regulation",
@@ -195,10 +215,12 @@
    "year": 2017,
    "era": "mobile",
    "title": {
-    "en": "NetzDG takes effect"
+    "en": "NetzDG takes effect",
+    "ru": "Вступает в силу NetzDG"
    },
    "blurb": {
-    "en": "The Network Enforcement Act of 2017 fines platforms up to 50 million euros for failing to delete clearly illegal hate speech fast enough."
+    "en": "The Network Enforcement Act of 2017 fines platforms up to 50 million euros for failing to delete clearly illegal hate speech fast enough.",
+    "ru": "Network Enforcement Act 2017 года штрафует платформы до 50 миллионов евро за то, что явно незаконная ненависть удаляется недостаточно быстро."
    },
    "tags": [
     "regulation",
@@ -213,10 +235,12 @@
    "year": 2020,
    "era": "mobile",
    "title": {
-    "en": "Corona-Warn-App released"
+    "en": "Corona-Warn-App released",
+    "ru": "Выпущено приложение Corona-Warn-App"
    },
    "blurb": {
-    "en": "Germany ships the Corona-Warn-App in June 2020 on Apple and Google exposure notification, downloaded tens of millions of times as a health tool."
+    "en": "Germany ships the Corona-Warn-App in June 2020 on Apple and Google exposure notification, downloaded tens of millions of times as a health tool.",
+    "ru": "В июне 2020 года Германия выпустила Corona-Warn-App на технологии уведомлений Apple и Google: десятки миллионов скачиваний и статус медицинского инструмента."
    },
    "tags": [
     "mobile",
@@ -231,10 +255,12 @@
    "year": 2024,
    "era": "ai",
    "title": {
-    "en": "EU AI Act enters into force"
+    "en": "EU AI Act enters into force",
+    "ru": "Вступает в силу AI Act ЕС"
    },
    "blurb": {
-    "en": "Europe's risk-based rulebook for artificial intelligence became binding law, banning some practices and obliging model providers to disclose — the text Berlin must now enforce."
+    "en": "Europe's risk-based rulebook for artificial intelligence became binding law, banning some practices and obliging model providers to disclose — the text Berlin must now enforce.",
+    "ru": "Европейский свод правил об ИИ по уровню риска стал законом: часть практик запрещена, поставщики моделей обязаны раскрывать данные. Исполнять его теперь Берлину."
    },
    "tags": [
     "regulation",
@@ -249,10 +275,12 @@
    "year": 2025,
    "era": "ai",
    "title": {
-    "en": "Telekom and NVIDIA launch Munich AI factory"
+    "en": "Telekom and NVIDIA launch Munich AI factory",
+    "ru": "Telekom и NVIDIA открывают ИИ-фабрику"
    },
    "blurb": {
-    "en": "Deutsche Telekom and NVIDIA opened a one-billion-euro industrial AI cloud in Munich: up to 10,000 Blackwell GPUs, sold as a 50 percent lift for German AI compute."
+    "en": "Deutsche Telekom and NVIDIA opened a one-billion-euro industrial AI cloud in Munich: up to 10,000 Blackwell GPUs, sold as a 50 percent lift for German AI compute.",
+    "ru": "Deutsche Telekom и NVIDIA открыли в Мюнхене промышленное ИИ-облако за миллиард евро: до 10 000 GPU Blackwell и заявленный рост немецких ИИ-мощностей на 50%."
    },
    "tags": [
     "ai",

@@ -8,17 +8,19 @@
   "from": 1988,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "br-1988-f84ba0",
    "year": 1988,
    "era": "pioneers",
    "title": {
-    "en": "RNP research network founded"
+    "en": "RNP research network founded",
+    "ru": "Учреждена исследовательская сеть RNP"
    },
    "blurb": {
-    "en": "In 1988 Brazilian universities form the National Research Network, linking Rio and Sao Paulo labs and laying the base for the country's internet."
+    "en": "In 1988 Brazilian universities form the National Research Network, linking Rio and Sao Paulo labs and laying the base for the country's internet.",
+    "ru": "В 1988 году университеты Бразилии создают Национальную исследовательскую сеть RNP, соединяют лаборатории Рио-де-Жанейро и Сан-Паулу и закладывают основу интернета в стране."
    },
    "tags": [
     "hardware",
@@ -33,10 +35,12 @@
    "year": 1991,
    "era": "pioneers",
    "title": {
-    "en": "Brazil connects to the internet"
+    "en": "Brazil connects to the internet",
+    "ru": "Бразилия подключается к интернету"
    },
    "blurb": {
-    "en": "In 1991 the RNP backbone goes live and Brazil becomes the first Latin American country with full internet access for research institutions."
+    "en": "In 1991 the RNP backbone goes live and Brazil becomes the first Latin American country with full internet access for research institutions.",
+    "ru": "В 1991 году магистраль RNP начинает работать, и Бразилия становится первой страной Латинской Америки с полным доступом к интернету для исследовательских организаций."
    },
    "tags": [
     "hardware",
@@ -51,10 +55,12 @@
    "year": 1995,
    "era": "pioneers",
    "title": {
-    "en": "Commercial internet opens"
+    "en": "Commercial internet opens",
+    "ru": "Открыт коммерческий интернет"
    },
    "blurb": {
-    "en": "In May 1995 the government lets private providers sell internet access, ending the state monopoly and starting mass adoption."
+    "en": "In May 1995 the government lets private providers sell internet access, ending the state monopoly and starting mass adoption.",
+    "ru": "В мае 1995 года государство разрешает частным провайдерам продавать доступ в интернет: монополия рушится, начинается массовое подключение."
    },
    "tags": [
     "payments",
@@ -69,10 +75,12 @@
    "year": 1996,
    "era": "pioneers",
    "title": {
-    "en": "UOL launches"
+    "en": "UOL launches",
+    "ru": "Запуск UOL"
    },
    "blurb": {
-    "en": "Universo Online opens in April 1996 and becomes Brazil's biggest portal, offering mail, news and later broadband to tens of millions."
+    "en": "Universo Online opens in April 1996 and becomes Brazil's biggest portal, offering mail, news and later broadband to tens of millions.",
+    "ru": "Universo Online открывается в апреле 1996 года и становится крупнейшим порталом Бразилии: почта, новости, позже широкополосный доступ для десятков миллионов."
    },
    "tags": [
     "social",
@@ -87,10 +95,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "en": "Telefonica launches Speedy ADSL in Sao Paulo"
+    "en": "Telefonica launches Speedy ADSL in Sao Paulo",
+    "ru": "Telefonica запускает Speedy ADSL в Сан-Паулу"
    },
    "blurb": {
-    "en": "Brazil's first consumer broadband arrives over ordinary phone lines, promising always-on speeds far beyond dial-up, though it stays pricey and limited to big cities for years."
+    "en": "Brazil's first consumer broadband arrives over ordinary phone lines, promising always-on speeds far beyond dial-up, though it stays pricey and limited to big cities for years.",
+    "ru": "Первый массовый широкополосный доступ в Бразилии идёт по обычной телефонной линии: скорость выше dial-up и постоянное подключение, но цена высока и города только крупные."
    },
    "tags": [
     "hardware",
@@ -105,10 +115,12 @@
    "year": 2000,
    "era": "dial-up",
    "title": {
-    "en": "iG launches as Brazil's first free dial-up ISP"
+    "en": "iG launches as Brazil's first free dial-up ISP",
+    "ru": "iG — первый бесплатный dial-up провайдер Бразилии"
    },
    "blurb": {
-    "en": "Backed by GP Investments and Banco Opportunity, the portal gives away dial-up access and e-mail, sparking a free-internet war that pulls millions of Brazilians online."
+    "en": "Backed by GP Investments and Banco Opportunity, the portal gives away dial-up access and e-mail, sparking a free-internet war that pulls millions of Brazilians online.",
+    "ru": "При поддержке GP Investments и Banco Opportunity портал раздаёт dial-up и почту бесплатно, вызывая войну бесплатного интернета и вытаскивая в сеть миллионы бразильцев."
    },
    "tags": [
     "culture",
@@ -123,10 +135,12 @@
    "year": 2004,
    "era": "forums",
    "title": {
-    "en": "Orkut conquers Brazil"
+    "en": "Orkut conquers Brazil",
+    "ru": "Orkut покоряет Бразилию"
    },
    "blurb": {
-    "en": "Google's Orkut, launched in January 2004, becomes a Brazilian obsession with tens of millions of local users and shapes the country's social habits."
+    "en": "Google's Orkut, launched in January 2004, becomes a Brazilian obsession with tens of millions of local users and shapes the country's social habits.",
+    "ru": "Запущенный в январе 2004 года Orkut от Google становится бразильской страстью: десятки миллионов местных пользователей, и он формирует социальные привычки страны."
    },
    "tags": [
     "social",
@@ -141,10 +155,12 @@
    "year": 2005,
    "era": "forums",
    "title": {
-    "en": "PC Conectado subsidises cheap home computers"
+    "en": "PC Conectado subsidises cheap home computers",
+    "ru": "PC Conectado удешевляет домашние компьютеры"
    },
    "blurb": {
-    "en": "A federal decree caps desktop prices at 1,400 reais with tax breaks, aiming to put a machine in low-income homes instead of leaving the web to lan houses and offices."
+    "en": "A federal decree caps desktop prices at 1,400 reais with tax breaks, aiming to put a machine in low-income homes instead of leaving the web to lan houses and offices.",
+    "ru": "Федеральный декрет ограничивает цену настольного ПК 1400 реалами с налоговыми льготами, чтобы компьютер появился в небогатых домах, а не только в lan houses и офисах."
    },
    "tags": [
     "hardware",
@@ -159,10 +175,12 @@
    "year": 2009,
    "era": "forums",
    "title": {
-    "en": "Marco Civil consultation"
+    "en": "Marco Civil consultation",
+    "ru": "Публичное обсуждение Marco Civil"
    },
    "blurb": {
-    "en": "In 2009 the government opens an online consultation on the Marco Civil bill, crowdsourcing internet law and drawing thousands of comments."
+    "en": "In 2009 the government opens an online consultation on the Marco Civil bill, crowdsourcing internet law and drawing thousands of comments.",
+    "ru": "В 2009 году правительство открывает онлайн-консультацию по законопроекту Marco Civil: интернет-закон пишут вместе с людьми, собрав тысячи замечаний."
    },
    "tags": [
     "regulation",
@@ -177,10 +195,12 @@
    "year": 2012,
    "era": "social",
    "title": {
-    "en": "Facebook overtakes Orkut in Brazil"
+    "en": "Facebook overtakes Orkut in Brazil",
+    "ru": "Facebook обгоняет Orkut в Бразилии"
    },
    "blurb": {
-    "en": "ComScore figures for December 2011 show Facebook passing Google's Orkut as the country's top social network, ending years of Brazilian Orkut dominance."
+    "en": "ComScore figures for December 2011 show Facebook passing Google's Orkut as the country's top social network, ending years of Brazilian Orkut dominance.",
+    "ru": "Данные ComScore за декабрь 2011 года показывают, что Facebook обошёл Orkut и стал главной соцсетью страны, закончив годы господства бразильского Orkut."
    },
    "tags": [
     "social",
@@ -195,10 +215,12 @@
    "year": 2014,
    "era": "social",
    "title": {
-    "en": "Marco Civil da Internet"
+    "en": "Marco Civil da Internet",
+    "ru": "Marco Civil da Internet"
    },
    "blurb": {
-    "en": "Brazil passes the Marco Civil in April 2014, a civil-rights framework with net neutrality and data-retention rules after years of public debate."
+    "en": "Brazil passes the Marco Civil in April 2014, a civil-rights framework with net neutrality and data-retention rules after years of public debate.",
+    "ru": "В апреле 2014 года Бразилия принимает Marco Civil — закон о правах в интернете с сетевым нейтралитетом и правилами хранения данных после лет общественных споров."
    },
    "tags": [
     "regulation",
@@ -213,10 +235,12 @@
    "year": 2015,
    "era": "social",
    "title": {
-    "en": "Court blocks WhatsApp"
+    "en": "Court blocks WhatsApp",
+    "ru": "Суд блокирует WhatsApp"
    },
    "blurb": {
-    "en": "In December 2015 a Sao Paulo court blocks WhatsApp nationwide for 48 hours over a data dispute, the first of several such blackouts."
+    "en": "In December 2015 a Sao Paulo court blocks WhatsApp nationwide for 48 hours over a data dispute, the first of several such blackouts.",
+    "ru": "В декабре 2015 года суд Сан-Паулу блокирует WhatsApp по всей стране на 48 часов из-за спора о данных — первый из нескольких таких отключений."
    },
    "tags": [
     "messengers",
@@ -231,10 +255,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "en": "WhatsApp blocked again"
+    "en": "WhatsApp blocked again",
+    "ru": "WhatsApp блокируют снова"
    },
    "blurb": {
-    "en": "Brazilian courts block WhatsApp repeatedly in 2016, including a 72-hour shutdown, while rival Telegram gains millions of downloads."
+    "en": "Brazilian courts block WhatsApp repeatedly in 2016, including a 72-hour shutdown, while rival Telegram gains millions of downloads.",
+    "ru": "В 2016 году бразильские суды не раз блокируют WhatsApp, включая 72-часовое отключение, а конкурирующий Telegram получает миллионы загрузок."
    },
    "tags": [
     "messengers",
@@ -249,10 +275,12 @@
    "year": 2018,
    "era": "mobile",
    "title": {
-    "en": "WhatsApp and the election"
+    "en": "WhatsApp and the election",
+    "ru": "WhatsApp и выборы"
    },
    "blurb": {
-    "en": "The 2018 election is fought on WhatsApp, with mass forwarded messages and paid blasts, triggering a fake-news inquiry in Congress."
+    "en": "The 2018 election is fought on WhatsApp, with mass forwarded messages and paid blasts, triggering a fake-news inquiry in Congress.",
+    "ru": "Выборы 2018 года идут в WhatsApp: массовые пересылки и платные рассылки приводят к парламентскому расследованию о фейковых новостях."
    },
    "tags": [
     "messengers",
@@ -267,10 +295,12 @@
    "year": 2020,
    "era": "mobile",
    "title": {
-    "en": "Central Bank of Brazil launches Pix"
+    "en": "Central Bank of Brazil launches Pix",
+    "ru": "Центробанк Бразилии запускает Pix"
    },
    "blurb": {
-    "en": "Free instant transfers run around the clock by the Banco Central, adopted within months by banks, shops and street vendors, quickly rivalling cash and DOC payments."
+    "en": "Free instant transfers run around the clock by the Banco Central, adopted within months by banks, shops and street vendors, quickly rivalling cash and DOC payments.",
+    "ru": "Бесплатные мгновенные переводы работают круглосуточно: банки, магазины и уличные торговцы подхватывают Pix за месяцы, и он быстро теснит наличные и DOC."
    },
    "tags": [
     "payments",
@@ -285,10 +315,12 @@
    "year": 2023,
    "era": "ai",
    "title": {
-    "en": "8 January riots and platforms"
+    "en": "8 January riots and platforms",
+    "ru": "Штурм 8 января и платформы"
    },
    "blurb": {
-    "en": "After the 8 January 2023 storming of Congress, courts order platforms to remove coup content and suspend dozens of accounts."
+    "en": "After the 8 January 2023 storming of Congress, courts order platforms to remove coup content and suspend dozens of accounts.",
+    "ru": "После штурма Конгресса 8 января 2023 года суды требуют от платформ убрать контент о перевороте и приостанавливают десятки аккаунтов."
    },
    "tags": [
     "social",
@@ -303,10 +335,12 @@
    "year": 2024,
    "era": "ai",
    "title": {
-    "en": "X blocked nationwide"
+    "en": "X blocked nationwide",
+    "ru": "X заблокирован по всей стране"
    },
    "blurb": {
-    "en": "In August 2024 a Supreme Court order blocks X in Brazil over unpaid fines and refused takedowns; the service returns in October after compliance."
+    "en": "In August 2024 a Supreme Court order blocks X in Brazil over unpaid fines and refused takedowns; the service returns in October after compliance.",
+    "ru": "В августе 2024 года решение Верховного суда блокирует X в Бразилии из-за неуплаченных штрафов и отказа удалять посты; сервис возвращается в октябре."
    },
    "tags": [
     "social",

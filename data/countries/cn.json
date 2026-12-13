@@ -8,17 +8,19 @@
   "from": 1994,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "cn-1994-d6642a",
    "year": 1994,
    "era": "pioneers",
    "title": {
-    "en": "China joins the global internet"
+    "en": "China joins the global internet",
+    "ru": "Китай подключается к глобальному интернету"
    },
    "blurb": {
-    "en": "On 20 April 1994 the NCFC network in Beijing gets a full TCP/IP link to the internet, ending years of email-only access for Chinese researchers."
+    "en": "On 20 April 1994 the NCFC network in Beijing gets a full TCP/IP link to the internet, ending years of email-only access for Chinese researchers.",
+    "ru": "20 апреля 1994 года сеть NCFC в Пекине получила полный TCP/IP-канал в интернет, и годы доступа только по почте для китайских учёных закончились."
    },
    "tags": [
     "hardware",
@@ -33,10 +35,12 @@
    "year": 1998,
    "era": "dial-up",
    "title": {
-    "en": "Sina and Sohu portals launch"
+    "en": "Sina and Sohu portals launch",
+    "ru": "Порталы Sina и Sohu"
    },
    "blurb": {
-    "en": "In 1998 Chinese portals such as Sina and Sohu launch, aggregating news, mail and forums for a fast-growing dial-up audience."
+    "en": "In 1998 Chinese portals such as Sina and Sohu launch, aggregating news, mail and forums for a fast-growing dial-up audience.",
+    "ru": "В 1998 году китайские порталы вроде Sina и Sohu собрали новости, почту и форумы для быстро растущей аудитории dial-up."
    },
    "tags": [
     "social",
@@ -51,10 +55,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "en": "Tencent launches QQ"
+    "en": "Tencent launches QQ",
+    "ru": "Tencent выпускает QQ"
    },
    "blurb": {
-    "en": "Tencent releases OICQ, later renamed QQ, in February 1999; the messenger becomes China's default chat tool with hundreds of millions of accounts."
+    "en": "Tencent releases OICQ, later renamed QQ, in February 1999; the messenger becomes China's default chat tool with hundreds of millions of accounts.",
+    "ru": "В феврале 1999 года Tencent выпустила OICQ, позже переименованный в QQ: мессенджер стал главным чатом Китая с сотнями миллионов аккаунтов."
    },
    "tags": [
     "messengers",
@@ -69,10 +75,12 @@
    "year": 2000,
    "era": "dial-up",
    "title": {
-    "en": "Baidu search engine"
+    "en": "Baidu search engine",
+    "ru": "Поисковик Baidu"
    },
    "blurb": {
-    "en": "Robin Li and Eric Xu found Baidu in January 2000; it beats Google in China by indexing Chinese pages and localising results."
+    "en": "Robin Li and Eric Xu found Baidu in January 2000; it beats Google in China by indexing Chinese pages and localising results.",
+    "ru": "Робин Ли и Эрик Сюй основали Baidu в январе 2000 года; компания обошла Google в Китае, лучше индексируя китайские страницы и локализуя выдачу."
    },
    "tags": [
     "search",
@@ -87,10 +95,12 @@
    "year": 2003,
    "era": "dial-up",
    "title": {
-    "en": "Taobao takes on eBay"
+    "en": "Taobao takes on eBay",
+    "ru": "Taobao против eBay"
    },
    "blurb": {
-    "en": "Alibaba launches Taobao in May 2003 with free listings and escrow payments, beating eBay in China and making online shopping mass-market."
+    "en": "Alibaba launches Taobao in May 2003 with free listings and escrow payments, beating eBay in China and making online shopping mass-market.",
+    "ru": "В мае 2003 года Alibaba запустила Taobao с бесплатными объявлениями и оплатой через эскроу, победила eBay в Китае и сделала шопинг массовым."
    },
    "tags": [
     "payments",
@@ -105,10 +115,12 @@
    "year": 2003,
    "era": "dial-up",
    "title": {
-    "en": "Great Firewall takes shape"
+    "en": "Great Firewall takes shape",
+    "ru": "Формируется Великий файрвол"
    },
    "blurb": {
-    "en": "China's filtering becomes systematic around 2003, a date historians still debate, blocking foreign sites at the backbone with DNS and packet tricks."
+    "en": "China's filtering becomes systematic around 2003, a date historians still debate, blocking foreign sites at the backbone with DNS and packet tricks.",
+    "ru": "Около 2003 года фильтрация в Китае стала системной (точную дату историки спорят до сих пор): зарубежные сайты режут на магистралях через DNS и уловки с пакетами."
    },
    "tags": [
     "regulation",
@@ -123,10 +135,12 @@
    "year": 2004,
    "era": "forums",
    "title": {
-    "en": "Alipay launches"
+    "en": "Alipay launches",
+    "ru": "Запуск Alipay"
    },
    "blurb": {
-    "en": "Alipay spins out of Taobao in 2004 as an escrow payment service; by the 2010s QR payments make Chinese cities almost cashless."
+    "en": "Alipay spins out of Taobao in 2004 as an escrow payment service; by the 2010s QR payments make Chinese cities almost cashless.",
+    "ru": "Alipay выделился из Taobao в 2004 году как сервис оплаты через эскроу; к 2010-м QR-платежи сделали китайские города почти безналичными."
    },
    "tags": [
     "payments",
@@ -141,10 +155,12 @@
    "year": 2005,
    "era": "forums",
    "title": {
-    "en": "Baidu soars 354 percent on its Nasdaq debut"
+    "en": "Baidu soars 354 percent on its Nasdaq debut",
+    "ru": "Baidu взлетает на 354% в первый день на Nasdaq"
    },
    "blurb": {
-    "en": "The Chinese search engine raises 109 million dollars and more than quadruples on day one, the loudest Wall Street debut since the dot-com bubble burst."
+    "en": "The Chinese search engine raises 109 million dollars and more than quadruples on day one, the loudest Wall Street debut since the dot-com bubble burst.",
+    "ru": "Китайский поисковик привлёк 109 млн долларов и более чем вчетверо вырос в первый день — самый громкий дебют на Уолл-стрит после лопнувшего пузыря доткомов."
    },
    "tags": [
     "search",
@@ -159,10 +175,12 @@
    "year": 2008,
    "era": "forums",
    "title": {
-    "en": "China becomes the world's largest online nation"
+    "en": "China becomes the world's largest online nation",
+    "ru": "Китай — крупнейшая онлайн-нация мира"
    },
    "blurb": {
-    "en": "Official CNNIC data put Chinese internet users at 253 million by mid-2008, overtaking the United States inside a web shaped by state filtering."
+    "en": "Official CNNIC data put Chinese internet users at 253 million by mid-2008, overtaking the United States inside a web shaped by state filtering.",
+    "ru": "По данным CNNIC, к середине 2008 года в Китае было 253 млн пользователей интернета: страна обошла США внутри веба, сформированного госфильтрацией."
    },
    "tags": [
     "culture",
@@ -177,10 +195,12 @@
    "year": 2009,
    "era": "forums",
    "title": {
-    "en": "Sina Weibo"
+    "en": "Sina Weibo",
+    "ru": "Sina Weibo"
    },
    "blurb": {
-    "en": "Sina launches Weibo in August 2009 after Twitter is blocked, creating China's own microblog, which peaks around 300 million users."
+    "en": "Sina launches Weibo in August 2009 after Twitter is blocked, creating China's own microblog, which peaks around 300 million users.",
+    "ru": "Sina запустила Weibo в августе 2009 года после блокировки Twitter: собственный микроблог Китая вырос примерно до 300 млн пользователей."
    },
    "tags": [
     "social",
@@ -195,10 +215,12 @@
    "year": 2011,
    "era": "social",
    "title": {
-    "en": "WeChat launches"
+    "en": "WeChat launches",
+    "ru": "Запуск WeChat"
    },
    "blurb": {
-    "en": "Tencent releases WeChat on 21 January 2011; it grows into a super-app with chat, payments and mini-programs used by a billion people."
+    "en": "Tencent releases WeChat on 21 January 2011; it grows into a super-app with chat, payments and mini-programs used by a billion people.",
+    "ru": "21 января 2011 года Tencent выпустила WeChat; он вырос в суперприложение с чатом, платежами и мини-программами для миллиарда человек."
    },
    "tags": [
     "messengers",
@@ -213,10 +235,12 @@
    "year": 2014,
    "era": "social",
    "title": {
-    "en": "Alibaba's record IPO"
+    "en": "Alibaba's record IPO",
+    "ru": "Рекордное IPO Alibaba"
    },
    "blurb": {
-    "en": "Alibaba lists on the New York Stock Exchange in September 2014 raising 25 billion dollars, the largest IPO ever, as Chinese e-commerce goes global."
+    "en": "Alibaba lists on the New York Stock Exchange in September 2014 raising 25 billion dollars, the largest IPO ever, as Chinese e-commerce goes global.",
+    "ru": "В сентябре 2014 года Alibaba вышла на Нью-Йоркскую биржу, привлекая 25 млрд долларов — крупнейшее IPO в истории, и китайский e-commerce стал глобальным."
    },
    "tags": [
     "payments",
@@ -231,10 +255,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "en": "Douyin, later TikTok, launches"
+    "en": "Douyin, later TikTok, launches",
+    "ru": "Запуск Douyin, будущего TikTok"
    },
    "blurb": {
-    "en": "ByteDance releases Douyin in September 2016 with algorithmic short video; its international twin TikTok becomes a global phenomenon."
+    "en": "ByteDance releases Douyin in September 2016 with algorithmic short video; its international twin TikTok becomes a global phenomenon.",
+    "ru": "В сентябре 2016 года ByteDance выпустила Douyin с алгоритмическими короткими видео; его международный двойник TikTok стал мировым феноменом."
    },
    "tags": [
     "video",
@@ -249,10 +275,12 @@
    "year": 2017,
    "era": "mobile",
    "title": {
-    "en": "Cybersecurity Law"
+    "en": "Cybersecurity Law",
+    "ru": "Закон о кибербезопасности"
    },
    "blurb": {
-    "en": "China's Cybersecurity Law takes effect on 1 June 2017, requiring data localisation, real-name registration and security reviews."
+    "en": "China's Cybersecurity Law takes effect on 1 June 2017, requiring data localisation, real-name registration and security reviews.",
+    "ru": "Закон о кибербезопасности вступил в силу 1 июня 2017 года: локализация данных, регистрация по реальным именам и проверки безопасности."
    },
    "tags": [
     "regulation",
@@ -267,10 +295,12 @@
    "year": 2021,
    "era": "mobile",
    "title": {
-    "en": "Personal Information Protection Law"
+    "en": "Personal Information Protection Law",
+    "ru": "Закон о защите персональных данных"
    },
    "blurb": {
-    "en": "The PIPL passes in August 2021, China's GDPR-style rules on consent, profiling and cross-border data transfer, effective that November."
+    "en": "The PIPL passes in August 2021, China's GDPR-style rules on consent, profiling and cross-border data transfer, effective that November.",
+    "ru": "PIPL принят в августе 2021 года — китайские правила в духе GDPR о согласии, профилировании и передаче данных за границу; в силе с ноября."
    },
    "tags": [
     "regulation",
@@ -285,10 +315,12 @@
    "year": 2025,
    "era": "ai",
    "title": {
-    "en": "DeepSeek R1 shocks markets"
+    "en": "DeepSeek R1 shocks markets",
+    "ru": "DeepSeek R1 обваливает рынки"
    },
    "blurb": {
-    "en": "DeepSeek releases its R1 model in January 2025, matching US rivals at a fraction of the cost and wiping billions off AI stocks in a day."
+    "en": "DeepSeek releases its R1 model in January 2025, matching US rivals at a fraction of the cost and wiping billions off AI stocks in a day.",
+    "ru": "В январе 2025 года DeepSeek выпустила модель R1, догнавшую американских конкурентов за малую долю цены; акции ИИ-компаний потеряли миллиарды за день."
    },
    "tags": [
     "ai",

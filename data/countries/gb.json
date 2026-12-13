@@ -8,17 +8,19 @@
   "from": 1989,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "gb-1989-a30af1",
    "year": 1989,
    "era": "pioneers",
    "title": {
-    "en": "JANET links to NSFNET"
+    "en": "JANET links to NSFNET",
+    "ru": "JANET подключается к NSFNET"
    },
    "blurb": {
-    "en": "In 1989 Britain's academic network JANET connects to the American NSFNET, opening regular internet traffic between UK universities and the US."
+    "en": "In 1989 Britain's academic network JANET connects to the American NSFNET, opening regular internet traffic between UK universities and the US.",
+    "ru": "В 1989 году британская академическая сеть JANET соединилась с американской NSFNET: между университетами Великобритании и США пошёл обычный интернет-трафик."
    },
    "tags": [
     "hardware",
@@ -33,10 +35,12 @@
    "year": 1991,
    "era": "pioneers",
    "title": {
-    "en": "JANET adopts TCP/IP"
+    "en": "JANET adopts TCP/IP",
+    "ru": "JANET переходит на TCP/IP"
    },
    "blurb": {
-    "en": "JANET switches from Coloured Book protocols to TCP/IP in 1991, putting UK universities on the same internet as the rest of the world."
+    "en": "JANET switches from Coloured Book protocols to TCP/IP in 1991, putting UK universities on the same internet as the rest of the world.",
+    "ru": "В 1991 году JANET отказалась от протоколов Coloured Book и перешла на TCP/IP — британские университеты оказались в том же интернете, что и весь мир."
    },
    "tags": [
     "hardware",
@@ -51,10 +55,12 @@
    "year": 1992,
    "era": "pioneers",
    "title": {
-    "en": "Demon Internet sells dial-up access for £10 a month"
+    "en": "Demon Internet sells dial-up access for £10 a month",
+    "ru": "Demon Internet продаёт диалап за £10 в месяц"
    },
    "blurb": {
-    "en": "Launched on 1 June 1992 by Cliff Stanford, Demon Internet sold dial-up IP access for £10 a month, becoming Britain's first mass-market consumer ISP and model for its free-ISP boom."
+    "en": "Launched on 1 June 1992 by Cliff Stanford, Demon Internet sold dial-up IP access for £10 a month, becoming Britain's first mass-market consumer ISP and model for its free-ISP boom.",
+    "ru": "Запущенный 1 июня 1992 года Клиффом Стэнфордом Demon Internet продавал dial-up доступ за 10 фунтов в месяц и стал первым массовым провайдером Британии."
    },
    "tags": [
     "hardware",
@@ -69,10 +75,12 @@
    "year": 1996,
    "era": "pioneers",
    "title": {
-    "en": "Nominet takes over .uk"
+    "en": "Nominet takes over .uk",
+    "ru": "Nominet берёт под контроль .uk"
    },
    "blurb": {
-    "en": "Willie Black and John Carey found Nominet in 1996, running .uk as the first professionally managed country domain and a model for other registries."
+    "en": "Willie Black and John Carey found Nominet in 1996, running .uk as the first professionally managed country domain and a model for other registries.",
+    "ru": "Уилли Блэк и Джон Кэри основали Nominet в 1996 году: .uk стал первым профессионально управляемым национальным доменом и образцом для других регистратур."
    },
    "tags": [
     "domains",
@@ -87,10 +95,12 @@
    "year": 1997,
    "era": "dial-up",
    "title": {
-    "en": "BBC Online launches"
+    "en": "BBC Online launches",
+    "ru": "Запускается BBC Online"
    },
    "blurb": {
-    "en": "The BBC opens its website in 1997 after winning permission to spend licence-fee money on it, creating one of the world's most visited news sites."
+    "en": "The BBC opens its website in 1997 after winning permission to spend licence-fee money on it, creating one of the world's most visited news sites.",
+    "ru": "В 1997 году BBC открыла сайт, добившись права тратить на него деньги из licence fee, — и создала один из самых посещаемых новостных сайтов мира."
    },
    "tags": [
     "regulation",
@@ -105,10 +115,12 @@
    "year": 1998,
    "era": "dial-up",
    "title": {
-    "en": "Freeserve launches free ISP"
+    "en": "Freeserve launches free ISP",
+    "ru": "Freeserve запускает бесплатный интернет"
    },
    "blurb": {
-    "en": "Freeserve goes live in September 1998 with no subscription fee, signing 1.5 million users in months and forcing rivals to drop hourly charges."
+    "en": "Freeserve goes live in September 1998 with no subscription fee, signing 1.5 million users in months and forcing rivals to drop hourly charges.",
+    "ru": "Freeserve заработал в сентябре 1998 года без абонентской платы: 1,5 млн пользователей за несколько месяцев, и конкурентам пришлось отказаться от почасовой оплаты."
    },
    "tags": [
     "payments",
@@ -123,10 +135,12 @@
    "year": 2000,
    "era": "dial-up",
    "title": {
-    "en": "Boo.com collapses"
+    "en": "Boo.com collapses",
+    "ru": "Крах Boo.com"
    },
    "blurb": {
-    "en": "Fashion retailer Boo.com burns through 135 million dollars and folds in May 2000, becoming Britain's symbol of dot-com excess."
+    "en": "Fashion retailer Boo.com burns through 135 million dollars and folds in May 2000, becoming Britain's symbol of dot-com excess.",
+    "ru": "Модный интернет-магазин Boo.com сжёг 135 миллионов долларов и закрылся в мае 2000 года, став для Британии символом излишеств эпохи доткомов."
    },
    "tags": [
     "payments",
@@ -141,10 +155,12 @@
    "year": 2003,
    "era": "dial-up",
    "title": {
-    "en": "Hutchison's 3 opens the UK's first 3G network"
+    "en": "Hutchison's 3 opens the UK's first 3G network",
+    "ru": "3 запускает первую сеть 3G в Британии"
    },
    "blurb": {
-    "en": "On 3 March 2003 Patricia Hewitt made the UK's first public video call as Hutchison 3G switched on 3, the country's first mainland 3G network; handsets cost around £400."
+    "en": "On 3 March 2003 Patricia Hewitt made the UK's first public video call as Hutchison 3G switched on 3, the country's first mainland 3G network; handsets cost around £400.",
+    "ru": "3 марта 2003 года Патрисия Хьюитт совершила первый публичный видеозвонок: Hutchison 3G включила сеть «3», первую 3G в стране. Аппараты стоили около £400."
    },
    "tags": [
     "mobile",
@@ -159,10 +175,12 @@
    "year": 2005,
    "era": "forums",
    "title": {
-    "en": "ITV buys Friends Reunited for £120m"
+    "en": "ITV buys Friends Reunited for £120m",
+    "ru": "ITV покупает Friends Reunited за £120 млн"
    },
    "blurb": {
-    "en": "In December 2005 ITV paid £120m for Friends Reunited, the school-reunion website with 15 million UK users, betting social networking traffic could be turned into ad money."
+    "en": "In December 2005 ITV paid £120m for Friends Reunited, the school-reunion website with 15 million UK users, betting social networking traffic could be turned into ad money.",
+    "ru": "В декабре 2005 года ITV заплатила 120 млн фунтов за Friends Reunited — сайт встреч одноклассников с 15 млн британских пользователей, — рассчитывая на рекламу."
    },
    "tags": [
     "social",
@@ -177,10 +195,12 @@
    "year": 2007,
    "era": "forums",
    "title": {
-    "en": "BBC iPlayer launches"
+    "en": "BBC iPlayer launches",
+    "ru": "Запускается BBC iPlayer"
    },
    "blurb": {
-    "en": "BBC iPlayer opens on 25 December 2007 and makes catch-up TV normal, pushing British broadcasters and ISPs to rebuild for streaming video."
+    "en": "BBC iPlayer opens on 25 December 2007 and makes catch-up TV normal, pushing British broadcasters and ISPs to rebuild for streaming video.",
+    "ru": "BBC iPlayer открылся 25 декабря 2007 года и сделал телевидение по запросу нормой: британским вещателям и провайдерам пришлось перестраиваться под стриминг."
    },
    "tags": [
     "video",
@@ -195,10 +215,12 @@
    "year": 2010,
    "era": "social",
    "title": {
-    "en": "Digital Economy Act"
+    "en": "Digital Economy Act",
+    "ru": "Закон о цифровой экономике"
    },
    "blurb": {
-    "en": "The 2010 Digital Economy Act adds site blocking and graduated warnings for piracy and shapes UK copyright enforcement for a decade."
+    "en": "The 2010 Digital Economy Act adds site blocking and graduated warnings for piracy and shapes UK copyright enforcement for a decade.",
+    "ru": "Digital Economy Act 2010 года ввёл блокировки сайтов и «ступенчатые» предупреждения за пиратство — и на десять лет определил британскую практику."
    },
    "tags": [
     "piracy",
@@ -213,10 +235,12 @@
    "year": 2011,
    "era": "social",
    "title": {
-    "en": "Riots coordinated on BBM"
+    "en": "Riots coordinated on BBM",
+    "ru": "Погромы координировали через BBM"
    },
    "blurb": {
-    "en": "During the August 2011 riots BlackBerry Messenger becomes the coordination tool, prompting calls to shut social media and a police monitoring unit."
+    "en": "During the August 2011 riots BlackBerry Messenger becomes the coordination tool, prompting calls to shut social media and a police monitoring unit.",
+    "ru": "Во время августовских беспорядков 2011 года BlackBerry Messenger стал главным инструментом координации — и поводом закрывать соцсети и следить за ними."
    },
    "tags": [
     "messengers",
@@ -231,10 +255,12 @@
    "year": 2013,
    "era": "social",
    "title": {
-    "en": "Snooper's charter proposed"
+    "en": "Snooper's charter proposed",
+    "ru": "Предложен «закон шпиона»"
    },
    "blurb": {
-    "en": "After Snowden the government drafts a Communications Data Bill forcing ISPs to log every user's web visits; the coalition blocks it in 2013."
+    "en": "After Snowden the government drafts a Communications Data Bill forcing ISPs to log every user's web visits; the coalition blocks it in 2013.",
+    "ru": "После Сноудена правительство подготовило Communications Data Bill, обязывающий провайдеров хранить историю посещений; в 2013 году коалиция его заблокировала."
    },
    "tags": [
     "regulation",
@@ -249,10 +275,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "en": "Investigatory Powers Act"
+    "en": "Investigatory Powers Act",
+    "ru": "Закон о следственных полномочиях"
    },
    "blurb": {
-    "en": "The 2016 Investigatory Powers Act legalises bulk data collection and obliges ISPs to keep customers' browsing histories for twelve months."
+    "en": "The 2016 Investigatory Powers Act legalises bulk data collection and obliges ISPs to keep customers' browsing histories for twelve months.",
+    "ru": "Investigatory Powers Act 2016 года узаконил массовый сбор данных и обязал провайдеров хранить историю браузинга клиентов двенадцать месяцев."
    },
    "tags": [
     "regulation",
@@ -267,10 +295,12 @@
    "year": 2019,
    "era": "mobile",
    "title": {
-    "en": "Online Harms white paper"
+    "en": "Online Harms white paper",
+    "ru": "Белая книга об онлайн-вреде"
    },
    "blurb": {
-    "en": "The 2019 white paper proposes a statutory duty of care for platforms, the blueprint that later becomes the Online Safety Act."
+    "en": "The 2019 white paper proposes a statutory duty of care for platforms, the blueprint that later becomes the Online Safety Act.",
+    "ru": "Белая книга 2019 года предложила законодательную обязанность заботы для платформ — тот самый чертёж, из которого потом вырос Online Safety Act."
    },
    "tags": [
     "regulation",
@@ -285,10 +315,12 @@
    "year": 2023,
    "era": "ai",
    "title": {
-    "en": "Online Safety Act"
+    "en": "Online Safety Act",
+    "ru": "Закон об онлайн-безопасности"
    },
    "blurb": {
-    "en": "The Online Safety Act becomes law in October 2023, making platforms liable for illegal content and requiring age checks for harmful material."
+    "en": "The Online Safety Act becomes law in October 2023, making platforms liable for illegal content and requiring age checks for harmful material.",
+    "ru": "Online Safety Act вступил в силу в октябре 2023 года: платформы отвечают за незаконный контент, а для вредного материала обязательна проверка возраста."
    },
    "tags": [
     "regulation",
@@ -303,10 +335,12 @@
    "year": 2025,
    "era": "ai",
    "title": {
-    "en": "Age verification enforced"
+    "en": "Age verification enforced",
+    "ru": "Проверка возраста стала обязательной"
    },
    "blurb": {
-    "en": "From 25 July 2025 UK sites must verify age for porn and other content, the first mass deployment of the Act's checks and a template worldwide."
+    "en": "From 25 July 2025 UK sites must verify age for porn and other content, the first mass deployment of the Act's checks and a template worldwide.",
+    "ru": "С 25 июля 2025 года британские сайты обязаны проверять возраст для порно и другого контента — первое массовое применение закона и образец для всего мира."
    },
    "tags": [
     "regulation",
