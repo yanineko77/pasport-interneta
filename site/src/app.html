@@ -6,10 +6,10 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; frame-src 'self' blob:; form-action 'none'; base-uri 'none'; object-src 'none'; worker-src 'none'">
 <style>
 * { box-sizing: border-box; }
-body { background:#c0c0c0; color:#000; font-family:"Times New Roman",Times,serif; margin:0; padding:0; }
-.wrap { max-width:780px; margin:0 auto; background:#ffffe1; border:2px outset #fff; padding:0 0 14px; }
-.topbar { background:#000080; color:#ffff00; padding:6px; text-align:center; font-family:Arial,sans-serif; font-size:13px; font-weight:bold; }
-.topbar select { font-family:Arial,sans-serif; font-size:12px; background:#fff; color:#000; margin-left:8px; }
+body { background:#c0c0c0; color:#000; font-family:"Times New Roman",Times,serif; margin:0; padding:0; overflow-wrap:break-word; }
+.wrap { max-width:860px; margin:0 auto; background:#ffffe1; border:2px outset #fff; padding:0 0 14px; }
+.topbar { background:#000080; color:#ffff00; padding:6px; text-align:center; font-family:Arial,sans-serif; font-size:13px; font-weight:bold; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:4px 8px; }
+.topbar select { font-family:Arial,sans-serif; font-size:12px; background:#fff; color:#000; margin-left:0; }
 .inner { padding:0 16px; }
 h1 { text-align:center; color:#000080; font-size:26px; margin:12px 0 2px; line-height:1.15; }
 h2 { color:#000080; font-size:18px; margin:16px 0 6px; }
@@ -22,25 +22,40 @@ legend { font-family:Arial,sans-serif; font-size:12px; font-weight:bold; color:#
 input[type=text], input[type=date], input[type=number], select.field {
   border:2px inset #fff; background:#fff; padding:3px 5px; font-family:"Courier New",monospace; font-size:13px; width:250px; }
 .hint { font-family:Arial,sans-serif; font-size:11px; color:#555; margin-left:6px; }
+.fhint { display:block; margin:2px 0 0 230px; }
 .q { font-size:14px; margin:12px 0 3px; font-weight:bold; }
 .opt { display:block; font-size:13px; margin:3px 0 3px 14px; cursor:pointer; }
-.opt input { margin-right:6px; }
+.opt input { margin-right:6px; accent-color:#000080; }
 button { background:#c0c0c0; border:3px outset #fff; padding:8px 14px; font-family:Arial,sans-serif; font-size:13px; font-weight:bold; cursor:pointer; }
 button:active { border-style:inset; }
+input:focus, select:focus { outline:2px solid #000080; outline-offset:1px; }
+button:focus-visible { outline:2px solid #000080; outline-offset:1px; }
 #submit { font-size:16px; color:#000080; margin-top:6px; }
 .msg { font-family:Arial,sans-serif; font-size:13px; font-weight:bold; color:#800000; min-height:18px; margin:8px 0 0; }
+.progress { font-family:Arial,sans-serif; font-size:12px; font-weight:bold; color:#800000; margin:2px 0 8px; }
 #result { display:none; }
 .resultbox { border:2px solid #000080; background:#fff; padding:8px 10px; font-size:14px; line-height:1.5; }
 .resultbox b { font-family:"Courier New",monospace; color:#000080; }
-iframe { width:100%; height:620px; border:2px inset #808080; background:#fff; margin-top:8px; }
+.summary { margin-top:6px; padding-top:6px; border-top:2px groove #c0c0c0; }
+iframe { width:100%; height:min(72vh, 640px); border:2px inset #808080; background:#fff; margin-top:8px; }
 .actions { margin-top:8px; display:flex; flex-wrap:wrap; gap:6px; }
+.nextbody { font-size:14px; line-height:1.5; }
+.nextbody ol { margin:6px 0; padding-left:24px; }
+.nextbody li { margin:5px 0; }
 .foot { text-align:center; font-size:11px; color:#666; margin-top:14px; font-family:"Courier New",monospace; line-height:1.6; }
 .foot a { color:#0000ee; }
 @media (max-width:560px) {
   .row label { display:block; width:auto; margin-bottom:2px; }
-  input[type=text], input[type=date], input[type=number], select.field { width:100%; }
+  input[type=text], input[type=date], input[type=number], select.field { width:100%; min-width:0; font-size:16px; }
+  .row .hint { display:block; margin:2px 0 0; }
   h1 { font-size:21px; }
-  iframe { height:460px; }
+  .q { font-size:15px; }
+  .opt { display:flex; align-items:center; min-height:44px; padding:10px 8px; margin:2px 0; font-size:15px; }
+  .opt input { width:18px; height:18px; flex:none; }
+  button { padding:12px 14px; }
+  #submit, #btn-privacy { width:100%; }
+  .actions button { width:100%; }
+  iframe { height:62vh; }
 }
 </style></head>
 <body>
@@ -57,21 +72,25 @@ iframe { width:100%; height:620px; border:2px inset #808080; background:#fff; ma
 
     <form id="form" onsubmit="return false">
       <fieldset><legend id="t-step1">ШАГ 1. КТО ВЫ?</legend>
-        <div class="row"><label id="t-surname" for="surname">ФАМИЛИЯ</label><input type="text" id="surname" autocomplete="off"></div>
-        <div class="row"><label id="t-names" for="names">ИМЯ И ОТЧЕСТВО</label><input type="text" id="names" autocomplete="off"></div>
-        <div class="row"><label id="t-dob" for="dob">ДАТА РОЖДЕНИЯ</label><input type="date" id="dob"></div>
+        <div class="row"><label id="t-surname" for="surname">ФАМИЛИЯ</label><input type="text" id="surname" autocomplete="off" aria-describedby="surname-hint">
+          <div class="hint fhint" id="surname-hint"></div></div>
+        <div class="row"><label id="t-names" for="names">ИМЯ И ОТЧЕСТВО</label><input type="text" id="names" autocomplete="off" aria-describedby="names-hint">
+          <div class="hint fhint" id="names-hint"></div></div>
+        <div class="row"><label id="t-dob" for="dob">ДАТА РОЖДЕНИЯ</label><input type="date" id="dob" aria-describedby="dob-hint">
+          <div class="hint fhint" id="dob-hint"></div></div>
         <div class="row"><label id="t-sex" for="sex">ПОЛ</label>
           <select class="field" id="sex"><option value="М" id="t-m">М</option><option value="Ж" id="t-f">Ж</option></select></div>
         <div class="row"><label id="t-country" for="country">СТРАНА</label>
           <select class="field" id="country"></select></div>
         <div class="row"><label id="t-since" for="since">ГОД ЗНАКОМСТВА С ИНТЕРНЕТОМ</label>
-          <input type="number" id="since" min="1988" max="2026" step="1" placeholder="">
+          <input type="number" id="since" min="1988" max="2026" step="1" placeholder="" aria-describedby="t-since-hint">
           <span class="hint" id="t-since-hint"></span></div>
       </fieldset>
       <fieldset><legend id="t-step2">ШАГ 2. ЭКЗАМЕН (8 ВОПРОСОВ)</legend>
+        <div id="progress" class="progress"></div>
         <div id="questions"></div>
       </fieldset>
-      <div id="msg" class="msg"></div>
+      <div id="msg" class="msg" aria-live="polite"></div>
       <button type="button" id="submit" onclick="issue()">ПОЛУЧИТЬ ПАСПОРТ</button>
     </form>
 
@@ -81,15 +100,18 @@ iframe { width:100%; height:620px; border:2px inset #808080; background:#fff; ma
         <div id="t-score"></div>
         <div id="t-year"></div>
         <div id="t-number"></div>
+        <div id="t-summary" class="summary"></div>
       </div>
       <h2 id="t-preview">ПРЕДПРОСМОТР</h2>
-      <iframe id="preview" title="Passport preview"></iframe>
+      <iframe id="preview" title="Passport preview" tabindex="0"></iframe>
       <div class="actions">
         <button type="button" id="btn-open" onclick="openPassport()"></button>
         <button type="button" id="btn-download" onclick="downloadPassport()"></button>
         <button type="button" id="btn-print" onclick="printPassport()"></button>
         <button type="button" id="btn-sheet" onclick="printSheet()"></button>
       </div>
+      <h2 id="t-next-title">ЧТО ДАЛЬШЕ</h2>
+      <div id="t-next-body" class="nextbody"></div>
     </div>
     <div class="foot" id="t-foot"></div>
   </div>
@@ -113,10 +135,13 @@ var I18N = {
     step1: 'ШАГ 1. КТО ВЫ?', surname: 'ФАМИЛИЯ', names: 'ИМЯ И ОТЧЕСТВО', dob: 'ДАТА РОЖДЕНИЯ',
     sex: 'ПОЛ', m: 'М', f: 'Ж', country: 'СТРАНА', since: 'ГОД ЗНАКОМСТВА С ИНТЕРНЕТОМ',
     sinceHint: 'если не помните — оставьте пустым, год решит экзамен',
-    step2: 'ШАГ 2. ЭКЗАМЕН (8 ВОПРОСОВ)', submit: 'ПОЛУЧИТЬ ПАСПОРТ',
+    surnameHint: 'как в паспорте', namesHint: 'как в паспорте, можно с отчеством', dobHint: 'как в паспорте',
+    step2: 'ШАГ 2. ЭКЗАМЕН — {c} (8 ВОПРОСОВ)', progress: 'Отвечено: {n} из 8', submit: 'ПОЛУЧИТЬ ПАСПОРТ',
     result: 'ПАСПОРТ ВЫДАН', score: 'БАЛЛЫ', year: 'ГОД ВСТУПЛЕНИЯ', number: 'НОМЕР ДОКУМЕНТА',
     preview: 'ПРЕДПРОСМОТР', open: 'ОТКРЫТЬ В НОВОМ ОКНЕ', download: 'СКАЧАТЬ HTML', print: 'ПЕЧАТЬ / PDF',
     sheet: 'ПЕЧАТЬ ЛИСТА A4 / PDF',
+    summaryName: 'ФИО', summarySince: 'В СЕТИ С', nextTitle: 'ЧТО ДАЛЬШЕ',
+    nextBody: '<ol><li><b>Скачать HTML</b> — файл сохранится на устройство, паспорт внутри: откроется в любом браузере без сети.</li><li><b>Печать листа A4 / PDF</b> — откроется раскладка на 2 листах. Печатайте при 100% (не «Fit to page»), режьте по cyan-линиям, сшивайте по левому краю. PDF — «Сохранить как PDF» в диалоге печати.</li><li><b>Печать / PDF</b> — постраничная печать 9 карточек, если нет дуплекса.</li></ol>',
     fail: 'Экзамен не сдан: нужно минимум {n} правильных ответов из 8. Попробуйте ещё раз.',
     warnName: 'Заполните фамилию и имя.', warnAnswers: 'Ответьте на все вопросы.',
     warnSince: 'Год знакомства — между 1988 и {y}.',
@@ -133,10 +158,13 @@ var I18N = {
     step1: 'STEP 1. WHO ARE YOU?', surname: 'SURNAME', names: 'GIVEN NAMES', dob: 'DATE OF BIRTH',
     sex: 'SEX', m: 'M', f: 'F', country: 'COUNTRY', since: 'YEAR YOU GOT ONLINE',
     sinceHint: 'leave empty if unsure — the exam will decide',
-    step2: 'STEP 2. EXAM (8 QUESTIONS)', submit: 'GET THE PASSPORT',
+    surnameHint: 'as in your passport', namesHint: 'as in your passport; patronymic or middle name is fine', dobHint: 'as in your passport',
+    step2: 'STEP 2. EXAM — {c} (8 QUESTIONS)', progress: 'Answered: {n} of 8', submit: 'GET THE PASSPORT',
     result: 'PASSPORT ISSUED', score: 'SCORE', year: 'ONLINE SINCE', number: 'DOCUMENT No.',
     preview: 'PREVIEW', open: 'OPEN IN NEW TAB', download: 'DOWNLOAD HTML', print: 'PRINT / PDF',
     sheet: 'PRINT A4 SHEET / PDF',
+    summaryName: 'FULL NAME', summarySince: 'ONLINE SINCE', nextTitle: 'WHAT NEXT',
+    nextBody: '<ol><li><b>Download HTML</b> — the file is saved to your device, passport inside: it opens in any browser, offline.</li><li><b>Print A4 sheet / PDF</b> — a 2-sheet layout opens. Print at 100% (not "Fit to page"), cut along the cyan lines, staple along the left edge. For PDF, choose "Save as PDF" in the print dialog.</li><li><b>Print / PDF</b> — prints the 9 cards page by page, if you have no duplex.</li></ol>',
     fail: 'Exam failed: you need at least {n} correct answers out of 8. Try again.',
     warnName: 'Fill in the surname and given names.', warnAnswers: 'Answer all questions.',
     warnSince: 'The year must be between 1988 and {y}.',
@@ -173,6 +201,18 @@ function renderExam() {
     }).join('');
     return '<div class="q">' + (i + 1) + '. ' + esc(q.q[LANG]) + '</div>' + opts;
   }).join('');
+  updateStep2();
+  updateProgress();
+}
+
+function updateStep2() {
+  var code = byId('country').value || DATA.default_country;
+  byId('t-step2').textContent = t('step2').replace('{c}', E.countryName(DATA, code, LANG));
+}
+
+function updateProgress() {
+  var n = document.querySelectorAll('#questions input:checked').length;
+  byId('progress').textContent = t('progress').replace('{n}', String(n));
 }
 
 function applyLang(lang) {
@@ -180,10 +220,13 @@ function applyLang(lang) {
   byId('lang').value = LANG;
   document.documentElement.lang = LANG;
   ['titlebar', 'title', 'sub', 'lead', 'step1', 'surname', 'names', 'dob', 'sex', 'country',
-   'since', 'step2', 'result', 'preview'].forEach(function (k) {
+   'since', 'result', 'preview'].forEach(function (k) {
     if (byId('t-' + k)) byId('t-' + k).textContent = t(k);
   });
   byId('t-since-hint').textContent = t('sinceHint');
+  byId('surname-hint').textContent = t('surnameHint');
+  byId('names-hint').textContent = t('namesHint');
+  byId('dob-hint').textContent = t('dobHint');
   byId('t-m').textContent = t('m');
   byId('t-f').textContent = t('f');
   byId('submit').textContent = t('submit');
@@ -191,6 +234,8 @@ function applyLang(lang) {
   byId('btn-download').textContent = t('download');
   byId('btn-print').textContent = t('print');
   byId('btn-sheet').textContent = t('sheet');
+  byId('t-next-title').textContent = t('nextTitle');
+  byId('t-next-body').innerHTML = t('nextBody');
   byId('t-foot').textContent = t('foot').replace('{y}', DATA.current_year);
   byId('btn-privacy').textContent = t('privacyBtn');
   byId('privacy-box').innerHTML = t('privacy');
@@ -265,6 +310,10 @@ function showResult(state) {
   byId('t-year').innerHTML = esc(t('year')) + ': <b>' + res.since + '</b> · ' +
     esc(res.yearsText) + ' · ' + esc(res.countryName);
   byId('t-number').innerHTML = esc(t('number')) + ': <b>' + esc(res.number) + '</b>';
+  var p = state.profile;
+  byId('t-summary').innerHTML = esc(t('summaryName')) + ': <b>' + esc(p.surname + ' ' + p.names) + '</b><br>' +
+    esc(t('country')) + ': <b>' + esc(res.countryName) + '</b><br>' +
+    esc(t('summarySince')) + ': <b>' + res.since + '</b>';
   byId('result').style.display = 'block';
   byId('result').scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
@@ -311,6 +360,7 @@ function togglePrivacy() {
 
 byId('lang').addEventListener('change', function () { applyLang(this.value); });
 byId('country').addEventListener('change', renderExam);
+byId('questions').addEventListener('change', updateProgress);
 byId('surname').addEventListener('change', renderExam);
 byId('names').addEventListener('change', renderExam);
 byId('dob').addEventListener('change', renderExam);
