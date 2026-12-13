@@ -1,0 +1,15 @@
+# входящий пакет с VPS — копия, в репозиторий не кладём
+handoff/
+*.zip
+
+# мусор
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+
+# локальные сборочные артефакты
+build/
+dist/
+*.log

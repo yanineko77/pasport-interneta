@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Паспорт гражданина Интернета — альфа</title>
+<meta name="description" content="Экзамен по истории интернета и выдача паспорта из готового HTML-макета. Без ИИ.">
+<style>
+body { background:#c0c0c0; color:#000; font-family:"Times New Roman",Times,serif; margin:0; padding:0; }
+.wrap { max-width:760px; margin:0 auto; background:#ffffe1; border:2px outset #fff; padding:10px 14px; }
+.topbar { background:#000080; color:#ffff00; padding:6px; text-align:center; font-family:Arial,sans-serif; font-size:13px; font-weight:bold; }
+.topbar select { font-family:Arial,sans-serif; font-size:12px; background:#fff; color:#000; margin-left:8px; }
+h1 { text-align:center; color:#000080; font-size:26px; margin:10px 0 2px; }
+h2 { color:#000080; font-size:18px; margin:14px 0 6px; }
+.sub { text-align:center; font-size:13px; color:#800000; margin-bottom:10px; }
+.lead { font-size:14px; line-height:1.5; border:2px groove #c0c0c0; background:#fff; padding:8px; }
+fieldset { border:2px groove #c0c0c0; margin:10px 0; padding:8px; }
+legend { font-family:Arial,sans-serif; font-size:12px; font-weight:bold; color:#000080; }
+.row { margin:5px 0; font-size:14px; }
+.row label { display:inline-block; width:210px; font-family:Arial,sans-serif; font-size:12px; color:#000080; vertical-align:top; }
+input[type=text], input[type=date], select.field { border:2px inset #fff; background:#fff; padding:3px 5px; font-family:"Courier New",monospace; font-size:13px; width:230px; }
+.q { font-size:14px; margin:10px 0 3px; font-weight:bold; }
+.opt { display:block; font-size:13px; margin:2px 0 2px 18px; cursor:pointer; }
+button { background:#c0c0c0; border:3px outset #fff; padding:7px 14px; font-family:Arial,sans-serif; font-size:13px; font-weight:bold; cursor:pointer; }
+button:active { border-style:inset; }
+#submit { font-size:16px; color:#000080; }
+.msg { font-family:Arial,sans-serif; font-size:13px; font-weight:bold; color:#800000; min-height:18px; margin:6px 0; }
+#result { display:none; }
+.resultbox { border:2px solid #000080; background:#fff; padding:8px; font-size:14px; }
+.resultbox b { font-family:"Courier New",monospace; color:#000080; }
+iframe { width:100%; height:520px; border:2px inset #808080; background:#fff; margin-top:8px; }
+.actions { margin-top:8px; }
+.actions button { margin-right:6px; }
+.foot { text-align:center; font-size:11px; color:#808080; margin-top:12px; font-family:"Courier New",monospace; }
+</style></head>
+<body>
+<div class="wrap">
+  <div class="topbar"><span id="t-titlebar">ПАСПОРТ ГРАЖДАНИНА ИНТЕРНЕТА · АЛЬФА</span>
+    <select id="lang"><option value="ru">РУССКИЙ</option><option value="en">ENGLISH</option></select>
+  </div>
+  <h1 id="t-title">ПАСПОРТ ГРАЖДАНИНА ИНТЕРНЕТА</h1>
+  <div class="sub" id="t-sub">ВЫПУСКНОЙ ЭКЗАМЕН №1 · АЛЬФА-ВЕРСИЯ</div>
+  <div class="lead" id="t-lead"></div>
+
+  <form id="form" onsubmit="return false">
+    <fieldset><legend id="t-step1">ШАГ 1. КТО ВЫ?</legend>
+      <div class="row"><label id="t-surname">ФАМИЛИЯ</label><input type="text" id="surname" value=""></div>
+      <div class="row"><label id="t-names">ИМЯ И ОТЧЕСТВО</label><input type="text" id="names" value=""></div>
+      <div class="row"><label id="t-dob">ДАТА РОЖДЕНИЯ</label><input type="date" id="dob" value=""></div>
+      <div class="row"><label id="t-sex">ПОЛ</label>
+        <select class="field" id="sex"><option value="М" id="t-m">М</option><option value="Ж" id="t-f">Ж</option></select>
+      </div>
+    </fieldset>
+    <fieldset><legend id="t-step2">ШАГ 2. ЭКЗАМЕН (8 ВОПРОСОВ)</legend>
+      <div id="questions"></div>
+    </fieldset>
+    <div id="msg" class="msg"></div>
+    <button type="button" id="submit" onclick="issue()">СДАТЬ И ПОЛУЧИТЬ ПАСПОРТ</button>
+  </form>
+
+  <div id="result">
+    <h2 id="t-result">ЭКЗАМЕН ПРОЙДЕН</h2>
+    <div class="resultbox">
+      <div id="t-score">БАЛЛЫ</div>
+      <div id="t-year">ГОД ВСТУПЛЕНИЯ</div>
+      <div id="t-number">НОМЕР ДОКУМЕНТА</div>
+    </div>
+    <h2 id="t-preview">ПРЕДПРОСМОТР</h2>
+    <iframe id="preview" title="Passport preview"></iframe>
+    <div class="actions">
+      <button type="button" id="btn-open" onclick="openPassport()"></button>
+      <button type="button" id="btn-download" onclick="downloadPassport()"></button>
+      <button type="button" id="btn-print" onclick="printPassport()"></button>
+    </div>
+  </div>
+  <div class="foot" id="t-foot"></div>
+</div>
+
+<script>
+var CURRENT_YEAR = 2026;
+var I18N = {
+  ru: {
+    titlebar:'ПАСПОРТ ГРАЖДАНИНА ИНТЕРНЕТА · АЛЬФА',
+    title:'ПАСПОРТ ГРАЖДАНИНА ИНТЕРНЕТА',
+    sub:'ВЫПУСКНОЙ ЭКЗАМЕН №1 · АЛЬФА-ВЕРСИЯ',
+    lead:'Сдайте экзамен по истории Интернета — и система выдаст вам паспорт. Без ИИ, без регистрации, без SMS. Просто готовый макет и скрипт, который вставляет ваши данные.',
+    step1:'ШАГ 1. КТО ВЫ?', surname:'ФАМИЛИЯ', names:'ИМЯ И ОТЧЕСТВО', dob:'ДАТА РОЖДЕНИЯ', sex:'ПОЛ', m:'М', f:'Ж',
+    step2:'ШАГ 2. ЭКЗАМЕН (8 ВОПРОСОВ)', submit:'СДАТЬ И ПОЛУЧИТЬ ПАСПОРТ',
+    result:'ЭКЗАМЕН ПРОЙДЕН', score:'БАЛЛЫ', year:'ГОД ВСТУПЛЕНИЯ', number:'НОМЕР ДОКУМЕНТА', preview:'ПРЕДПРОСМОТР',
+    open:'ОТКРЫТЬ В НОВОМ ОКНЕ', download:'СКАЧАТЬ HTML', print:'ПЕЧАТЬ / PDF',
+    fail:'Экзамен не сдан. Нужно минимум 3 правильных ответа. Попробуйте ещё раз.',
+    warnName:'Заполните фамилию и имя.', warnAnswers:'Ответьте на все вопросы.',
+    foot:'Лучший вид при 800×600. Сделано без ИИ. © Республика Интернета, 2012–2026.',
+    questions:[
+      {q:'Что было главным на русскоязычном сайте в 2012 году?', o:['Стена, музыка и статусы','Истории с истекающим сроком','Короткие вертикальные видео','Государственный мессенджер'], c:0, era:2012},
+      {q:'Какой мем в 2012 году набрал первый миллиард просмотров?', o:['Gangnam Style','Ice Bucket Challenge','Doge','Rickroll'], c:0, era:2012},
+      {q:'Какой мессенджер появился в 2013 году?', o:['Telegram','WhatsApp','Signal','Discord'], c:0, era:2013},
+      {q:'Что случилось летом 2014 года?', o:['Всемирный челлендж «ведро льда»','Запуск ChatGPT','Запрет Meta','Переименование Twitter'], c:0, era:2014},
+      {q:'Что пытались заблокировать в России в 2018-м, а разблокировали в 2020-м?', o:['Telegram','ВКонтакте','YouTube','RuTracker'], c:0, era:2018},
+      {q:'Какой ИИ-сервис прославился в 2022 году?', o:['ChatGPT','Первый браузер','Gopher','ICQ'], c:0, era:2022},
+      {q:'Какая компания была запрещена в России в 2022 году?', o:['Meta','Microsoft','Apple','Google'], c:0, era:2022},
+      {q:'Что означает надпись «Best viewed at 800×600»?', o:['Признак сайта нулевых','Настройка роутера','Номер банковского счёта','Версию Windows'], c:0, era:2010}
+    ]
+  },
+  en: {
+    titlebar:'PASSPORT OF THE CITIZEN OF THE INTERNET · ALPHA',
+    title:'PASSPORT OF THE CITIZEN OF THE INTERNET',
+    sub:'FINAL EXAM No. 1 · ALPHA VERSION',
+    lead:'Pass an exam about Internet history and the system will issue your passport. No AI, no signup, no SMS. Just a finished layout and a script that inserts your data.',
+    step1:'STEP 1. WHO ARE YOU?', surname:'SURNAME', names:'GIVEN NAMES', dob:'DATE OF BIRTH', sex:'SEX', m:'M', f:'F',
+    step2:'STEP 2. EXAM (8 QUESTIONS)', submit:'TAKE THE EXAM AND GET THE PASSPORT',
+    result:'EXAM PASSED', score:'SCORE', year:'RESIDENCE SINCE', number:'DOCUMENT NUMBER', preview:'PREVIEW',
+    open:'OPEN IN NEW TAB', download:'DOWNLOAD HTML', print:'PRINT / PDF',
+    fail:'Exam failed. You need at least 3 correct answers. Try again.',
+    warnName:'Fill in the surname and given names.', warnAnswers:'Answer all questions.',
+    foot:'Best viewed at 800x600. Made without AI. (c) Republic of the Internet, 2012-2026.',
+    questions:[
+      {q:'What was the main thing on a Russian-language site in 2012?', o:['Wall, music and statuses','Stories with expiring term','Short vertical videos','A state messenger'], c:0, era:2012},
+      {q:'Which meme reached one billion views in 2012?', o:['Gangnam Style','Ice Bucket Challenge','Doge','Rickroll'], c:0, era:2012},
+      {q:'Which messenger launched in 2013?', o:['Telegram','WhatsApp','Signal','Discord'], c:0, era:2013},
+      {q:'What happened in the summer of 2014?', o:['The global ice bucket challenge','ChatGPT launched','Meta banned','Twitter rebranded'], c:0, era:2014},
+      {q:'What was blocked in Russia in 2018 and unblocked in 2020?', o:['Telegram','VKontakte','YouTube','RuTracker'], c:0, era:2018},
+      {q:'Which AI service became famous in 2022?', o:['ChatGPT','The first browser','Gopher','ICQ'], c:0, era:2022},
+      {q:'Which company was banned in Russia in 2022?', o:['Meta','Microsoft','Apple','Google'], c:0, era:2022},
+      {q:'What does "Best viewed at 800x600" mean?', o:['A sign of a 2000s website','Router settings','A bank account number','A Windows version'], c:0, era:2010}
+    ]
+  }
+};
+
+var questions = [], generatedHtml = '', blobUrl = '';
+function byId(id) { return document.getElementById(id); }
+function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+function applyLang() {
+  var lang = byId('lang').value, t = I18N[lang];
+  questions = t.questions;
+  ['titlebar','title','sub','lead','step1','surname','names','dob','sex','step2',
+   'result','score','year','number','preview','foot'].forEach(function(k){ byId('t-'+k).textContent = t[k]; });
+  byId('submit').textContent = t.submit;
+  byId('t-m').textContent = t.m; byId('t-f').textContent = t.f;
+  byId('btn-open').textContent = t.open; byId('btn-download').textContent = t.download; byId('btn-print').textContent = t.print;
+  var html = '';
+  questions.forEach(function(q,i){
+    html += '<div class="q">'+ (i+1) +'. '+ esc(q.q) +'</div>';
+    q.o.forEach(function(o,j){
+      html += '<label class="opt"><input type="radio" name="q'+i+'" value="'+j+'"> '+esc(o)+'</label>';
+    });
+  });
+  byId('questions').innerHTML = html;
+  byId('msg').textContent = '';
+}
+byId('lang').addEventListener('change', applyLang);
+
+function translit(s) {
+  var map = {'А':'A','Б':'B','В':'V','Г':'G','Д':'D','Е':'E','Ё':'E','Ж':'ZH','З':'Z','И':'I','Й':'Y',
+    'К':'K','Л':'L','М':'M','Н':'N','О':'O','П':'P','Р':'R','С':'S','Т':'T','У':'U','Ф':'F','Х':'KH',
+    'Ц':'TS','Ч':'CH','Ш':'SH','Щ':'SCH','Ъ':'"','Ы':'Y','Ь':"'",'Э':'E','Ю':'YU','Я':'YA'};
+  return String(s).toUpperCase().split('').map(function(ch){ return map[ch] || ch; }).join('').replace(/[^A-Z0-9]/g,'<');
+}
+function hash(str) {
+  var h = 2166136261;
+  for (var i=0;i<str.length;i++) { h ^= str.charCodeAt(i); h = Math.imul(h,16777619); }
+  return (h>>>0).toString(36).toUpperCase().slice(0,4);
+}
+function ruYears(n) {
+  if (n % 10 === 1 && n % 100 !== 11) return n + ' год';
+  if ([2,3,4].indexOf(n % 10) >= 0 && [12,13,14].indexOf(n % 100) < 0) return n + ' года';
+  return n + ' лет';
+}
+function enYears(n) { return n + (n === 1 ? ' year' : ' years'); }
+
+function issue() {
+  var lang = byId('lang').value, t = I18N[lang];
+  var surname = byId('surname').value.trim(), names = byId('names').value.trim();
+  var dobRaw = byId('dob').value, sex = byId('sex').value;
+  if (!surname || !names) { byId('msg').textContent = t.warnName; return; }
+  var answers = [];
+  for (var i=0;i<questions.length;i++) {
+    var sel = document.querySelector('input[name="q'+i+'"]:checked');
+    if (!sel) { byId('msg').textContent = t.warnAnswers; return; }
+    answers.push(Number(sel.value));
+  }
+  var score = 0;
+  questions.forEach(function(q,i){ if (answers[i] === q.c) score++; });
+  if (score < 3) { byId('msg').textContent = t.fail; byId('result').style.display='none'; return; }
+  byId('msg').textContent = '';
+
+  var since = score >= 7 ? 2012 : (score >= 5 ? 2014 : (score >= 4 ? 2018 : 2022));
+  var years = CURRENT_YEAR - since;
+  var seed = [surname,names,dobRaw,sex,since,answers.join('')].join('|');
+  var docNum = (lang === 'ru' ? 'ИНТ-' : 'INT-') + since + '-' + hash(seed);
+  var dob = dobRaw ? dobRaw.split('-').reverse().join('.') : '—';
+  var dobCompact = dobRaw ? dobRaw.replaceAll('-','') : '0000000';
+  var sexLatin = sex === 'М' || sex === 'M' ? 'M' : 'F';
+  var surnameLat = translit(surname), namesLat = translit(names).replace(/</g,'<');
+  var mrz1 = ('P<INT'+surnameLat+'<<'+namesLat+'<<<<<<<<').slice(0,44);
+  var mrz2 = ('INT'+since+'<0001RU'+dobCompact+sexLatin+'3612116<<<<<<<<').slice(0,44);
+  var mrz = esc(mrz1) + '<br>' + esc(mrz2);
+
+  fetch(lang === 'ru' ? 'template-ru.html' : 'template-en.html')
+    .then(function(r){ if(!r.ok) throw new Error('template '+r.status); return r.text(); })
+    .then(function(tpl){
+      var vals = {
+        SURNAME: esc(surname.toUpperCase()), GIVEN_NAMES: esc(names.toUpperCase()),
+        DOB: esc(dob), SEX: esc(sex), ONLINE_SINCE: String(since), SCORE: String(score),
+        DOC_NUMBER: esc(docNum), MRZ: mrz,
+        YEARS_RU: ruYears(years), YEARS_RU_UPPER: ruYears(years).toUpperCase(),
+        YEARS_EN: enYears(years), YEARS_EN_UPPER: enYears(years).toUpperCase()
+      };
+      generatedHtml = tpl;
+      Object.keys(vals).forEach(function(k){ generatedHtml = generatedHtml.split('{{'+k+'}}').join(vals[k]); });
+      if (generatedHtml.indexOf('{{') !== -1) throw new Error('unfilled placeholders');
+      if (blobUrl) URL.revokeObjectURL(blobUrl);
+      blobUrl = URL.createObjectURL(new Blob([generatedHtml], {type:'text/html;charset=utf-8'}));
+      byId('preview').src = blobUrl;
+      byId('t-score').textContent = t.score + ': ' + score + '/8';
+      byId('t-year').textContent = t.year + ': ' + since;
+      byId('t-number').textContent = t.number + ': ' + docNum;
+      byId('result').style.display = 'block';
+      byId('result').scrollIntoView({behavior:'smooth'});
+    })
+    .catch(function(e){ byId('msg').textContent = 'ERROR: ' + e.message; });
+}
+function openPassport() { if (blobUrl) window.open(blobUrl,'_blank'); }
+function downloadPassport() {
+  if (!blobUrl) return;
+  var a = document.createElement('a'); a.href = blobUrl;
+  a.download = 'passport-' + (byId('lang').value) + '.html'; a.click();
+}
+function printPassport() { var f = byId('preview'); if (f.contentWindow) { f.contentWindow.focus(); f.contentWindow.print(); } }
+applyLang();
+</script>
+</body></html>
