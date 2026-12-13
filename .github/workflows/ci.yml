@@ -35,11 +35,35 @@ jobs:
           python site/scripts/make-templates.py
           git diff --exit-code -- site/template-ru.html site/template-en.html
 
+  site:
+    name: движок и сборка
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: тесты движка (детерминизм, экзамен, факты, номер, MRZ, шаблоны)
+        run: node --test site/tests/
+
+      - name: собранный дистрибутив совпадает с исходниками
+        run: |
+          python site/scripts/make-templates.py
+          python site/scripts/build.py
+          git diff --exit-code -- site/template-ru.html site/template-en.html site/dist/index.html
+
   privacy:
     name: приватность
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -52,3 +76,11 @@ jobs:
           python3 site/scripts/make-templates.py
           node tools/netzero.mjs site/template-ru.html
           node tools/netzero.mjs site/template-en.html
+
+      - name: приложение проходит экзамен, выдаёт паспорт и при этом молчит
+        run: |
+          python3 site/scripts/make-templates.py
+          python3 site/scripts/build.py
+          ACTION_JS="$(node tools/flow-app.mjs)" node tools/netzero.mjs site/dist/index.html | tee /tmp/flow.txt
+          grep -Fq 'pages\":9' /tmp/flow.txt
+          grep -Fq 'OK: 0 сетевых вызовов' /tmp/flow.txt

@@ -22,7 +22,7 @@
 ## Структура
 
 ```
-site/        приложение: index.html (UI + выдача), template-{ru,en}.html (макет паспорта)
+site/        приложение: src/app.html + engine.js → dist/index.html (собранный, вшиты данные и макеты)
 data/        countries/*.json — пулы фактов по странам, quiz/, eras.json; raw/ — сырьё исследования
 docs/        план, схема данных, спецификация печати, приватность, журнал решений
 tools/       import-research.py, validate-data.py, privacy-guard.mjs, netzero.mjs

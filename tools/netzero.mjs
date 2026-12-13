@@ -79,7 +79,7 @@ cdp.on((m) => {
       type: type || 'unknown', after: loaded, postData: (request.postData || '').slice(0, 80),
       initiator: initiator?.type });
   }
-  if (m.method === 'Runtime.exceptionThrown') console.error('PAGE ERROR:', m.params.exceptionDetails?.text, m.params.exceptionDetails?.exception?.description?.slice(0, 200));
+  if (m.method === 'Runtime.exceptionThrown') { globalThis.__pageErrors ||= []; const d = m.params.exceptionDetails; const msg = d?.exception?.description?.slice(0, 200) || d?.text; globalThis.__pageErrors.push(msg); console.error('PAGE ERROR:', msg); }
 });
 
 // Ловим CSP-нарушения: заблокированный запрос НЕ попадает в Network.requestWillBeSent,
@@ -115,9 +115,11 @@ console.log('хранилища:', JSON.stringify(storage.result?.value));
 
 const st = storage.result?.value || {};
 const cspv = st.cspViolations || [];
+const errs = globalThis.__pageErrors || [];
 if (cspv.length) console.error('CSP-нарушения (попытки утечки):\n' + cspv.map(v => '  ' + v).join('\n'));
-const leaks = external.length + cspv.length + (st.localStorage || 0) + (st.sessionStorage || 0) + (st.cookie || 0) + ((st.idb || []).length);
+if (errs.length) console.error('исключения на странице — это не «ноль запросов», а сломанная страница');
+const leaks = external.length + cspv.length + errs.length + (st.localStorage || 0) + (st.sessionStorage || 0) + (st.cookie || 0) + ((st.idb || []).length);
 cleanup();
-if (leaks) { console.error(`FAIL: утечек/записей: ${leaks}`); process.exit(1); }
-console.log('OK: 0 сетевых вызовов, хранилища пусты');
+if (leaks) { console.error(`FAIL: утечек/записей/ошибок: ${leaks}`); process.exit(1); }
+console.log('OK: 0 сетевых вызовов, хранилища пусты, исключений нет');
 process.exit(0);

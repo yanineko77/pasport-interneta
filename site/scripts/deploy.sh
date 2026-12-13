@@ -6,11 +6,10 @@ set -euo pipefail
 SRC="$(cd "$(dirname "$0")/.." && pwd)"
 DST=/srv/passport-site
 
-sudo install -d -m 755 "$DST/assets"
-for f in index.html template-ru.html template-en.html; do
-  sudo install -m 644 "$SRC/$f" "$DST/$f"
-done
-sudo install -m 644 "$SRC/assets/global.png" "$DST/assets/global.png"
+# Приложение — один самодостаточный файл: движок, данные и оба макета вшиты телом.
+# Никаких шаблонов и ассетов рядом не нужно, запросов при выдаче паспорта нет.
+sudo install -d -m 755 "$DST"
+sudo install -m 644 "$SRC/dist/index.html" "$DST/index.html"
 sudo nginx -t
 sudo systemctl reload nginx
 echo "deployed: https://passport.87-251-76-226.sslip.io/"
