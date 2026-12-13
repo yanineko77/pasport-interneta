@@ -1,0 +1,54 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  data:
+    name: данные и шаблоны
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: синтаксис python-инструментов
+        run: |
+          python -m py_compile tools/*.py site/scripts/*.py
+
+      - name: валидатор данных — ноль ошибок и ноль предупреждений
+        run: |
+          python tools/validate-data.py | tee /tmp/validate.txt
+          ! grep -q '^WARN' /tmp/validate.txt
+          grep -q '^REZULT: OK$' /tmp/validate.txt
+
+      - name: шаблоны совпадают с макетами v1
+        run: |
+          python site/scripts/make-templates.py
+          git diff --exit-code -- site/template-ru.html site/template-en.html
+
+  privacy:
+    name: приватность
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: в данных нет сетевых вызовов и хранилищ
+        run: node tools/privacy-guard.mjs data
+
+      - name: страница-шаблон делает ноль запросов и не пишет в хранилища
+        run: |
+          python3 site/scripts/make-templates.py
+          node tools/netzero.mjs site/template-ru.html
+          node tools/netzero.mjs site/template-en.html

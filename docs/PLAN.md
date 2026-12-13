@@ -202,11 +202,11 @@ v1/                    # ← старые PDF/макеты паспорта-об
 
 ### P0. Инфраструктура (0.5 дня)
 - [x] P0-1 `git init`, `.gitignore`, первый коммит текущего состояния (v1 + alpha)
-- [ ] P0-2 разложить: `docs/`, `data/`, `tools/`, `v1/` (старые PDF и макеты) — каталоги созданы,
-      `data/` и `tools/` уже работают, перенос старых PDF в `v1/` ещё за нами
-- [ ] P0-3 репозиторий на GitHub (публичный), `main`, описание, тег `v0.1.0-alpha`
-- [ ] P0-4 инструменты готовы и проверены в обе стороны: `tools/validate-data.py`,
-      `tools/privacy-guard.mjs`, `tools/netzero.mjs`; осталось собрать это в `.github/workflows/ci.yml`
+- [x] P0-2 разложить: `docs/`, `data/`, `tools/`, `v1/` — макеты, PDF, обложки и документы v1 перенесены
+      в `v1/` (генератор шаблонов читает оттуда), в корне остались только рабочие каталоги
+- [x] P0-3 репозиторий на GitHub (публичный `yanineko77/pasport-interneta`), `main`, тег `v0.1.0-alpha`
+- [x] P0-4 `tools/validate-data.py`, `tools/privacy-guard.mjs`, `tools/netzero.mjs` + `.github/workflows/ci.yml`:
+      валидатор строго (ноль WARN), свежесть шаблонов, privacy-guard по `data/`, netzero по обоим шаблонам
 - [x] P0-5 `docs/DECISIONS.md` — журнал решений
 - **Приёмка:** `git clone` с GitHub → `python3 -m http.server` → альфа работает; CI зелёный.
 

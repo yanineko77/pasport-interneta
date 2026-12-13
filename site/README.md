@@ -32,10 +32,10 @@ certbot), `noindex, nofollow`. Корень `/srv/passport-site`, конфиг
     «печать / PDF» (браузер сохраняет PDF сам).
 - `template-ru.html`, `template-en.html` — готовые макеты из v1 с
   плейсхолдерами `{{SURNAME}}`, `{{ONLINE_SINCE}}`, `{{MRZ}}` и т.д.
-- `scripts/make-templates.py` — пересобирает шаблоны из корневых
-  `pasport_ru.html` / `pasport.html`; каждую замену проверяет на
+- `scripts/make-templates.py` — пересобирает шаблоны из макетов в `v1/`
+  (`v1/pasport_ru.html` / `v1/pasport.html`); каждую замену проверяет на
   уникальность. Запуск: `python3 site/scripts/make-templates.py`.
-- `assets/global.png` — глобус из референса.
+- `assets/global.png` — глобус из референса (копия `v1/global.png` для деплоя).
 - `examples/sample-ru.html`, `examples/sample-ru.pdf` — пример выданного
   паспорта (Тестов Иван Иванович, 8/8, 2012).
 

@@ -9,7 +9,8 @@ import base64
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 SITE = ROOT / "site"
-GLOBE_DATA_URI = "data:image/png;base64," + base64.b64encode((ROOT / "global.png").read_bytes()).decode()
+V1 = ROOT / "v1"          # макеты-образцы v1: страницы-источники и глобус
+GLOBE_DATA_URI = "data:image/png;base64," + base64.b64encode((V1 / "global.png").read_bytes()).decode()
 
 RU = [
     ("<title>ПАСПОРТ ГРАЖДАНИНА ИНТЕРНЕТА — с 2012 года</title>",
@@ -74,7 +75,7 @@ EN = [
 
 
 def build(src_name, out_name, pairs):
-    text = (ROOT / src_name).read_text(encoding="utf-8")
+    text = (V1 / src_name).read_text(encoding="utf-8")
     # Self-contained templates: embed the globe as a data URI so generated
     # passports work as blobs, downloads and prints with no sidecar files.
     if text.count('src="global.png"') != 1:
