@@ -88,6 +88,7 @@ iframe { width:100%; height:620px; border:2px inset #808080; background:#fff; ma
         <button type="button" id="btn-open" onclick="openPassport()"></button>
         <button type="button" id="btn-download" onclick="downloadPassport()"></button>
         <button type="button" id="btn-print" onclick="printPassport()"></button>
+        <button type="button" id="btn-sheet" onclick="printSheet()"></button>
       </div>
     </div>
     <div class="foot" id="t-foot"></div>
@@ -605,6 +606,159 @@ iframe { width:100%; height:620px; border:2px inset #808080; background:#fff; ma
     return result;
   }
 
+  /* ===== печать: раскладка A4 (docs/PRINT-SPEC.md) ===== */
+
+  /* Вариант 2 «как есть» по умолчанию (PRINT-SPEC §3). Если тестовая печать (P4-5)
+   * покажет зеркальные колонки на обороте — поставить true: оборот листа 1 станет
+   * [4][2]/[8][6] вместо [2][4]/[6][8]. Лицо и лист 2 не меняются. */
+  var PRINT_MIRROR_BACK = false;
+
+  var PRINT_STRINGS = {
+    ru: {
+      docTitle: 'ПАСПОРТ ГРАЖДАНИНА ИНТЕРНЕТА — ПЕЧАТЬ ЛИСТА A4',
+      title: 'ИНСТРУКЦИЯ ПО СБОРКЕ',
+      ruler: '100 mm — проверь линейкой',
+      cutNote: 'Эту карточку тоже можно вырезать по cyan-линиям.',
+      sheets: ['ЛИСТ 1 · ЛИЦО', 'ЛИСТ 1 · ОБОРОТ', 'ЛИСТ 2 · ЛИЦО', 'ЛИСТ 2 · ОБОРОТ (пустой)'],
+      steps: [
+        'Печать: масштаб 100 % («Фактический размер», не «Fit to page»), поля «Нет», печать фона включить. Сначала один тестовый лист: проверь линейкой отрезок 100 мм.',
+        'Дуплекс: переплёт по длинному краю (Flip on long edge). Нет дуплекса — печатай по одной стороне и переворачивай лист вручную.',
+        'Режь по cyan-линиям канцелярским ножом по стальной линейке, 3–5 лёгких проходов.',
+        'Разложи карточки по номерам в углу (1…9), сложи стопкой: корешок — левый край.',
+        'Сожми стопку зажимами, проколи 3 отверстия по линии корешка (¼, ½, ¾ высоты), сшей ниткой или скрепи 2 скобами степлера через торец.',
+        'Обрежь блок в зажатом виде — это снимает накопленную ошибку и даёт ровные 88 × 125 мм.',
+        'Бумага 90–120 г/м² для дуплекса; обложка 160–200 г/м², если принтер не тянет дуплекс на плотной.'
+      ]
+    },
+    en: {
+      docTitle: 'PASSPORT OF THE CITIZEN OF THE INTERNET — A4 SHEET PRINT',
+      title: 'ASSEMBLY INSTRUCTION',
+      ruler: '100 mm — check with a ruler',
+      cutNote: 'This card can be cut out along the cyan lines too.',
+      sheets: ['SHEET 1 · FRONT', 'SHEET 1 · BACK', 'SHEET 2 · FRONT', 'SHEET 2 · BACK (empty)'],
+      steps: [
+        'Print at 100% scale ("Actual size", not "Fit to page"), margins "None", background graphics on. Print one test sheet first: check the 100 mm segment with a real ruler.',
+        'Duplex: flip on long edge. No duplex? Print one side at a time and reinsert the sheet manually.',
+        'Cut along the cyan lines with a utility knife against a steel ruler, 3–5 light passes.',
+        'Sort the cards by the corner number (1…9) and stack them: spine on the left edge.',
+        'Clamp the stack, pierce 3 holes along the spine (¼, ½, ¾ of the height), sew with thread or staple twice through the edge.',
+        'Trim the block while clamped — this removes the accumulated error and gives exact 88 × 125 mm.',
+        'Paper 90–120 g/m² for duplex; cover 160–200 g/m² if the printer handles heavy stock.'
+      ]
+    }
+  };
+
+  /* Линии реза (PRINT-SPEC §2): x = 17, 105, 193; y = 23.5, 148.5, 273.5.
+   * Полноразмерные, с выходом за блок на 5 мм: вертикали y 18.5…278.5,
+   * горизонтали x 12…198. Цвет cyan, не чёрный: промах не оставит след на книжке. */
+  var PRINT_CUT_X = [17, 105, 193];
+  var PRINT_CUT_Y = [23.5, 148.5, 273.5];
+
+  /* Свои print-правила идут ПОСЛЕ CSS шаблона: его @page 88×125 и
+   * page-break-after у .page переопределяются здесь (позже + специфичнее). */
+  var PRINT_CSS = [
+    '@page { size: 210mm 297mm; margin: 0; }',
+    'html, body { margin: 0; padding: 0; background: #fff; }',
+    '.sheet { position: relative; width: 210mm; height: 297mm; overflow: hidden; background: #fff;',
+    '  break-after: page; page-break-after: always; }',
+    '.sheet:last-child { break-after: auto; page-break-after: auto; }',
+    '.grid { position: absolute; left: 17mm; top: 23.5mm; width: 176mm; height: 250mm;',
+    '  display: grid; grid-template-columns: 88mm 88mm; grid-template-rows: 125mm 125mm; gap: 0; }',
+    '.grid .page { break-after: auto; page-break-after: auto;',
+    '  print-color-adjust: exact; -webkit-print-color-adjust: exact; }',
+    '.cell { width: 88mm; height: 125mm; }',
+    '.cut { position: absolute; background: #00AEEF; }',
+    '.cut.v { width: 0.1mm; top: 18.5mm; height: 260mm; }',
+    '.cut.h { height: 0.1mm; left: 12mm; width: 186mm; }',
+    '.ruler { position: absolute; left: 17mm; top: 8mm; width: 100mm; height: 9mm; }',
+    '.ruler .bar { position: absolute; left: 0; top: 2mm; width: 100mm; height: 0.2mm; background: #000; }',
+    '.ruler .tick { position: absolute; top: 0; width: 0.2mm; height: 4mm; background: #000; }',
+    '.ruler .tick.l { left: 0; }',
+    '.ruler .tick.r { left: 99.8mm; }',
+    '.ruler .cap { position: absolute; left: 0; top: 4.5mm; width: 100mm; text-align: center;',
+    '  font-family: Arial, sans-serif; font-size: 2.6mm; color: #000; }',
+    '.sheet-label { position: absolute; left: 17mm; top: 283mm;',
+    '  font-family: Arial, sans-serif; font-size: 2.6mm; color: #808080; }',
+    '.instruction h2 { font-size: 3.6mm; }',
+    '.instruction ol { padding-left: 5mm; margin-top: 3mm; }',
+    '.instruction li { font-size: 2.5mm; line-height: 1.4; margin-bottom: 1.8mm; }'
+  ].join('\n');
+
+  /* Режет готовый HTML паспорта на страницы. Разделитель — начало следующего
+   * <div class="page (баланс вложенных div не считаем: страницы идут подряд),
+   * последняя страница обрезается по </body>. Граница [ "] обязательна:
+   * иначе под раздачу попадает <div class="pageno">. */
+  function splitPages(html) {
+    var src = String(html == null ? '' : html);
+    var re = /<div class="page[ "]/g, starts = [], m;
+    while ((m = re.exec(src))) starts.push(m.index);
+    var bodyEnd = src.search(/<\/body>/i);
+    var out = [];
+    for (var i = 0; i < starts.length; i++) {
+      var end = i + 1 < starts.length ? starts[i + 1] : (bodyEnd > starts[i] ? bodyEnd : src.length);
+      out.push(src.slice(starts[i], end).trim());
+    }
+    return out;
+  }
+
+  function printCuts() {
+    var s = '', i;
+    for (i = 0; i < PRINT_CUT_X.length; i++) s += '<div class="cut v" style="left:' + PRINT_CUT_X[i] + 'mm"></div>';
+    for (i = 0; i < PRINT_CUT_Y.length; i++) s += '<div class="cut h" style="top:' + PRINT_CUT_Y[i] + 'mm"></div>';
+    return s;
+  }
+
+  /* Калибровочная линейка: отрезок ровно 100 мм в верхнем поле листа. */
+  function printRuler(lang) {
+    var t = PRINT_STRINGS[lang] || PRINT_STRINGS.ru;
+    return '<div class="ruler"><div class="tick l"></div><div class="tick r"></div>' +
+      '<div class="bar"></div><div class="cap">' + escapeHtml(t.ruler) + '</div></div>';
+  }
+
+  function printSheet(cells, label, lang) {
+    var inner = '';
+    for (var i = 0; i < 4; i++) inner += cells[i] || '<div class="cell empty"></div>';
+    return '<div class="sheet"><div class="grid">' + inner + '</div>' +
+      printCuts() + printRuler(lang) +
+      '<div class="sheet-label">' + escapeHtml(label) + '</div></div>';
+  }
+
+  /* Карточка-инструкция в свободной ячейке листа 2 (PRINT-SPEC §4). */
+  function renderInstruction(lang) {
+    var t = PRINT_STRINGS[lang] || PRINT_STRINGS.ru;
+    var items = '';
+    for (var i = 0; i < t.steps.length; i++) items += '<li>' + escapeHtml(t.steps[i]) + '</li>';
+    return '<div class="page instruction"><div class="pad">' +
+      '<h2 class="ctr">' + escapeHtml(t.title) + '</h2>' +
+      '<ol>' + items + '</ol>' +
+      '<p class="tiny ctr" style="margin-top:2mm">' + escapeHtml(t.cutNote) + '</p>' +
+      '</div></div>';
+  }
+
+  /* Печатный документ: 2 листа A4 дуплексом по длинному краю (PRINT-SPEC §3).
+   * Лист 1 лицо [1][3]/[5][7], оборот [2][4]/[6][8] (или зеркально при
+   * PRINT_MIRROR_BACK); лист 2 лицо [9][инструкция]/[ ][ ], оборот пустой.
+   * styleCss — CSS шаблона паспорта как есть; свои print-правила идут после. */
+  function buildPrintHtml(pageDivs, styleCss, lang) {
+    lang = lang === 'en' ? 'en' : 'ru';
+    var t = PRINT_STRINGS[lang];
+    var p = pageDivs || [];
+    var back = PRINT_MIRROR_BACK
+      ? [p[3], p[1], p[7], p[5]]
+      : [p[1], p[3], p[5], p[7]];
+    var sheets = [
+      printSheet([p[0], p[2], p[4], p[6]], t.sheets[0], lang),
+      printSheet(back, t.sheets[1], lang),
+      printSheet([p[8], renderInstruction(lang), '', ''], t.sheets[2], lang),
+      printSheet(['', '', '', ''], t.sheets[3], lang)
+    ];
+    return '<!DOCTYPE html>\n<html lang="' + lang + '"><head><meta charset="utf-8">\n' +
+      '<title>' + escapeHtml(t.docTitle) + '</title>\n' +
+      '<style>\n' + String(styleCss == null ? '' : styleCss) + '\n</style>\n' +
+      '<style>\n' + PRINT_CSS + '\n</style>\n</head>\n<body>\n' +
+      sheets.join('\n') + '\n</body></html>';
+  }
+
   return {
     VERSION: VERSION,
     MIN_SCORE: MIN_SCORE,
@@ -638,7 +792,11 @@ iframe { width:100%; height:620px; border:2px inset #808080; background:#fff; ma
     countryName: countryName,
     issue: issue,
     fillTemplate: fillTemplate,
-    renderPassport: renderPassport
+    renderPassport: renderPassport,
+    splitPages: splitPages,
+    buildPrintHtml: buildPrintHtml,
+    PRINT_MIRROR_BACK: PRINT_MIRROR_BACK,
+    PRINT_STRINGS: PRINT_STRINGS
   };
 });
 </script>
@@ -661,6 +819,7 @@ var I18N = {
     step2: 'ШАГ 2. ЭКЗАМЕН (8 ВОПРОСОВ)', submit: 'ПОЛУЧИТЬ ПАСПОРТ',
     result: 'ПАСПОРТ ВЫДАН', score: 'БАЛЛЫ', year: 'ГОД ВСТУПЛЕНИЯ', number: 'НОМЕР ДОКУМЕНТА',
     preview: 'ПРЕДПРОСМОТР', open: 'ОТКРЫТЬ В НОВОМ ОКНЕ', download: 'СКАЧАТЬ HTML', print: 'ПЕЧАТЬ / PDF',
+    sheet: 'ПЕЧАТЬ ЛИСТА A4 / PDF',
     fail: 'Экзамен не сдан: нужно минимум {n} правильных ответов из 8. Попробуйте ещё раз.',
     warnName: 'Заполните фамилию и имя.', warnAnswers: 'Ответьте на все вопросы.',
     warnSince: 'Год знакомства — между 1988 и {y}.',
@@ -680,6 +839,7 @@ var I18N = {
     step2: 'STEP 2. EXAM (8 QUESTIONS)', submit: 'GET THE PASSPORT',
     result: 'PASSPORT ISSUED', score: 'SCORE', year: 'ONLINE SINCE', number: 'DOCUMENT No.',
     preview: 'PREVIEW', open: 'OPEN IN NEW TAB', download: 'DOWNLOAD HTML', print: 'PRINT / PDF',
+    sheet: 'PRINT A4 SHEET / PDF',
     fail: 'Exam failed: you need at least {n} correct answers out of 8. Try again.',
     warnName: 'Fill in the surname and given names.', warnAnswers: 'Answer all questions.',
     warnSince: 'The year must be between 1988 and {y}.',
@@ -733,6 +893,7 @@ function applyLang(lang) {
   byId('btn-open').textContent = t('open');
   byId('btn-download').textContent = t('download');
   byId('btn-print').textContent = t('print');
+  byId('btn-sheet').textContent = t('sheet');
   byId('t-foot').textContent = t('foot').replace('{y}', DATA.current_year);
   byId('btn-privacy').textContent = t('privacyBtn');
   byId('privacy-box').innerHTML = t('privacy');
@@ -830,6 +991,20 @@ function downloadPassport() {
 function printPassport() {
   var f = byId('preview');
   if (f.contentWindow) { f.contentWindow.focus(); f.contentWindow.print(); }
+}
+
+/* Печатный лист A4 (2 листа, дуплекс по длинному краю): режем выданный паспорт
+ * на 9 страниц, берём CSS шаблона и собираем раскладку движком. Печатает сам
+ * пользователь в новом окне (Ctrl+P → «Сохранить как PDF» тоже оттуда):
+ * авто-print() в blob-окне не работает под file://. */
+function printSheet() {
+  if (!lastIssue) return;
+  var pages = E.splitPages(lastIssue.res.html);
+  var m = /<style>([\s\S]*?)<\/style>/i.exec(PASSPORT_TEMPLATES[LANG]);
+  var html = E.buildPrintHtml(pages, m ? m[1] : '', LANG);
+  if (lastIssue.sheetUrl) URL.revokeObjectURL(lastIssue.sheetUrl);
+  lastIssue.sheetUrl = URL.createObjectURL(new Blob([html], { type: 'text/html;charset=utf-8' }));
+  window.open(lastIssue.sheetUrl, '_blank');
 }
 
 function togglePrivacy() {

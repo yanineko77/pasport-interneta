@@ -88,6 +88,7 @@ iframe { width:100%; height:620px; border:2px inset #808080; background:#fff; ma
         <button type="button" id="btn-open" onclick="openPassport()"></button>
         <button type="button" id="btn-download" onclick="downloadPassport()"></button>
         <button type="button" id="btn-print" onclick="printPassport()"></button>
+        <button type="button" id="btn-sheet" onclick="printSheet()"></button>
       </div>
     </div>
     <div class="foot" id="t-foot"></div>
@@ -115,6 +116,7 @@ var I18N = {
     step2: 'ШАГ 2. ЭКЗАМЕН (8 ВОПРОСОВ)', submit: 'ПОЛУЧИТЬ ПАСПОРТ',
     result: 'ПАСПОРТ ВЫДАН', score: 'БАЛЛЫ', year: 'ГОД ВСТУПЛЕНИЯ', number: 'НОМЕР ДОКУМЕНТА',
     preview: 'ПРЕДПРОСМОТР', open: 'ОТКРЫТЬ В НОВОМ ОКНЕ', download: 'СКАЧАТЬ HTML', print: 'ПЕЧАТЬ / PDF',
+    sheet: 'ПЕЧАТЬ ЛИСТА A4 / PDF',
     fail: 'Экзамен не сдан: нужно минимум {n} правильных ответов из 8. Попробуйте ещё раз.',
     warnName: 'Заполните фамилию и имя.', warnAnswers: 'Ответьте на все вопросы.',
     warnSince: 'Год знакомства — между 1988 и {y}.',
@@ -134,6 +136,7 @@ var I18N = {
     step2: 'STEP 2. EXAM (8 QUESTIONS)', submit: 'GET THE PASSPORT',
     result: 'PASSPORT ISSUED', score: 'SCORE', year: 'ONLINE SINCE', number: 'DOCUMENT No.',
     preview: 'PREVIEW', open: 'OPEN IN NEW TAB', download: 'DOWNLOAD HTML', print: 'PRINT / PDF',
+    sheet: 'PRINT A4 SHEET / PDF',
     fail: 'Exam failed: you need at least {n} correct answers out of 8. Try again.',
     warnName: 'Fill in the surname and given names.', warnAnswers: 'Answer all questions.',
     warnSince: 'The year must be between 1988 and {y}.',
@@ -187,6 +190,7 @@ function applyLang(lang) {
   byId('btn-open').textContent = t('open');
   byId('btn-download').textContent = t('download');
   byId('btn-print').textContent = t('print');
+  byId('btn-sheet').textContent = t('sheet');
   byId('t-foot').textContent = t('foot').replace('{y}', DATA.current_year);
   byId('btn-privacy').textContent = t('privacyBtn');
   byId('privacy-box').innerHTML = t('privacy');
@@ -284,6 +288,20 @@ function downloadPassport() {
 function printPassport() {
   var f = byId('preview');
   if (f.contentWindow) { f.contentWindow.focus(); f.contentWindow.print(); }
+}
+
+/* Печатный лист A4 (2 листа, дуплекс по длинному краю): режем выданный паспорт
+ * на 9 страниц, берём CSS шаблона и собираем раскладку движком. Печатает сам
+ * пользователь в новом окне (Ctrl+P → «Сохранить как PDF» тоже оттуда):
+ * авто-print() в blob-окне не работает под file://. */
+function printSheet() {
+  if (!lastIssue) return;
+  var pages = E.splitPages(lastIssue.res.html);
+  var m = /<style>([\s\S]*?)<\/style>/i.exec(PASSPORT_TEMPLATES[LANG]);
+  var html = E.buildPrintHtml(pages, m ? m[1] : '', LANG);
+  if (lastIssue.sheetUrl) URL.revokeObjectURL(lastIssue.sheetUrl);
+  lastIssue.sheetUrl = URL.createObjectURL(new Blob([html], { type: 'text/html;charset=utf-8' }));
+  window.open(lastIssue.sheetUrl, '_blank');
 }
 
 function togglePrivacy() {
