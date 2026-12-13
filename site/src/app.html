@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Паспорт гражданина Интернета</title>
 <meta name="description" content="Экзамен по истории интернета вашей страны и паспорт, собранный из фактов ваших лет. Без ИИ, без регистрации, без единого сетевого запроса.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; frame-src 'self' blob:; form-action 'none'; base-uri 'none'; object-src 'none'; worker-src 'none'">
 <style>
 * { box-sizing: border-box; }
 body { background:#c0c0c0; color:#000; font-family:"Times New Roman",Times,serif; margin:0; padding:0; }
@@ -51,6 +52,8 @@ iframe { width:100%; height:620px; border:2px inset #808080; background:#fff; ma
     <h1 id="t-title">ПАСПОРТ ГРАЖДАНИНА ИНТЕРНЕТА</h1>
     <div class="sub" id="t-sub"></div>
     <div class="lead" id="t-lead"></div>
+    <div style="margin-top:8px"><button type="button" id="btn-privacy" onclick="togglePrivacy()"></button></div>
+    <div class="lead" id="privacy-box" style="display:none;margin-top:8px"></div>
 
     <form id="form" onsubmit="return false">
       <fieldset><legend id="t-step1">ШАГ 1. КТО ВЫ?</legend>
@@ -116,7 +119,9 @@ var I18N = {
     warnName: 'Заполните фамилию и имя.', warnAnswers: 'Ответьте на все вопросы.',
     warnSince: 'Год знакомства — между 1988 и {y}.',
     error: 'Ошибка сборки паспорта: {m}.',
-    foot: 'Документ художественный: не удостоверяет личность и не признаётся ни одним государством. Данные не покидают ваш браузер. © Республика Интернета, 1988–{y}.'
+    foot: 'Документ художественный: не удостоверяет личность и не признаётся ни одним государством. Данные не покидают ваш браузер. © Республика Интернета, 1988–{y}.',
+    privacyBtn: 'КАК УБЕДИТЬСЯ, ЧТО ДАННЫЕ НЕ УХОДЯТ',
+    privacy: '<b>Как проверить самому</b><br>1. Откройте инструменты разработчика (F12), вкладку «Сеть» и обновите страницу. Запросится только сам файл страницы — дальше тишина: ни аналитики, ни счётчиков.<br>2. Отключите интернет и пройдите экзамен целиком — паспорт соберётся и без сети.<br>3. Загляните в исходный код (Ctrl+U): в странице нет ни одного обращения наружу, а введённые данные никуда не записываются.<br>4. Код открыт: <a href="https://github.com/yanineko77/pasport-interneta" target="_blank" rel="noopener">github.com/yanineko77/pasport-interneta</a> — можно пересобрать самому и сверить. Сервер отдаёт один файл и заголовок политики безопасности (CSP), который запрещает браузеру любые загрузки с чужих адресов.'
   },
   en: {
     titlebar: 'PASSPORT OF THE CITIZEN OF THE INTERNET',
@@ -133,7 +138,9 @@ var I18N = {
     warnName: 'Fill in the surname and given names.', warnAnswers: 'Answer all questions.',
     warnSince: 'The year must be between 1988 and {y}.',
     error: 'Passport build failed: {m}.',
-    foot: 'This document is fictional: it does not prove identity and is recognised by no state. Your data never leaves this browser. (c) Republic of the Internet, 1988-{y}.'
+    foot: 'This document is fictional: it does not prove identity and is recognised by no state. Your data never leaves this browser. (c) Republic of the Internet, 1988-{y}.',
+    privacyBtn: 'HOW TO VERIFY YOUR DATA NEVER LEAVES',
+    privacy: '<b>Check it yourself</b><br>1. Open DevTools (F12), Network tab, reload the page. Only the page file itself is requested — then silence: no analytics, no counters.<br>2. Disconnect from the internet and take the whole exam — the passport is built with no network at all.<br>3. View the page source (Ctrl+U): there is no call to anywhere outside, and your input is never stored.<br>4. The code is open: <a href="https://github.com/yanineko77/pasport-interneta" target="_blank" rel="noopener">github.com/yanineko77/pasport-interneta</a> — rebuild it and compare. The server sends a single file plus a Content-Security-Policy header that forbids the browser from loading anything from a foreign address.'
   }
 };
 
@@ -181,6 +188,8 @@ function applyLang(lang) {
   byId('btn-download').textContent = t('download');
   byId('btn-print').textContent = t('print');
   byId('t-foot').textContent = t('foot').replace('{y}', DATA.current_year);
+  byId('btn-privacy').textContent = t('privacyBtn');
+  byId('privacy-box').innerHTML = t('privacy');
   byId('since').max = String(DATA.current_year);
   byId('since').placeholder = '2012';
   fillCountrySelect();
@@ -275,6 +284,11 @@ function downloadPassport() {
 function printPassport() {
   var f = byId('preview');
   if (f.contentWindow) { f.contentWindow.focus(); f.contentWindow.print(); }
+}
+
+function togglePrivacy() {
+  var b = byId('privacy-box');
+  b.style.display = b.style.display === 'none' ? 'block' : 'none';
 }
 
 byId('lang').addEventListener('change', function () { applyLang(this.value); });

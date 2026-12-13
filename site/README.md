@@ -6,7 +6,8 @@
 
 ## Сайт в интернете
 
-**https://passport.87-251-76-226.sslip.io/** — там пока альфа v1; новый движок выкладывается на P6.
+**https://passport.87-251-76-226.sslip.io/** — новый движок там живёт с P3; сервер отдаёт один файл
+`index.html` и заголовки CSP (см. `/etc/nginx/sites-available/passport` на VPS).
 
 VPS + nginx, TLS от Let's Encrypt (до 11.03.2027, автообновление certbot), `noindex, nofollow`.
 Корень `/srv/passport-site`, конфиг `/etc/nginx/sites-available/passport`. Выкладка:

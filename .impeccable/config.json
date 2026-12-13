@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "createdAt": "2026-12-13T10:20:05.632Z",
+        "reason": "Intentional: v1 design contract (docs/DECISIONS.md, site/README.md) is naked-2000s-HTML look — Times for serif, Arial for labels, #c0c0c0 chrome; the passport is a period artefact, not a modern UI"
+      }
+    ]
+  }
+}
