@@ -1,0 +1,176 @@
+{
+ "code": "KZ",
+ "name": {
+  "ru": "Казахстан",
+  "en": "Kazakhstan"
+ },
+ "window": {
+  "from": 1994,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "kz-1994-01",
+   "year": 1994,
+   "era": "pioneers",
+   "title": {
+    "ru": "Домен .kz зарегистрирован"
+   },
+   "blurb": {
+    "ru": "19 сентября 1994 года домен .kz официально регистрируется как национальный домен Казахстана — точка отсчёта Казнета."
+   },
+   "tags": [
+    "domains",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/.kz",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-1996-02",
+   "year": 1996,
+   "era": "pioneers",
+   "title": {
+    "ru": "Портал Lyakhov.kz"
+   },
+   "blurb": {
+    "ru": "24 декабря 1996 года Александр Ляхов открывает Lyakhov.kz — «Большую энциклопедию Казнета», первый каталог казахстанских сайтов."
+   },
+   "tags": [
+    "search",
+    "domains"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-1998-03",
+   "year": 1998,
+   "era": "dial-up",
+   "title": {
+    "ru": "Первый сайт на казахском"
+   },
+   "blurb": {
+    "ru": "В июне 1998 года появляется первый сайт на казахском языке, а затем и первый интернет-магазин — Казнет становится двуязычным."
+   },
+   "tags": [
+    "domains",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-1999-04",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "ru": "Создан KazNIC"
+   },
+   "blurb": {
+    "ru": "В 1999 году IANA создаёт Казахстанский сетевой информационный центр, который становится администратором домена .kz."
+   },
+   "tags": [
+    "domains",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-2004-05",
+   "year": 2004,
+   "era": "forums",
+   "title": {
+    "ru": "KAITK и передача .kz"
+   },
+   "blurb": {
+    "ru": "В 2004 году создаётся Казахстанская ассоциация IT-компаний, а домен .kz переходит под контроль государственного агентства."
+   },
+   "tags": [
+    "domains",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-2011-06",
+   "year": 2011,
+   "era": "social",
+   "title": {
+    "ru": "Google ушёл с google.kz"
+   },
+   "blurb": {
+    "ru": "В 2011 году власти требуют хранить сайты .kz внутри страны, и Google на месяц перенаправляет google.kz на google.com."
+   },
+   "tags": [
+    "search",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-2015-07",
+   "year": 2015,
+   "era": "social",
+   "title": {
+    "ru": "Попытка госсертификата"
+   },
+   "blurb": {
+    "ru": "В 2015 году Казахстан планирует обязательный государственный корневой сертификат для перехвата HTTPS, но откладывает проект из-за протестов."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kazakhstan_man-in-the-middle_attack",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-2019-08",
+   "year": 2019,
+   "era": "mobile",
+   "title": {
+    "ru": "Корневой сертификат внедрён"
+   },
+   "blurb": {
+    "ru": "В июле 2019 года операторы обязаны заставить абонентов установить госсертификат — легализованный перехват HTTPS-трафика."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-2022-09",
+   "year": 2022,
+   "era": "ai",
+   "title": {
+    "ru": "Пятидневное отключение интернета"
+   },
+   "blurb": {
+    "ru": "5 января 2022 года во время протестов интернет выключают по всей стране на несколько дней — один из самых длинных шатдаунов в мире."
+   },
+   "tags": [
+    "regulation",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2022_Kazakhstan_unrest",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

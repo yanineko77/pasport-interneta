@@ -1,0 +1,248 @@
+{
+ "code": "IN",
+ "name": {
+  "ru": "Индия",
+  "en": "India"
+ },
+ "window": {
+  "from": 1995,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "in-1995-01",
+   "year": 1995,
+   "era": "pioneers",
+   "title": {
+    "en": "VSNL opens public internet"
+   },
+   "blurb": {
+    "en": "On 15 August 1995 state-owned VSNL launches dial-up internet at 9.6 kbit/s for the public, ending a research-only network."
+   },
+   "tags": [
+    "hardware",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_India",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-1998-02",
+   "year": 1998,
+   "era": "dial-up",
+   "title": {
+    "en": "Private ISPs allowed"
+   },
+   "blurb": {
+    "en": "In 1998 the government ends VSNL's monopoly and licenses private ISPs, opening the market just as cybercafes spread across cities."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_India",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2000-03",
+   "year": 2000,
+   "era": "dial-up",
+   "title": {
+    "en": "IT Act creates cyberlaw"
+   },
+   "blurb": {
+    "en": "India's Information Technology Act 2000 gives legal force to electronic records and signatures and defines cyber offences for the first time."
+   },
+   "tags": [
+    "regulation",
+    "domains"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2010-04",
+   "year": 2010,
+   "era": "social",
+   "title": {
+    "en": "3G auction and mobile data"
+   },
+   "blurb": {
+    "en": "India auctions 3G spectrum in 2010 for 67,719 crore rupees, letting operators sell mobile data and starting the smartphone internet."
+   },
+   "tags": [
+    "mobile",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_India",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2010-05",
+   "year": 2010,
+   "era": "social",
+   "title": {
+    "en": "Aadhaar digital identity"
+   },
+   "blurb": {
+    "en": "The UIDAI issues the first Aadhaar number in September 2010; the biometric ID later underpins e-KYC and direct benefit payments."
+   },
+   "tags": [
+    "payments",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aadhaar",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2015-06",
+   "year": 2015,
+   "era": "social",
+   "title": {
+    "en": "Digital India programme"
+   },
+   "blurb": {
+    "en": "The government launches Digital India in July 2015 to connect villages, push e-governance and digitise payments."
+   },
+   "tags": [
+    "regulation",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Digital_India",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2016-07",
+   "year": 2016,
+   "era": "mobile",
+   "title": {
+    "en": "Jio makes data cheap"
+   },
+   "blurb": {
+    "en": "Reliance Jio launches 4G on 5 September 2016 with free calls and dirt-cheap data, cutting prices over 90% and adding 100 million users in months."
+   },
+   "tags": [
+    "mobile",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jio",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2016-08",
+   "year": 2016,
+   "era": "mobile",
+   "title": {
+    "en": "Net neutrality rules"
+   },
+   "blurb": {
+    "en": "In February 2016 TRAI bans discriminatory data pricing, after a campaign against Facebook's Free Basics kills the zero-rating plan."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Net_neutrality_in_India",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2018-09",
+   "year": 2018,
+   "era": "mobile",
+   "title": {
+    "en": "WhatsApp rumours and lynchings"
+   },
+   "blurb": {
+    "en": "In 2018 viral WhatsApp rumours lead to mob lynchings; WhatsApp caps forwards and India drafts stricter intermediary rules."
+   },
+   "tags": [
+    "messengers",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Indian_WhatsApp_lynchings",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2020-10",
+   "year": 2020,
+   "era": "mobile",
+   "title": {
+    "en": "TikTok and 58 apps banned"
+   },
+   "blurb": {
+    "en": "On 29 June 2020 India bans TikTok and 58 Chinese apps over data concerns, later making the ban permanent and boosting local rivals."
+   },
+   "tags": [
+    "regulation",
+    "video"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Censorship_of_TikTok",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2021-11",
+   "year": 2021,
+   "era": "mobile",
+   "title": {
+    "en": "IT Rules 2021"
+   },
+   "blurb": {
+    "en": "The 2021 IT Rules require large platforms to appoint India-based officers and trace message originators, tightening control over social media."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Information_Technology_Rules,_2021",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2022-12",
+   "year": 2022,
+   "era": "ai",
+   "title": {
+    "en": "5G services launch"
+   },
+   "blurb": {
+    "en": "India starts 5G in October 2022 after a 1.5 lakh crore rupee auction and rolls out the fastest 5G build anywhere in the world."
+   },
+   "tags": [
+    "mobile",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_India",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2023-13",
+   "year": 2023,
+   "era": "ai",
+   "title": {
+    "en": "DPDP Act"
+   },
+   "blurb": {
+    "en": "The Digital Personal Data Protection Act passes in August 2023, India's first comprehensive privacy law built on consent-based processing."
+   },
+   "tags": [
+    "regulation",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

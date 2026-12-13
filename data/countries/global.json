@@ -1,0 +1,266 @@
+{
+ "code": "XX",
+ "name": {
+  "ru": "Другая страна — общая история",
+  "en": "Other country — shared history"
+ },
+ "window": {
+  "from": 1989,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "xx-1989-01",
+   "year": 1989,
+   "era": "pioneers",
+   "title": {
+    "en": "Berners-Lee proposes the web"
+   },
+   "blurb": {
+    "en": "In March 1989 Tim Berners-Lee circulates a proposal at CERN for a hypertext system over the internet, the document that becomes the World Wide Web."
+   },
+   "tags": [
+    "search",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-1991-02",
+   "year": 1991,
+   "era": "pioneers",
+   "title": {
+    "en": "First website goes online"
+   },
+   "blurb": {
+    "en": "On 6 August 1991 the first public web page appears at CERN, explaining what the web is and how anyone can run their own server."
+   },
+   "tags": [
+    "domains",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/First_website",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-1993-03",
+   "year": 1993,
+   "era": "pioneers",
+   "title": {
+    "en": "CERN gives the web away"
+   },
+   "blurb": {
+    "en": "On 30 April 1993 CERN puts the web software in the public domain, so anybody can run a server for free and the web explodes."
+   },
+   "tags": [
+    "hardware",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-1995-04",
+   "year": 1995,
+   "era": "pioneers",
+   "title": {
+    "en": "Netscape's IPO"
+   },
+   "blurb": {
+    "en": "Netscape's August 1995 IPO values the two-year-old browser firm at 2.9 billion dollars on day one and starts the browser war with Microsoft."
+   },
+   "tags": [
+    "payments",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Netscape",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-1998-05",
+   "year": 1998,
+   "era": "dial-up",
+   "title": {
+    "en": "Google and PageRank"
+   },
+   "blurb": {
+    "en": "Google is incorporated in September 1998; ranking pages by inbound links turns search from a directory into a global utility."
+   },
+   "tags": [
+    "search",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Google",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-1999-06",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "en": "Napster and file sharing"
+   },
+   "blurb": {
+    "en": "Napster launches in June 1999 and lets millions swap MP3 files for free, forcing the music industry into a decade of lawsuits and reinvention."
+   },
+   "tags": [
+    "piracy",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Napster",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-2001-07",
+   "year": 2001,
+   "era": "dial-up",
+   "title": {
+    "en": "Wikipedia launches"
+   },
+   "blurb": {
+    "en": "Wikipedia goes live on 15 January 2001 as a freely editable encyclopedia and becomes the most consulted reference work on the web."
+   },
+   "tags": [
+    "search",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wikipedia",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-2005-08",
+   "year": 2005,
+   "era": "forums",
+   "title": {
+    "en": "YouTube starts video hosting"
+   },
+   "blurb": {
+    "en": "YouTube launches in February 2005, making video upload and embedding free; Google buys it for 1.65 billion dollars the next year."
+   },
+   "tags": [
+    "video",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/YouTube",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-2007-09",
+   "year": 2007,
+   "era": "forums",
+   "title": {
+    "en": "The iPhone changes the web"
+   },
+   "blurb": {
+    "en": "Apple's iPhone, on sale 29 June 2007, brings a real browser to phones and forces every website to become mobile-first."
+   },
+   "tags": [
+    "mobile",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-2008-10",
+   "year": 2008,
+   "era": "forums",
+   "title": {
+    "en": "Bitcoin whitepaper"
+   },
+   "blurb": {
+    "en": "On 31 October 2008 an anonymous author posts the Bitcoin paper, launching peer-to-peer money without a bank and the whole crypto wave."
+   },
+   "tags": [
+    "payments",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bitcoin",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-2012-11",
+   "year": 2012,
+   "era": "social",
+   "title": {
+    "en": "SOPA and PIPA blackout"
+   },
+   "blurb": {
+    "en": "On 18 January 2012 Wikipedia and thousands of sites go dark against US anti-piracy bills, the first mass online protest to kill legislation."
+   },
+   "tags": [
+    "regulation",
+    "piracy"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Protests_against_SOPA_and_PIPA",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-2013-12",
+   "year": 2013,
+   "era": "social",
+   "title": {
+    "en": "Snowden and mass surveillance"
+   },
+   "blurb": {
+    "en": "Edward Snowden's June 2013 leaks reveal PRISM and bulk data collection, triggering mass encryption adoption and new privacy laws."
+   },
+   "tags": [
+    "regulation",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Edward_Snowden",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-2018-13",
+   "year": 2018,
+   "era": "mobile",
+   "title": {
+    "en": "GDPR takes effect"
+   },
+   "blurb": {
+    "en": "On 25 May 2018 the EU's GDPR applies, forcing consent banners and data-protection officers on sites worldwide and setting a global standard."
+   },
+   "tags": [
+    "regulation",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "xx-2022-14",
+   "year": 2022,
+   "era": "ai",
+   "title": {
+    "en": "ChatGPT goes public"
+   },
+   "blurb": {
+    "en": "ChatGPT opens to the public on 30 November 2022 and reaches 100 million users within two months, starting the generative-AI race."
+   },
+   "tags": [
+    "ai",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/ChatGPT",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

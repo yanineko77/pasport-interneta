@@ -1,0 +1,230 @@
+{
+ "code": "DE",
+ "name": {
+  "ru": "Германия",
+  "en": "Germany"
+ },
+ "window": {
+  "from": 1994,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "de-1994-01",
+   "year": 1994,
+   "era": "pioneers",
+   "title": {
+    "en": "Spiegel Online goes live"
+   },
+   "blurb": {
+    "en": "On 25 October 1994 Der Spiegel puts its magazine on the web, the first news magazine online, one day before Time — German web journalism starts here."
+   },
+   "tags": [
+    "regulation",
+    "payments"
+   ],
+   "source": "https://de.wikipedia.org/wiki/Der_Spiegel_(online)",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-1996-02",
+   "year": 1996,
+   "era": "pioneers",
+   "title": {
+    "en": "T-Online starts service"
+   },
+   "blurb": {
+    "en": "Deutsche Telekom launches T-Online in 1996, bundling email, news and banking for its phone customers and taking millions of Germans online."
+   },
+   "tags": [
+    "messengers",
+    "hardware"
+   ],
+   "source": "https://de.wikipedia.org/wiki/T-Online",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-1999-03",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "en": "T-DSL brings broadband"
+   },
+   "blurb": {
+    "en": "On 1 July 1999 Deutsche Telekom starts T-DSL at 768 kbit/s, replacing dial-up and making Germany one of Europe's fastest broadband adopters."
+   },
+   "tags": [
+    "hardware",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Germany",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2000-04",
+   "year": 2000,
+   "era": "dial-up",
+   "title": {
+    "en": "UMTS spectrum auction"
+   },
+   "blurb": {
+    "en": "In August 2000 German carriers bid 50.8 billion euros for 3G licences, a world record that loaded them with debt but funded mobile data rollout."
+   },
+   "tags": [
+    "mobile",
+    "payments"
+   ],
+   "source": "https://de.wikipedia.org/wiki/Versteigerung_der_UMTS-Lizenzen_in_Deutschland",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2003-05",
+   "year": 2003,
+   "era": "dial-up",
+   "title": {
+    "en": "openBC, later Xing, launches"
+   },
+   "blurb": {
+    "en": "In 2003 Lars Hinrichs founds openBC, renamed Xing in 2006: Europe's first big business network, years before LinkedIn reached Germany."
+   },
+   "tags": [
+    "social",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Xing",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2005-06",
+   "year": 2005,
+   "era": "forums",
+   "title": {
+    "en": "StudiVZ clones Facebook"
+   },
+   "blurb": {
+    "en": "StudiVZ opens in October 2005 for German students and grows past 15 million members, becoming the country's biggest social network for a while."
+   },
+   "tags": [
+    "social",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/StudiVZ",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2009-07",
+   "year": 2009,
+   "era": "forums",
+   "title": {
+    "en": "Access-blocking law passed"
+   },
+   "blurb": {
+    "en": "In 2009 the Bundestag passes a law to block child-abuse sites by DNS, sparking the 'Zensursula' protests against state internet filtering."
+   },
+   "tags": [
+    "regulation",
+    "piracy"
+   ],
+   "source": "https://de.wikipedia.org/wiki/Zugangserschwerungsgesetz",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2011-08",
+   "year": 2011,
+   "era": "social",
+   "title": {
+    "en": "Blocking law repealed"
+   },
+   "blurb": {
+    "en": "In 2011 the government scraps the access-blocking law after mass protests and deletes the blacklists — a rare win for German net activism."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://de.wikipedia.org/wiki/Zugangserschwerungsgesetz",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2013-09",
+   "year": 2013,
+   "era": "social",
+   "title": {
+    "en": "NSA scandal hits Berlin"
+   },
+   "blurb": {
+    "en": "After Snowden, reports that the NSA tapped Angela Merkel's phone trigger a parliamentary inquiry and a push for European data protection."
+   },
+   "tags": [
+    "regulation",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2013_mass_surveillance_disclosures",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2015-10",
+   "year": 2015,
+   "era": "social",
+   "title": {
+    "en": "Data retention returns"
+   },
+   "blurb": {
+    "en": "In 2015 Germany reintroduces data retention after the EU directive fell, forcing providers to store telecom metadata for ten weeks."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://de.wikipedia.org/wiki/Vorratsdatenspeicherung",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2017-11",
+   "year": 2017,
+   "era": "mobile",
+   "title": {
+    "en": "NetzDG takes effect"
+   },
+   "blurb": {
+    "en": "The Network Enforcement Act of 2017 fines platforms up to 50 million euros for failing to delete clearly illegal hate speech fast enough."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Network_Enforcement_Act",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2020-12",
+   "year": 2020,
+   "era": "mobile",
+   "title": {
+    "en": "Corona-Warn-App released"
+   },
+   "blurb": {
+    "en": "Germany ships the Corona-Warn-App in June 2020 on Apple and Google exposure notification, downloaded tens of millions of times as a health tool."
+   },
+   "tags": [
+    "mobile",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Corona-Warn-App",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

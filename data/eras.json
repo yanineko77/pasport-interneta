@@ -1,0 +1,23 @@
+{
+  "current_year": 2026,
+  "eras": [
+    { "id": "pioneers", "from": 1988, "to": 1996,
+      "label": { "ru": "Первопроходцы", "en": "Pioneers" },
+      "hint": { "ru": "Было слышно, как поёт модем.", "en": "You could hear the modem sing." } },
+    { "id": "dial-up", "from": 1997, "to": 2003,
+      "label": { "ru": "Диалап", "en": "Dial-up" },
+      "hint": { "ru": "Считать минуты, пока не отключили.", "en": "Counting minutes before the line dropped." } },
+    { "id": "forums", "from": 2004, "to": 2009,
+      "label": { "ru": "Форумы и ADSL", "en": "Forums & DSL" },
+      "hint": { "ru": "Аватарка, подпись и тысяча сообщений.", "en": "An avatar, a signature and a thousand posts." } },
+    { "id": "social", "from": 2010, "to": 2015,
+      "label": { "ru": "Соцсети", "en": "Social networks" },
+      "hint": { "ru": "Стена, статусы, «в сети».", "en": "Wall, statuses, online dot." } },
+    { "id": "mobile", "from": 2016, "to": 2021,
+      "label": { "ru": "Мобильный интернет", "en": "Mobile internet" },
+      "hint": { "ru": "Интернет в кармане, мемы короче жизни.", "en": "The internet in a pocket, memes shorter than a breath." } },
+    { "id": "ai", "from": 2022, "to": 2026,
+      "label": { "ru": "Эпоха ИИ", "en": "AI era" },
+      "hint": { "ru": "Сначала спросить машину, потом человека.", "en": "Ask the machine first, the human later." } }
+  ]
+}

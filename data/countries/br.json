@@ -1,0 +1,230 @@
+{
+ "code": "BR",
+ "name": {
+  "ru": "Бразилия",
+  "en": "Brazil"
+ },
+ "window": {
+  "from": 1988,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "br-1988-01",
+   "year": 1988,
+   "era": "pioneers",
+   "title": {
+    "en": "RNP research network founded"
+   },
+   "blurb": {
+    "en": "In 1988 Brazilian universities form the National Research Network, linking Rio and Sao Paulo labs and laying the base for the country's internet."
+   },
+   "tags": [
+    "hardware",
+    "domains"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Brazil",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-1991-02",
+   "year": 1991,
+   "era": "pioneers",
+   "title": {
+    "en": "Brazil connects to the internet"
+   },
+   "blurb": {
+    "en": "In 1991 the RNP backbone goes live and Brazil becomes the first Latin American country with full internet access for research institutions."
+   },
+   "tags": [
+    "hardware",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Brazil",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-1995-03",
+   "year": 1995,
+   "era": "pioneers",
+   "title": {
+    "en": "Commercial internet opens"
+   },
+   "blurb": {
+    "en": "In May 1995 the government lets private providers sell internet access, ending the state monopoly and starting mass adoption."
+   },
+   "tags": [
+    "payments",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Brazil",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-1996-04",
+   "year": 1996,
+   "era": "pioneers",
+   "title": {
+    "en": "UOL launches"
+   },
+   "blurb": {
+    "en": "Universo Online opens in April 1996 and becomes Brazil's biggest portal, offering mail, news and later broadband to tens of millions."
+   },
+   "tags": [
+    "social",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/UOL",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2004-05",
+   "year": 2004,
+   "era": "forums",
+   "title": {
+    "en": "Orkut conquers Brazil"
+   },
+   "blurb": {
+    "en": "Google's Orkut, launched in January 2004, becomes a Brazilian obsession with tens of millions of local users and shapes the country's social habits."
+   },
+   "tags": [
+    "social",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Orkut",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2009-06",
+   "year": 2009,
+   "era": "forums",
+   "title": {
+    "en": "Marco Civil consultation"
+   },
+   "blurb": {
+    "en": "In 2009 the government opens an online consultation on the Marco Civil bill, crowdsourcing internet law and drawing thousands of comments."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Brazilian_Civil_Rights_Framework_for_the_Internet",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2014-07",
+   "year": 2014,
+   "era": "social",
+   "title": {
+    "en": "Marco Civil da Internet"
+   },
+   "blurb": {
+    "en": "Brazil passes the Marco Civil in April 2014, a civil-rights framework with net neutrality and data-retention rules after years of public debate."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Brazilian_Civil_Rights_Framework_for_the_Internet",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2015-08",
+   "year": 2015,
+   "era": "social",
+   "title": {
+    "en": "Court blocks WhatsApp"
+   },
+   "blurb": {
+    "en": "In December 2015 a Sao Paulo court blocks WhatsApp nationwide for 48 hours over a data dispute, the first of several such blackouts."
+   },
+   "tags": [
+    "messengers",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/WhatsApp",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2016-09",
+   "year": 2016,
+   "era": "mobile",
+   "title": {
+    "en": "WhatsApp blocked again"
+   },
+   "blurb": {
+    "en": "Brazilian courts block WhatsApp repeatedly in 2016, including a 72-hour shutdown, while rival Telegram gains millions of downloads."
+   },
+   "tags": [
+    "messengers",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/WhatsApp",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2018-10",
+   "year": 2018,
+   "era": "mobile",
+   "title": {
+    "en": "WhatsApp and the election"
+   },
+   "blurb": {
+    "en": "The 2018 election is fought on WhatsApp, with mass forwarded messages and paid blasts, triggering a fake-news inquiry in Congress."
+   },
+   "tags": [
+    "messengers",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2018_Brazilian_general_election",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2023-11",
+   "year": 2023,
+   "era": "ai",
+   "title": {
+    "en": "8 January riots and platforms"
+   },
+   "blurb": {
+    "en": "After the 8 January 2023 storming of Congress, courts order platforms to remove coup content and suspend dozens of accounts."
+   },
+   "tags": [
+    "social",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2023_Brazilian_Congress_attack",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2024-12",
+   "year": 2024,
+   "era": "ai",
+   "title": {
+    "en": "X blocked nationwide"
+   },
+   "blurb": {
+    "en": "In August 2024 a Supreme Court order blocks X in Brazil over unpaid fines and refused takedowns; the service returns in October after compliance."
+   },
+   "tags": [
+    "social",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Blocking_of_X_in_Brazil",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

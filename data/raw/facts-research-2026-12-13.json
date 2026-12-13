@@ -1,0 +1,1562 @@
+[
+ {
+  "country": "RU",
+  "facts": [
+   {
+    "year": 1990,
+    "event": "Relcom: первая сеть Рунета",
+    "blurb": "Кооператив «Демос» и Курчатовский институт создают Relcom и налаживают регулярную почту с Хельсинки — первая постоянная связь СССР с интернетом.",
+    "tags": [
+     "мессенджеры",
+     "железо"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/Релком"
+   },
+   {
+    "year": 1991,
+    "event": "Путч и первая онлайн-хроника",
+    "blurb": "Во время августовского путча Relcom рассылает новости по всему миру, пока КГБ глушит газеты: Рунет впервые работает как независимое СМИ.",
+    "tags": [
+     "железо",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Russia"
+   },
+   {
+    "year": 1994,
+    "event": "Домен .ru делегирован",
+    "blurb": "7 апреля 1994 года домен .ru официально делегирован России и зарегистрирован на РосНИИРОС — с этого дня существует национальный домен.",
+    "tags": [
+     "домены",
+     "железо"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/.ru"
+   },
+   {
+    "year": 1996,
+    "event": "Rambler — первая поисковая машина Рунета",
+    "blurb": "«Рамблер» запускает поиск по русским сайтам с учётом морфологии языка и на годы становится главной точкой входа в Рунет.",
+    "tags": [
+     "поиск",
+     "домены"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/Рамблер"
+   },
+   {
+    "year": 1997,
+    "event": "Запуск Яндекс.ру",
+    "blurb": "23 сентября 1997 года открывается yandex.ru: поиск с учётом русской морфологии превращает компанию в главный сервис Рунета.",
+    "tags": [
+     "поиск",
+     "железо"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/Яндекс"
+   },
+   {
+    "year": 2006,
+    "event": "Запуск ВКонтакте",
+    "blurb": "В октябре 2006 года Павел Дуров открывает «ВКонтакте», и клон Facebook становится главной соцсетью Рунета с десятками миллионов профилей.",
+    "tags": [
+     "соцсети",
+     "мессенджеры"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/ВКонтакте"
+   },
+   {
+    "year": 2011,
+    "event": "IPO Яндекса на NASDAQ",
+    "blurb": "В мае 2011 года Яндекс проводит IPO на NASDAQ и привлекает 1,3 млрд долларов — первое большое размещение российской интернет-компании.",
+    "tags": [
+     "поиск",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yandex"
+   },
+   {
+    "year": 2012,
+    "event": "Реестр запрещённых сайтов",
+    "blurb": "1 ноября 2012 года вступает в силу закон 139-ФЗ: Роскомнадзор получает право вносить сайты в чёрный реестр и блокировать их.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/Роскомнадзор"
+   },
+   {
+    "year": 2015,
+    "event": "Локализация персональных данных",
+    "blurb": "С 1 сентября 2015 года персональные данные россиян должны храниться на серверах внутри страны — первый шаг к изоляции Рунета.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Russia"
+   },
+   {
+    "year": 2016,
+    "event": "Пакет Яровой",
+    "blurb": "Госдума принимает антитеррористический пакет: операторы обязаны хранить переписку и трафик до полугода, а мессенджеры — давать ключи ФСБ.",
+    "tags": [
+     "цензура/регулирование",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yarovaya_law"
+   },
+   {
+    "year": 2018,
+    "event": "Блокировка Telegram",
+    "blurb": "Суд запрещает Telegram в России, и Роскомнадзор пытается блокировать его по IP: под удар попадают миллионы посторонних адресов.",
+    "tags": [
+     "мессенджеры",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Blocking_of_Telegram_in_Russia"
+   },
+   {
+    "year": 2019,
+    "event": "Закон о «суверенном интернете»",
+    "blurb": "90-ФЗ предписывает Роскомнадзору уметь отключать страну от глобальной сети и ставить DPI на операторов — проект ТСПУ запущен.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sovereign_Internet_Law"
+   },
+   {
+    "year": 2022,
+    "event": "Блокировка Instagram и Facebook",
+    "blurb": "В марте 2022 года Роскомнадзор блокирует Instagram и Facebook, а суд признаёт Meta экстремистской: аудитория уходит во «ВКонтакте» и Telegram.",
+    "tags": [
+     "соцсети",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Roskomnadzor"
+   },
+   {
+    "year": 2025,
+    "event": "Запрет звонков в WhatsApp и Telegram",
+    "blurb": "Летом 2025 года власти запрещают звонки в WhatsApp и Telegram и продвигают мессенджер MAX, обязательный к предустановке на смартфоны.",
+    "tags": [
+     "мессенджеры",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Russia"
+   }
+  ]
+ },
+ {
+  "country": "US",
+  "facts": [
+   {
+    "year": 1988,
+    "event": "Morris worm hits the internet",
+    "blurb": "On 2 November 1988 the Morris worm infects thousands of ARPANET machines within hours, prompting the first US cybercrime conviction and CERT.",
+    "tags": [
+     "железо",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Morris_worm"
+   },
+   {
+    "year": 1991,
+    "event": "NSFNET opens to commercial traffic",
+    "blurb": "In 1991 the NSF lifts its ban on commercial use of the NSFNET backbone, letting firms sell internet access and turning a research net into a market.",
+    "tags": [
+     "железо",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/NSFNET"
+   },
+   {
+    "year": 1993,
+    "event": "NCSA Mosaic browser released",
+    "blurb": "Mosaic, released in April 1993, adds inline images and clickable pages, making the web usable for non-scientists and sparking the first browser boom.",
+    "tags": [
+     "железо",
+     "поиск"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mosaic_(web_browser)"
+   },
+   {
+    "year": 1995,
+    "event": "Amazon and eBay start selling online",
+    "blurb": "Amazon opens in July 1995 and eBay in September: two startups prove people will buy goods from strangers through a browser, inventing e-commerce.",
+    "tags": [
+     "платежи",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Amazon_(company)"
+   },
+   {
+    "year": 1996,
+    "event": "Section 230 shields platforms",
+    "blurb": "The Communications Decency Act passes in February 1996; its Section 230 later lets platforms host user content without being sued for it.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Section_230"
+   },
+   {
+    "year": 1998,
+    "event": "Google is founded",
+    "blurb": "Larry Page and Sergey Brin incorporate Google in September 1998 and launch PageRank, ranking pages by links and beating hand-made web directories.",
+    "tags": [
+     "поиск",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Google"
+   },
+   {
+    "year": 1999,
+    "event": "Napster launches peer-to-peer",
+    "blurb": "Napster, released in June 1999, lets users trade MP3 files directly and signs tens of millions of users, breaking the music industry's business model.",
+    "tags": [
+     "пиратство",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Napster"
+   },
+   {
+    "year": 2000,
+    "event": "Dot-com bubble bursts",
+    "blurb": "In March 2000 the NASDAQ peaks and then halves; hundreds of internet startups die, ending the first web euphoria and reshaping the industry.",
+    "tags": [
+     "платежи",
+     "поиск"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dot-com_bubble"
+   },
+   {
+    "year": 2004,
+    "event": "Facebook and Gmail launch",
+    "blurb": "Facebook opens to Harvard students in February 2004 and Google releases Gmail on 1 April with 1 GB of storage, resetting free webmail standards.",
+    "tags": [
+     "соцсети",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Facebook"
+   },
+   {
+    "year": 2005,
+    "event": "YouTube opens video hosting",
+    "blurb": "YouTube launches in February 2005 and makes uploading and embedding video trivial; Google buys it 21 months later for 1.65 billion dollars.",
+    "tags": [
+     "видеохостинг",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/YouTube"
+   },
+   {
+    "year": 2007,
+    "event": "Apple introduces the iPhone",
+    "blurb": "The iPhone goes on sale on 29 June 2007 with a desktop-class browser, shifting the internet from keyboards and mice to fingers and apps.",
+    "tags": [
+     "мобильный",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+   },
+   {
+    "year": 2013,
+    "event": "Snowden reveals mass surveillance",
+    "blurb": "In June 2013 Edward Snowden leaks PRISM and bulk-collection documents, exposing NSA access to user data at Google, Facebook and telecom carriers.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/PRISM"
+   },
+   {
+    "year": 2017,
+    "event": "Net neutrality is repealed",
+    "blurb": "In December 2017 the FCC votes to drop net neutrality rules, letting US carriers prioritise or throttle traffic; the rules return again in 2024.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Net_neutrality_in_the_United_States"
+   },
+   {
+    "year": 2021,
+    "event": "Facebook rebrands as Meta",
+    "blurb": "In October 2021 Facebook renames itself Meta and bets the company on the metaverse, while its apps keep serving three billion users every month.",
+    "tags": [
+     "соцсети",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Meta_Platforms"
+   }
+  ]
+ },
+ {
+  "country": "DE",
+  "facts": [
+   {
+    "year": 1994,
+    "event": "Spiegel Online goes live",
+    "blurb": "On 25 October 1994 Der Spiegel puts its magazine on the web, the first news magazine online, one day before Time — German web journalism starts here.",
+    "tags": [
+     "цензура/регулирование",
+     "платежи"
+    ],
+    "source": "https://de.wikipedia.org/wiki/Der_Spiegel_(online)"
+   },
+   {
+    "year": 1996,
+    "event": "T-Online starts service",
+    "blurb": "Deutsche Telekom launches T-Online in 1996, bundling email, news and banking for its phone customers and taking millions of Germans online.",
+    "tags": [
+     "мессенджеры",
+     "железо"
+    ],
+    "source": "https://de.wikipedia.org/wiki/T-Online"
+   },
+   {
+    "year": 1999,
+    "event": "T-DSL brings broadband",
+    "blurb": "On 1 July 1999 Deutsche Telekom starts T-DSL at 768 kbit/s, replacing dial-up and making Germany one of Europe's fastest broadband adopters.",
+    "tags": [
+     "железо",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Germany"
+   },
+   {
+    "year": 2000,
+    "event": "UMTS spectrum auction",
+    "blurb": "In August 2000 German carriers bid 50.8 billion euros for 3G licences, a world record that loaded them with debt but funded mobile data rollout.",
+    "tags": [
+     "мобильный",
+     "платежи"
+    ],
+    "source": "https://de.wikipedia.org/wiki/Versteigerung_der_UMTS-Lizenzen_in_Deutschland"
+   },
+   {
+    "year": 2003,
+    "event": "openBC, later Xing, launches",
+    "blurb": "In 2003 Lars Hinrichs founds openBC, renamed Xing in 2006: Europe's first big business network, years before LinkedIn reached Germany.",
+    "tags": [
+     "соцсети",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Xing"
+   },
+   {
+    "year": 2005,
+    "event": "StudiVZ clones Facebook",
+    "blurb": "StudiVZ opens in October 2005 for German students and grows past 15 million members, becoming the country's biggest social network for a while.",
+    "tags": [
+     "соцсети",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/StudiVZ"
+   },
+   {
+    "year": 2009,
+    "event": "Access-blocking law passed",
+    "blurb": "In 2009 the Bundestag passes a law to block child-abuse sites by DNS, sparking the 'Zensursula' protests against state internet filtering.",
+    "tags": [
+     "цензура/регулирование",
+     "пиратство"
+    ],
+    "source": "https://de.wikipedia.org/wiki/Zugangserschwerungsgesetz"
+   },
+   {
+    "year": 2011,
+    "event": "Blocking law repealed",
+    "blurb": "In 2011 the government scraps the access-blocking law after mass protests and deletes the blacklists — a rare win for German net activism.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://de.wikipedia.org/wiki/Zugangserschwerungsgesetz"
+   },
+   {
+    "year": 2013,
+    "event": "NSA scandal hits Berlin",
+    "blurb": "After Snowden, reports that the NSA tapped Angela Merkel's phone trigger a parliamentary inquiry and a push for European data protection.",
+    "tags": [
+     "цензура/регулирование",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2013_mass_surveillance_disclosures"
+   },
+   {
+    "year": 2015,
+    "event": "Data retention returns",
+    "blurb": "In 2015 Germany reintroduces data retention after the EU directive fell, forcing providers to store telecom metadata for ten weeks.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://de.wikipedia.org/wiki/Vorratsdatenspeicherung"
+   },
+   {
+    "year": 2017,
+    "event": "NetzDG takes effect",
+    "blurb": "The Network Enforcement Act of 2017 fines platforms up to 50 million euros for failing to delete clearly illegal hate speech fast enough.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Network_Enforcement_Act"
+   },
+   {
+    "year": 2020,
+    "event": "Corona-Warn-App released",
+    "blurb": "Germany ships the Corona-Warn-App in June 2020 on Apple and Google exposure notification, downloaded tens of millions of times as a health tool.",
+    "tags": [
+     "мобильный",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Corona-Warn-App"
+   }
+  ]
+ },
+ {
+  "country": "FR",
+  "facts": [
+   {
+    "year": 1988,
+    "event": "France joins NSFNET by satellite",
+    "blurb": "On 8 August 1988 INRIA links Sophia-Antipolis to the NSFNET over a leased satellite line — the first international connection to the US research net.",
+    "tags": [
+     "железо",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_France"
+   },
+   {
+    "year": 1992,
+    "event": "Public internet access begins",
+    "blurb": "In 1992 French Data Network and Altern let ordinary users dial into the internet for email and Usenet, years before the web reached France.",
+    "tags": [
+     "мессенджеры",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_France"
+   },
+   {
+    "year": 1994,
+    "event": "First commercial ISPs open",
+    "blurb": "WorldNet opens in February 1994 and FranceNet in June, the first French providers selling internet access to the general public.",
+    "tags": [
+     "железо",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_France"
+   },
+   {
+    "year": 2002,
+    "event": "Freebox invents triple play",
+    "blurb": "Free ships the Freebox in 2002, bundling broadband, VoIP calls and TV for one price and forcing every French ISP to copy the triple-play model.",
+    "tags": [
+     "железо",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Freebox"
+   },
+   {
+    "year": 2005,
+    "event": "Dailymotion launches",
+    "blurb": "Dailymotion goes live in March 2005 as a French answer to YouTube and grows into one of the largest video sites in Europe.",
+    "tags": [
+     "видеохостинг",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Dailymotion"
+   },
+   {
+    "year": 2009,
+    "event": "Hadopi anti-piracy law",
+    "blurb": "In 2009 France passes Hadopi, cutting internet access for repeat file-sharers after warnings — the strictest graduated-response law in Europe.",
+    "tags": [
+     "пиратство",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/HADOPI_law"
+   },
+   {
+    "year": 2015,
+    "event": "Loi renseignement",
+    "blurb": "The 2015 intelligence law legalises bulk collection of connection metadata and lets the prime minister authorise taps without a judge.",
+    "tags": [
+     "цензура/регулирование",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Intelligence_Act_(France)"
+   },
+   {
+    "year": 2016,
+    "event": "Loi République numérique",
+    "blurb": "The 2016 digital republic law opens public data, writes net neutrality into statute and adds a right to control your accounts after death.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Loi_pour_une_République_numérique"
+   },
+   {
+    "year": 2019,
+    "event": "Taxe GAFA enacted",
+    "blurb": "France imposes a 3% tax on large platforms' local revenue in 2019, triggering a US trade threat and opening the global digital-tax debate.",
+    "tags": [
+     "платежи",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Digital_Services_Tax"
+   },
+   {
+    "year": 2020,
+    "event": "Loi Avia struck down",
+    "blurb": "The 2020 hate-speech law obliging platforms to delete flagged content within 24 hours is struck down by the Constitutional Council as disproportionate.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Loi_Avia"
+   },
+   {
+    "year": 2022,
+    "event": "ARCOM replaces CSA and Hadopi",
+    "blurb": "On 1 January 2022 ARCOM merges the broadcast regulator and Hadopi, becoming France's single watchdog for platforms, piracy and media.",
+    "tags": [
+     "цензура/регулирование",
+     "пиратство"
+    ],
+    "source": "https://fr.wikipedia.org/wiki/Autorité_de_régulation_de_la_communication_audiovisuelle_et_numérique"
+   },
+   {
+    "year": 2024,
+    "event": "Loi SREN",
+    "blurb": "The 2024 SREN law adds mandatory age verification for porn sites, cloud-sovereignty rules and new powers against online scams.",
+    "tags": [
+     "цензура/регулирование",
+     "пиратство"
+    ],
+    "source": "https://fr.wikipedia.org/wiki/Loi_visant_à_sécuriser_et_réguler_l'espace_numérique"
+   }
+  ]
+ },
+ {
+  "country": "UK",
+  "facts": [
+   {
+    "year": 1989,
+    "event": "JANET links to NSFNET",
+    "blurb": "In 1989 Britain's academic network JANET connects to the American NSFNET, opening regular internet traffic between UK universities and the US.",
+    "tags": [
+     "железо",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/JANET"
+   },
+   {
+    "year": 1991,
+    "event": "JANET adopts TCP/IP",
+    "blurb": "JANET switches from Coloured Book protocols to TCP/IP in 1991, putting UK universities on the same internet as the rest of the world.",
+    "tags": [
+     "железо",
+     "домены"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_the_United_Kingdom"
+   },
+   {
+    "year": 1996,
+    "event": "Nominet takes over .uk",
+    "blurb": "Willie Black and John Carey found Nominet in 1996, running .uk as the first professionally managed country domain and a model for other registries.",
+    "tags": [
+     "домены",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nominet_UK"
+   },
+   {
+    "year": 1997,
+    "event": "BBC Online launches",
+    "blurb": "The BBC opens its website in 1997 after winning permission to spend licence-fee money on it, creating one of the world's most visited news sites.",
+    "tags": [
+     "цензура/регулирование",
+     "видеохостинг"
+    ],
+    "source": "https://en.wikipedia.org/wiki/BBC_Online"
+   },
+   {
+    "year": 1998,
+    "event": "Freeserve launches free ISP",
+    "blurb": "Freeserve goes live in September 1998 with no subscription fee, signing 1.5 million users in months and forcing rivals to drop hourly charges.",
+    "tags": [
+     "платежи",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Freeserve"
+   },
+   {
+    "year": 2000,
+    "event": "Boo.com collapses",
+    "blurb": "Fashion retailer Boo.com burns through 135 million dollars and folds in May 2000, becoming Britain's symbol of dot-com excess.",
+    "tags": [
+     "платежи",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Boo.com"
+   },
+   {
+    "year": 2007,
+    "event": "BBC iPlayer launches",
+    "blurb": "BBC iPlayer opens on 25 December 2007 and makes catch-up TV normal, pushing British broadcasters and ISPs to rebuild for streaming video.",
+    "tags": [
+     "видеохостинг",
+     "мобильный"
+    ],
+    "source": "https://en.wikipedia.org/wiki/BBC_iPlayer"
+   },
+   {
+    "year": 2010,
+    "event": "Digital Economy Act",
+    "blurb": "The 2010 Digital Economy Act adds site blocking and graduated warnings for piracy and shapes UK copyright enforcement for a decade.",
+    "tags": [
+     "пиратство",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Digital_Economy_Act_2010"
+   },
+   {
+    "year": 2011,
+    "event": "Riots coordinated on BBM",
+    "blurb": "During the August 2011 riots BlackBerry Messenger becomes the coordination tool, prompting calls to shut social media and a police monitoring unit.",
+    "tags": [
+     "мессенджеры",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2011_England_riots"
+   },
+   {
+    "year": 2013,
+    "event": "Snooper's charter proposed",
+    "blurb": "After Snowden the government drafts a Communications Data Bill forcing ISPs to log every user's web visits; the coalition blocks it in 2013.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Communications_Data_Bill"
+   },
+   {
+    "year": 2016,
+    "event": "Investigatory Powers Act",
+    "blurb": "The 2016 Investigatory Powers Act legalises bulk data collection and obliges ISPs to keep customers' browsing histories for twelve months.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Investigatory_Powers_Act_2016"
+   },
+   {
+    "year": 2019,
+    "event": "Online Harms white paper",
+    "blurb": "The 2019 white paper proposes a statutory duty of care for platforms, the blueprint that later becomes the Online Safety Act.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Online_Harms_White_Paper"
+   },
+   {
+    "year": 2023,
+    "event": "Online Safety Act",
+    "blurb": "The Online Safety Act becomes law in October 2023, making platforms liable for illegal content and requiring age checks for harmful material.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Online_Safety_Act_2023"
+   },
+   {
+    "year": 2025,
+    "event": "Age verification enforced",
+    "blurb": "From 25 July 2025 UK sites must verify age for porn and other content, the first mass deployment of the Act's checks and a template worldwide.",
+    "tags": [
+     "цензура/регулирование",
+     "мобильный"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Online_age_verification_in_the_United_Kingdom"
+   }
+  ]
+ },
+ {
+  "country": "CN",
+  "facts": [
+   {
+    "year": 1994,
+    "event": "China joins the global internet",
+    "blurb": "On 20 April 1994 the NCFC network in Beijing gets a full TCP/IP link to the internet, ending years of email-only access for Chinese researchers.",
+    "tags": [
+     "железо",
+     "домены"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_China"
+   },
+   {
+    "year": 1998,
+    "event": "Sina and Sohu portals launch",
+    "blurb": "In 1998 Chinese portals such as Sina and Sohu launch, aggregating news, mail and forums for a fast-growing dial-up audience.",
+    "tags": [
+     "соцсети",
+     "поиск"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sina_Corp"
+   },
+   {
+    "year": 1999,
+    "event": "Tencent launches QQ",
+    "blurb": "Tencent releases OICQ, later renamed QQ, in February 1999; the messenger becomes China's default chat tool with hundreds of millions of accounts.",
+    "tags": [
+     "мессенджеры",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Tencent_QQ"
+   },
+   {
+    "year": 2000,
+    "event": "Baidu search engine",
+    "blurb": "Robin Li and Eric Xu found Baidu in January 2000; it beats Google in China by indexing Chinese pages and localising results.",
+    "tags": [
+     "поиск",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Baidu"
+   },
+   {
+    "year": 2003,
+    "event": "Taobao takes on eBay",
+    "blurb": "Alibaba launches Taobao in May 2003 with free listings and escrow payments, beating eBay in China and making online shopping mass-market.",
+    "tags": [
+     "платежи",
+     "мобильный"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Taobao"
+   },
+   {
+    "year": 2003,
+    "event": "Great Firewall takes shape",
+    "blurb": "China's filtering becomes systematic around 2003, a date historians still debate, blocking foreign sites at the backbone with DNS and packet tricks.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Great_Firewall"
+   },
+   {
+    "year": 2004,
+    "event": "Alipay launches",
+    "blurb": "Alipay spins out of Taobao in 2004 as an escrow payment service; by the 2010s QR payments make Chinese cities almost cashless.",
+    "tags": [
+     "платежи",
+     "мобильный"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alipay"
+   },
+   {
+    "year": 2009,
+    "event": "Sina Weibo",
+    "blurb": "Sina launches Weibo in August 2009 after Twitter is blocked, creating China's own microblog, which peaks around 300 million users.",
+    "tags": [
+     "соцсети",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Sina_Weibo"
+   },
+   {
+    "year": 2011,
+    "event": "WeChat launches",
+    "blurb": "Tencent releases WeChat on 21 January 2011; it grows into a super-app with chat, payments and mini-programs used by a billion people.",
+    "tags": [
+     "мессенджеры",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/WeChat"
+   },
+   {
+    "year": 2014,
+    "event": "Alibaba's record IPO",
+    "blurb": "Alibaba lists on the New York Stock Exchange in September 2014 raising 25 billion dollars, the largest IPO ever, as Chinese e-commerce goes global.",
+    "tags": [
+     "платежи",
+     "мобильный"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Alibaba_Group"
+   },
+   {
+    "year": 2016,
+    "event": "Douyin, later TikTok, launches",
+    "blurb": "ByteDance releases Douyin in September 2016 with algorithmic short video; its international twin TikTok becomes a global phenomenon.",
+    "tags": [
+     "видеохостинг",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/TikTok"
+   },
+   {
+    "year": 2017,
+    "event": "Cybersecurity Law",
+    "blurb": "China's Cybersecurity Law takes effect on 1 June 2017, requiring data localisation, real-name registration and security reviews.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Cybersecurity_Law_of_the_People%27s_Republic_of_China"
+   },
+   {
+    "year": 2021,
+    "event": "Personal Information Protection Law",
+    "blurb": "The PIPL passes in August 2021, China's GDPR-style rules on consent, profiling and cross-border data transfer, effective that November.",
+    "tags": [
+     "цензура/регулирование",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Personal_Information_Protection_Law_of_the_People%27s_Republic_of_China"
+   },
+   {
+    "year": 2025,
+    "event": "DeepSeek R1 shocks markets",
+    "blurb": "DeepSeek releases its R1 model in January 2025, matching US rivals at a fraction of the cost and wiping billions off AI stocks in a day.",
+    "tags": [
+     "ИИ",
+     "поиск"
+    ],
+    "source": "https://en.wikipedia.org/wiki/DeepSeek"
+   }
+  ]
+ },
+ {
+  "country": "JP",
+  "facts": [
+   {
+    "year": 1992,
+    "event": "IIJ, Japan's first commercial ISP",
+    "blurb": "In December 1992 Jun Murai and partners found Internet Initiative Japan, the country's first commercial internet provider for companies.",
+    "tags": [
+     "железо",
+     "домены"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_Initiative_Japan"
+   },
+   {
+    "year": 1995,
+    "event": "Windows 95 internet boom",
+    "blurb": "Windows 95 arrives in Japan in late 1995 and, with cheap dial-up, turns the internet from a university tool into a mass consumer habit.",
+    "tags": [
+     "железо",
+     "мобильный"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Japan"
+   },
+   {
+    "year": 1996,
+    "event": "Yahoo! Japan opens",
+    "blurb": "Yahoo! Japan launches in April 1996 as a joint venture with SoftBank and becomes the country's dominant portal and search entry point.",
+    "tags": [
+     "поиск",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Yahoo!_Japan"
+   },
+   {
+    "year": 1999,
+    "event": "i-mode puts internet on phones",
+    "blurb": "NTT DoCoMo launches i-mode in February 1999, the world's first mass mobile internet service, reaching 40 million subscribers by 2004.",
+    "tags": [
+     "мобильный",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/I-mode"
+   },
+   {
+    "year": 1999,
+    "event": "2channel opens",
+    "blurb": "Hiroyuki Nishimura starts 2channel in 1999; the anonymous textboard creates Japanese net culture and the raw material of its memes.",
+    "tags": [
+     "мемы",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2channel"
+   },
+   {
+    "year": 2001,
+    "event": "Yahoo! BB price war",
+    "blurb": "SoftBank launches Yahoo! BB ADSL in 2001 at a third of the going price, sparking a price war that made Japan one of the world's fastest nations.",
+    "tags": [
+     "железо",
+     "платежи"
+    ],
+    "source": "https://ja.wikipedia.org/wiki/Yahoo!_BB"
+   },
+   {
+    "year": 2004,
+    "event": "mixi social network",
+    "blurb": "mixi launches in 2004 as an invite-only social network and grows past 20 million users, Japan's first mainstream SNS.",
+    "tags": [
+     "соцсети",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mixi"
+   },
+   {
+    "year": 2006,
+    "event": "Niconico video",
+    "blurb": "Niconico Douga starts in December 2006 with comments scrolling over the video, inventing the danmaku format later copied worldwide.",
+    "tags": [
+     "видеохостинг",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Niconico"
+   },
+   {
+    "year": 2008,
+    "event": "iPhone arrives in Japan",
+    "blurb": "SoftBank brings the iPhone 3G to Japan in July 2008, and app culture finally cracks a market built on carrier portals.",
+    "tags": [
+     "мобильный",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Japan"
+   },
+   {
+    "year": 2011,
+    "event": "LINE messenger",
+    "blurb": "After the 2011 earthquake NHN Japan ships LINE in June 2011; stickers and free calls make it the country's default messenger.",
+    "tags": [
+     "мессенджеры",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Line_(software)"
+   },
+   {
+    "year": 2019,
+    "event": "Z Holdings and LINE merge",
+    "blurb": "Yahoo Japan's parent and LINE agree in November 2019 to merge, creating one Japanese platform with search, payments and chat.",
+    "tags": [
+     "соцсети",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Z_Holdings"
+   },
+   {
+    "year": 2020,
+    "event": "5G commercial launch",
+    "blurb": "Japanese carriers launch 5G commercially in March 2020, after the government pressed operators to cut prices and speed up coverage.",
+    "tags": [
+     "мобильный",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Japan"
+   },
+   {
+    "year": 2021,
+    "event": "Digital Agency created",
+    "blurb": "Japan launches its Digital Agency in September 2021 to fix fragmented government IT, after slow COVID systems exposed the problem.",
+    "tags": [
+     "цензура/регулирование",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Digital_Agency"
+   }
+  ]
+ },
+ {
+  "country": "BR",
+  "facts": [
+   {
+    "year": 1988,
+    "event": "RNP research network founded",
+    "blurb": "In 1988 Brazilian universities form the National Research Network, linking Rio and Sao Paulo labs and laying the base for the country's internet.",
+    "tags": [
+     "железо",
+     "домены"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Brazil"
+   },
+   {
+    "year": 1991,
+    "event": "Brazil connects to the internet",
+    "blurb": "In 1991 the RNP backbone goes live and Brazil becomes the first Latin American country with full internet access for research institutions.",
+    "tags": [
+     "железо",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Brazil"
+   },
+   {
+    "year": 1995,
+    "event": "Commercial internet opens",
+    "blurb": "In May 1995 the government lets private providers sell internet access, ending the state monopoly and starting mass adoption.",
+    "tags": [
+     "платежи",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Brazil"
+   },
+   {
+    "year": 1996,
+    "event": "UOL launches",
+    "blurb": "Universo Online opens in April 1996 and becomes Brazil's biggest portal, offering mail, news and later broadband to tens of millions.",
+    "tags": [
+     "соцсети",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/UOL"
+   },
+   {
+    "year": 2004,
+    "event": "Orkut conquers Brazil",
+    "blurb": "Google's Orkut, launched in January 2004, becomes a Brazilian obsession with tens of millions of local users and shapes the country's social habits.",
+    "tags": [
+     "соцсети",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Orkut"
+   },
+   {
+    "year": 2009,
+    "event": "Marco Civil consultation",
+    "blurb": "In 2009 the government opens an online consultation on the Marco Civil bill, crowdsourcing internet law and drawing thousands of comments.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Civil_Rights_Framework_for_the_Internet"
+   },
+   {
+    "year": 2014,
+    "event": "Marco Civil da Internet",
+    "blurb": "Brazil passes the Marco Civil in April 2014, a civil-rights framework with net neutrality and data-retention rules after years of public debate.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Brazilian_Civil_Rights_Framework_for_the_Internet"
+   },
+   {
+    "year": 2015,
+    "event": "Court blocks WhatsApp",
+    "blurb": "In December 2015 a Sao Paulo court blocks WhatsApp nationwide for 48 hours over a data dispute, the first of several such blackouts.",
+    "tags": [
+     "мессенджеры",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/WhatsApp"
+   },
+   {
+    "year": 2016,
+    "event": "WhatsApp blocked again",
+    "blurb": "Brazilian courts block WhatsApp repeatedly in 2016, including a 72-hour shutdown, while rival Telegram gains millions of downloads.",
+    "tags": [
+     "мессенджеры",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/WhatsApp"
+   },
+   {
+    "year": 2018,
+    "event": "WhatsApp and the election",
+    "blurb": "The 2018 election is fought on WhatsApp, with mass forwarded messages and paid blasts, triggering a fake-news inquiry in Congress.",
+    "tags": [
+     "мессенджеры",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2018_Brazilian_general_election"
+   },
+   {
+    "year": 2023,
+    "event": "8 January riots and platforms",
+    "blurb": "After the 8 January 2023 storming of Congress, courts order platforms to remove coup content and suspend dozens of accounts.",
+    "tags": [
+     "соцсети",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2023_Brazilian_Congress_attack"
+   },
+   {
+    "year": 2024,
+    "event": "X blocked nationwide",
+    "blurb": "In August 2024 a Supreme Court order blocks X in Brazil over unpaid fines and refused takedowns; the service returns in October after compliance.",
+    "tags": [
+     "соцсети",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Blocking_of_X_in_Brazil"
+   }
+  ]
+ },
+ {
+  "country": "IN",
+  "facts": [
+   {
+    "year": 1995,
+    "event": "VSNL opens public internet",
+    "blurb": "On 15 August 1995 state-owned VSNL launches dial-up internet at 9.6 kbit/s for the public, ending a research-only network.",
+    "tags": [
+     "железо",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_India"
+   },
+   {
+    "year": 1998,
+    "event": "Private ISPs allowed",
+    "blurb": "In 1998 the government ends VSNL's monopoly and licenses private ISPs, opening the market just as cybercafes spread across cities.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_India"
+   },
+   {
+    "year": 2000,
+    "event": "IT Act creates cyberlaw",
+    "blurb": "India's Information Technology Act 2000 gives legal force to electronic records and signatures and defines cyber offences for the first time.",
+    "tags": [
+     "цензура/регулирование",
+     "домены"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Information_Technology_Act,_2000"
+   },
+   {
+    "year": 2010,
+    "event": "3G auction and mobile data",
+    "blurb": "India auctions 3G spectrum in 2010 for 67,719 crore rupees, letting operators sell mobile data and starting the smartphone internet.",
+    "tags": [
+     "мобильный",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_India"
+   },
+   {
+    "year": 2010,
+    "event": "Aadhaar digital identity",
+    "blurb": "The UIDAI issues the first Aadhaar number in September 2010; the biometric ID later underpins e-KYC and direct benefit payments.",
+    "tags": [
+     "платежи",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Aadhaar"
+   },
+   {
+    "year": 2015,
+    "event": "Digital India programme",
+    "blurb": "The government launches Digital India in July 2015 to connect villages, push e-governance and digitise payments.",
+    "tags": [
+     "цензура/регулирование",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Digital_India"
+   },
+   {
+    "year": 2016,
+    "event": "Jio makes data cheap",
+    "blurb": "Reliance Jio launches 4G on 5 September 2016 with free calls and dirt-cheap data, cutting prices over 90% and adding 100 million users in months.",
+    "tags": [
+     "мобильный",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Jio"
+   },
+   {
+    "year": 2016,
+    "event": "Net neutrality rules",
+    "blurb": "In February 2016 TRAI bans discriminatory data pricing, after a campaign against Facebook's Free Basics kills the zero-rating plan.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Net_neutrality_in_India"
+   },
+   {
+    "year": 2018,
+    "event": "WhatsApp rumours and lynchings",
+    "blurb": "In 2018 viral WhatsApp rumours lead to mob lynchings; WhatsApp caps forwards and India drafts stricter intermediary rules.",
+    "tags": [
+     "мессенджеры",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Indian_WhatsApp_lynchings"
+   },
+   {
+    "year": 2020,
+    "event": "TikTok and 58 apps banned",
+    "blurb": "On 29 June 2020 India bans TikTok and 58 Chinese apps over data concerns, later making the ban permanent and boosting local rivals.",
+    "tags": [
+     "цензура/регулирование",
+     "видеохостинг"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Censorship_of_TikTok"
+   },
+   {
+    "year": 2021,
+    "event": "IT Rules 2021",
+    "blurb": "The 2021 IT Rules require large platforms to appoint India-based officers and trace message originators, tightening control over social media.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Information_Technology_Rules,_2021"
+   },
+   {
+    "year": 2022,
+    "event": "5G services launch",
+    "blurb": "India starts 5G in October 2022 after a 1.5 lakh crore rupee auction and rolls out the fastest 5G build anywhere in the world.",
+    "tags": [
+     "мобильный",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_India"
+   },
+   {
+    "year": 2023,
+    "event": "DPDP Act",
+    "blurb": "The Digital Personal Data Protection Act passes in August 2023, India's first comprehensive privacy law built on consent-based processing.",
+    "tags": [
+     "цензура/регулирование",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023"
+   }
+  ]
+ },
+ {
+  "country": "UA",
+  "facts": [
+   {
+    "year": 1992,
+    "event": "Домен .ua делеговано",
+    "blurb": "1 грудня 1992 року домен .ua офіційно делеговано Україні — з цього дня існує український національний сегмент інтернету.",
+    "tags": [
+     "домены",
+     "железо"
+    ],
+    "source": "https://uk.wikipedia.org/wiki/.ua"
+   },
+   {
+    "year": 2000,
+    "event": "«Українська правда» і справа Гонгадзе",
+    "blurb": "У квітні 2000-го Георгій Гонгадзе запускає «Українську правду», а у вересні його викрадають і вбивають — перший великий скандал онлайн-медіа.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://uk.wikipedia.org/wiki/Українська_правда"
+   },
+   {
+    "year": 2013,
+    "event": "Євромайдан і соцмережі",
+    "blurb": "У листопаді 2013-го Євромайдан організовується через Facebook і Twitter, а онлайн-трансляції стають головним джерелом новин.",
+    "tags": [
+     "соцсети",
+     "мемы"
+    ],
+    "source": "https://uk.wikipedia.org/wiki/Євромайдан"
+   },
+   {
+    "year": 2017,
+    "event": "Блокування VK, ОК і Яндекс",
+    "blurb": "16 травня 2017 року Порошенко підписує указ про блокування VK, «Однокласників», Яндекс і Mail.ru — найбільша хвиля блокувань в Україні.",
+    "tags": [
+     "цензура/регулирование",
+     "соцсети"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Ukraine"
+   },
+   {
+    "year": 2018,
+    "event": "Запуск 4G",
+    "blurb": "У 2018 році оператори запускають 4G у діапазоні 2600 МГц, і мобільний інтернет уперше стає основним для більшості користувачів.",
+    "tags": [
+     "мобильный",
+     "железо"
+    ],
+    "source": "https://uk.wikipedia.org/wiki/4G"
+   },
+   {
+    "year": 2020,
+    "event": "Застосунок «Дія»",
+    "blurb": "У 2020 році запускають «Дію»: цифрові паспорти, документи й послуги в одному застосунку, який стає обличчям цифрової держави.",
+    "tags": [
+     "мобильный",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Diia"
+   },
+   {
+    "year": 2022,
+    "event": "Starlink рятує зв'язок",
+    "blurb": "Після вторгнення 2022 року SpaceX передає Україні тисячі терміналів Starlink, які тримають зв'язок на фронті й у зруйнованих містах.",
+    "tags": [
+     "железо",
+     "мобильный"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Starlink_in_the_Russo-Ukrainian_War"
+   },
+   {
+    "year": 2023,
+    "event": "Хакерська атака на Київстар",
+    "blurb": "12 грудня 2023 року атака вимикає «Київстар» — 24 млн абонентів без зв'язку кілька днів, найбільший злам телеком-оператора.",
+    "tags": [
+     "железо",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kyivstar"
+   },
+   {
+    "year": 2024,
+    "event": "Обмеження Telegram для посадовців",
+    "blurb": "У вересні 2024-го влада забороняє службовцям користуватися Telegram на робочих пристроях через загрозу російських спецслужб.",
+    "tags": [
+     "мессенджеры",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Ukraine"
+   }
+  ]
+ },
+ {
+  "country": "KZ",
+  "facts": [
+   {
+    "year": 1994,
+    "event": "Домен .kz зарегистрирован",
+    "blurb": "19 сентября 1994 года домен .kz официально регистрируется как национальный домен Казахстана — точка отсчёта Казнета.",
+    "tags": [
+     "домены",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/.kz"
+   },
+   {
+    "year": 1996,
+    "event": "Портал Lyakhov.kz",
+    "blurb": "24 декабря 1996 года Александр Ляхов открывает Lyakhov.kz — «Большую энциклопедию Казнета», первый каталог казахстанских сайтов.",
+    "tags": [
+     "поиск",
+     "домены"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan"
+   },
+   {
+    "year": 1998,
+    "event": "Первый сайт на казахском",
+    "blurb": "В июне 1998 года появляется первый сайт на казахском языке, а затем и первый интернет-магазин — Казнет становится двуязычным.",
+    "tags": [
+     "домены",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan"
+   },
+   {
+    "year": 1999,
+    "event": "Создан KazNIC",
+    "blurb": "В 1999 году IANA создаёт Казахстанский сетевой информационный центр, который становится администратором домена .kz.",
+    "tags": [
+     "домены",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan"
+   },
+   {
+    "year": 2004,
+    "event": "KAITK и передача .kz",
+    "blurb": "В 2004 году создаётся Казахстанская ассоциация IT-компаний, а домен .kz переходит под контроль государственного агентства.",
+    "tags": [
+     "домены",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan"
+   },
+   {
+    "year": 2011,
+    "event": "Google ушёл с google.kz",
+    "blurb": "В 2011 году власти требуют хранить сайты .kz внутри страны, и Google на месяц перенаправляет google.kz на google.com.",
+    "tags": [
+     "поиск",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan"
+   },
+   {
+    "year": 2015,
+    "event": "Попытка госсертификата",
+    "blurb": "В 2015 году Казахстан планирует обязательный государственный корневой сертификат для перехвата HTTPS, но откладывает проект из-за протестов.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Kazakhstan_man-in-the-middle_attack"
+   },
+   {
+    "year": 2019,
+    "event": "Корневой сертификат внедрён",
+    "blurb": "В июле 2019 года операторы обязаны заставить абонентов установить госсертификат — легализованный перехват HTTPS-трафика.",
+    "tags": [
+     "цензура/регулирование",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan"
+   },
+   {
+    "year": 2022,
+    "event": "Пятидневное отключение интернета",
+    "blurb": "5 января 2022 года во время протестов интернет выключают по всей стране на несколько дней — один из самых длинных шатдаунов в мире.",
+    "tags": [
+     "цензура/регулирование",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/2022_Kazakhstan_unrest"
+   }
+  ]
+ },
+ {
+  "country": "global",
+  "facts": [
+   {
+    "year": 1989,
+    "event": "Berners-Lee proposes the web",
+    "blurb": "In March 1989 Tim Berners-Lee circulates a proposal at CERN for a hypertext system over the internet, the document that becomes the World Wide Web.",
+    "tags": [
+     "поиск",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/History_of_the_World_Wide_Web"
+   },
+   {
+    "year": 1991,
+    "event": "First website goes online",
+    "blurb": "On 6 August 1991 the first public web page appears at CERN, explaining what the web is and how anyone can run their own server.",
+    "tags": [
+     "домены",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/First_website"
+   },
+   {
+    "year": 1993,
+    "event": "CERN gives the web away",
+    "blurb": "On 30 April 1993 CERN puts the web software in the public domain, so anybody can run a server for free and the web explodes.",
+    "tags": [
+     "железо",
+     "цензура/регулирование"
+    ],
+    "source": "https://en.wikipedia.org/wiki/World_Wide_Web"
+   },
+   {
+    "year": 1995,
+    "event": "Netscape's IPO",
+    "blurb": "Netscape's August 1995 IPO values the two-year-old browser firm at 2.9 billion dollars on day one and starts the browser war with Microsoft.",
+    "tags": [
+     "платежи",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Netscape"
+   },
+   {
+    "year": 1998,
+    "event": "Google and PageRank",
+    "blurb": "Google is incorporated in September 1998; ranking pages by inbound links turns search from a directory into a global utility.",
+    "tags": [
+     "поиск",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Google"
+   },
+   {
+    "year": 1999,
+    "event": "Napster and file sharing",
+    "blurb": "Napster launches in June 1999 and lets millions swap MP3 files for free, forcing the music industry into a decade of lawsuits and reinvention.",
+    "tags": [
+     "пиратство",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Napster"
+   },
+   {
+    "year": 2001,
+    "event": "Wikipedia launches",
+    "blurb": "Wikipedia goes live on 15 January 2001 as a freely editable encyclopedia and becomes the most consulted reference work on the web.",
+    "tags": [
+     "поиск",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Wikipedia"
+   },
+   {
+    "year": 2005,
+    "event": "YouTube starts video hosting",
+    "blurb": "YouTube launches in February 2005, making video upload and embedding free; Google buys it for 1.65 billion dollars the next year.",
+    "tags": [
+     "видеохостинг",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/YouTube"
+   },
+   {
+    "year": 2007,
+    "event": "The iPhone changes the web",
+    "blurb": "Apple's iPhone, on sale 29 June 2007, brings a real browser to phones and forces every website to become mobile-first.",
+    "tags": [
+     "мобильный",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+   },
+   {
+    "year": 2008,
+    "event": "Bitcoin whitepaper",
+    "blurb": "On 31 October 2008 an anonymous author posts the Bitcoin paper, launching peer-to-peer money without a bank and the whole crypto wave.",
+    "tags": [
+     "платежи",
+     "железо"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Bitcoin"
+   },
+   {
+    "year": 2012,
+    "event": "SOPA and PIPA blackout",
+    "blurb": "On 18 January 2012 Wikipedia and thousands of sites go dark against US anti-piracy bills, the first mass online protest to kill legislation.",
+    "tags": [
+     "цензура/регулирование",
+     "пиратство"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Protests_against_SOPA_and_PIPA"
+   },
+   {
+    "year": 2013,
+    "event": "Snowden and mass surveillance",
+    "blurb": "Edward Snowden's June 2013 leaks reveal PRISM and bulk data collection, triggering mass encryption adoption and new privacy laws.",
+    "tags": [
+     "цензура/регулирование",
+     "мессенджеры"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Edward_Snowden"
+   },
+   {
+    "year": 2018,
+    "event": "GDPR takes effect",
+    "blurb": "On 25 May 2018 the EU's GDPR applies, forcing consent banners and data-protection officers on sites worldwide and setting a global standard.",
+    "tags": [
+     "цензура/регулирование",
+     "платежи"
+    ],
+    "source": "https://en.wikipedia.org/wiki/General_Data_Protection_Regulation"
+   },
+   {
+    "year": 2022,
+    "event": "ChatGPT goes public",
+    "blurb": "ChatGPT opens to the public on 30 November 2022 and reaches 100 million users within two months, starting the generative-AI race.",
+    "tags": [
+     "ИИ",
+     "мемы"
+    ],
+    "source": "https://en.wikipedia.org/wiki/ChatGPT"
+   }
+  ]
+ }
+]

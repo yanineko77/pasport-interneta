@@ -1,0 +1,248 @@
+{
+ "code": "JP",
+ "name": {
+  "ru": "Япония",
+  "en": "Japan"
+ },
+ "window": {
+  "from": 1992,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "jp-1992-01",
+   "year": 1992,
+   "era": "pioneers",
+   "title": {
+    "en": "IIJ, Japan's first commercial ISP"
+   },
+   "blurb": {
+    "en": "In December 1992 Jun Murai and partners found Internet Initiative Japan, the country's first commercial internet provider for companies."
+   },
+   "tags": [
+    "hardware",
+    "domains"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_Initiative_Japan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-1995-02",
+   "year": 1995,
+   "era": "pioneers",
+   "title": {
+    "en": "Windows 95 internet boom"
+   },
+   "blurb": {
+    "en": "Windows 95 arrives in Japan in late 1995 and, with cheap dial-up, turns the internet from a university tool into a mass consumer habit."
+   },
+   "tags": [
+    "hardware",
+    "mobile"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Japan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-1996-03",
+   "year": 1996,
+   "era": "pioneers",
+   "title": {
+    "en": "Yahoo! Japan opens"
+   },
+   "blurb": {
+    "en": "Yahoo! Japan launches in April 1996 as a joint venture with SoftBank and becomes the country's dominant portal and search entry point."
+   },
+   "tags": [
+    "search",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Yahoo!_Japan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-1999-04",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "en": "i-mode puts internet on phones"
+   },
+   "blurb": {
+    "en": "NTT DoCoMo launches i-mode in February 1999, the world's first mass mobile internet service, reaching 40 million subscribers by 2004."
+   },
+   "tags": [
+    "mobile",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/I-mode",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-1999-05",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "en": "2channel opens"
+   },
+   "blurb": {
+    "en": "Hiroyuki Nishimura starts 2channel in 1999; the anonymous textboard creates Japanese net culture and the raw material of its memes."
+   },
+   "tags": [
+    "memes",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2channel",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2001-06",
+   "year": 2001,
+   "era": "dial-up",
+   "title": {
+    "en": "Yahoo! BB price war"
+   },
+   "blurb": {
+    "en": "SoftBank launches Yahoo! BB ADSL in 2001 at a third of the going price, sparking a price war that made Japan one of the world's fastest nations."
+   },
+   "tags": [
+    "hardware",
+    "payments"
+   ],
+   "source": "https://ja.wikipedia.org/wiki/Yahoo!_BB",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2004-07",
+   "year": 2004,
+   "era": "forums",
+   "title": {
+    "en": "mixi social network"
+   },
+   "blurb": {
+    "en": "mixi launches in 2004 as an invite-only social network and grows past 20 million users, Japan's first mainstream SNS."
+   },
+   "tags": [
+    "social",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mixi",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2006-08",
+   "year": 2006,
+   "era": "forums",
+   "title": {
+    "en": "Niconico video"
+   },
+   "blurb": {
+    "en": "Niconico Douga starts in December 2006 with comments scrolling over the video, inventing the danmaku format later copied worldwide."
+   },
+   "tags": [
+    "video",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Niconico",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2008-09",
+   "year": 2008,
+   "era": "forums",
+   "title": {
+    "en": "iPhone arrives in Japan"
+   },
+   "blurb": {
+    "en": "SoftBank brings the iPhone 3G to Japan in July 2008, and app culture finally cracks a market built on carrier portals."
+   },
+   "tags": [
+    "mobile",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Japan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2011-10",
+   "year": 2011,
+   "era": "social",
+   "title": {
+    "en": "LINE messenger"
+   },
+   "blurb": {
+    "en": "After the 2011 earthquake NHN Japan ships LINE in June 2011; stickers and free calls make it the country's default messenger."
+   },
+   "tags": [
+    "messengers",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Line_(software)",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2019-11",
+   "year": 2019,
+   "era": "mobile",
+   "title": {
+    "en": "Z Holdings and LINE merge"
+   },
+   "blurb": {
+    "en": "Yahoo Japan's parent and LINE agree in November 2019 to merge, creating one Japanese platform with search, payments and chat."
+   },
+   "tags": [
+    "social",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Z_Holdings",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2020-12",
+   "year": 2020,
+   "era": "mobile",
+   "title": {
+    "en": "5G commercial launch"
+   },
+   "blurb": {
+    "en": "Japanese carriers launch 5G commercially in March 2020, after the government pressed operators to cut prices and speed up coverage."
+   },
+   "tags": [
+    "mobile",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Japan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2021-13",
+   "year": 2021,
+   "era": "mobile",
+   "title": {
+    "en": "Digital Agency created"
+   },
+   "blurb": {
+    "en": "Japan launches its Digital Agency in September 2021 to fix fragmented government IT, after slow COVID systems exposed the problem."
+   },
+   "tags": [
+    "regulation",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Digital_Agency",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "code": "UA",
+ "name": {
+  "ru": "Украина",
+  "en": "Ukraine"
+ },
+ "window": {
+  "from": 1992,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "ua-1992-01",
+   "year": 1992,
+   "era": "pioneers",
+   "title": {
+    "ru": "Домен .ua делеговано"
+   },
+   "blurb": {
+    "ru": "1 грудня 1992 року домен .ua офіційно делеговано Україні — з цього дня існує український національний сегмент інтернету."
+   },
+   "tags": [
+    "domains",
+    "hardware"
+   ],
+   "source": "https://uk.wikipedia.org/wiki/.ua",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2000-02",
+   "year": 2000,
+   "era": "dial-up",
+   "title": {
+    "ru": "«Українська правда» і справа Гонгадзе"
+   },
+   "blurb": {
+    "ru": "У квітні 2000-го Георгій Гонгадзе запускає «Українську правду», а у вересні його викрадають і вбивають — перший великий скандал онлайн-медіа."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://uk.wikipedia.org/wiki/Українська_правда",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2013-03",
+   "year": 2013,
+   "era": "social",
+   "title": {
+    "ru": "Євромайдан і соцмережі"
+   },
+   "blurb": {
+    "ru": "У листопаді 2013-го Євромайдан організовується через Facebook і Twitter, а онлайн-трансляції стають головним джерелом новин."
+   },
+   "tags": [
+    "social",
+    "memes"
+   ],
+   "source": "https://uk.wikipedia.org/wiki/Євромайдан",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2017-04",
+   "year": 2017,
+   "era": "mobile",
+   "title": {
+    "ru": "Блокування VK, ОК і Яндекс"
+   },
+   "blurb": {
+    "ru": "16 травня 2017 року Порошенко підписує указ про блокування VK, «Однокласників», Яндекс і Mail.ru — найбільша хвиля блокувань в Україні."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Ukraine",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2018-05",
+   "year": 2018,
+   "era": "mobile",
+   "title": {
+    "ru": "Запуск 4G"
+   },
+   "blurb": {
+    "ru": "У 2018 році оператори запускають 4G у діапазоні 2600 МГц, і мобільний інтернет уперше стає основним для більшості користувачів."
+   },
+   "tags": [
+    "mobile",
+    "hardware"
+   ],
+   "source": "https://uk.wikipedia.org/wiki/4G",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2020-06",
+   "year": 2020,
+   "era": "mobile",
+   "title": {
+    "ru": "Застосунок «Дія»"
+   },
+   "blurb": {
+    "ru": "У 2020 році запускають «Дію»: цифрові паспорти, документи й послуги в одному застосунку, який стає обличчям цифрової держави."
+   },
+   "tags": [
+    "mobile",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Diia",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2022-07",
+   "year": 2022,
+   "era": "ai",
+   "title": {
+    "ru": "Starlink рятує зв'язок"
+   },
+   "blurb": {
+    "ru": "Після вторгнення 2022 року SpaceX передає Україні тисячі терміналів Starlink, які тримають зв'язок на фронті й у зруйнованих містах."
+   },
+   "tags": [
+    "hardware",
+    "mobile"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Starlink_in_the_Russo-Ukrainian_War",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2023-08",
+   "year": 2023,
+   "era": "ai",
+   "title": {
+    "ru": "Хакерська атака на Київстар"
+   },
+   "blurb": {
+    "ru": "12 грудня 2023 року атака вимикає «Київстар» — 24 млн абонентів без зв'язку кілька днів, найбільший злам телеком-оператора."
+   },
+   "tags": [
+    "hardware",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kyivstar",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2024-09",
+   "year": 2024,
+   "era": "ai",
+   "title": {
+    "ru": "Обмеження Telegram для посадовців"
+   },
+   "blurb": {
+    "ru": "У вересні 2024-го влада забороняє службовцям користуватися Telegram на робочих пристроях через загрозу російських спецслужб."
+   },
+   "tags": [
+    "messengers",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_Ukraine",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

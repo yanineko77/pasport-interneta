@@ -1,0 +1,230 @@
+{
+ "code": "FR",
+ "name": {
+  "ru": "Франция",
+  "en": "France"
+ },
+ "window": {
+  "from": 1988,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "fr-1988-01",
+   "year": 1988,
+   "era": "pioneers",
+   "title": {
+    "en": "France joins NSFNET by satellite"
+   },
+   "blurb": {
+    "en": "On 8 August 1988 INRIA links Sophia-Antipolis to the NSFNET over a leased satellite line — the first international connection to the US research net."
+   },
+   "tags": [
+    "hardware",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_France",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-1992-02",
+   "year": 1992,
+   "era": "pioneers",
+   "title": {
+    "en": "Public internet access begins"
+   },
+   "blurb": {
+    "en": "In 1992 French Data Network and Altern let ordinary users dial into the internet for email and Usenet, years before the web reached France."
+   },
+   "tags": [
+    "messengers",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_France",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-1994-03",
+   "year": 1994,
+   "era": "pioneers",
+   "title": {
+    "en": "First commercial ISPs open"
+   },
+   "blurb": {
+    "en": "WorldNet opens in February 1994 and FranceNet in June, the first French providers selling internet access to the general public."
+   },
+   "tags": [
+    "hardware",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_France",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2002-04",
+   "year": 2002,
+   "era": "dial-up",
+   "title": {
+    "en": "Freebox invents triple play"
+   },
+   "blurb": {
+    "en": "Free ships the Freebox in 2002, bundling broadband, VoIP calls and TV for one price and forcing every French ISP to copy the triple-play model."
+   },
+   "tags": [
+    "hardware",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Freebox",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2005-05",
+   "year": 2005,
+   "era": "forums",
+   "title": {
+    "en": "Dailymotion launches"
+   },
+   "blurb": {
+    "en": "Dailymotion goes live in March 2005 as a French answer to YouTube and grows into one of the largest video sites in Europe."
+   },
+   "tags": [
+    "video",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dailymotion",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2009-06",
+   "year": 2009,
+   "era": "forums",
+   "title": {
+    "en": "Hadopi anti-piracy law"
+   },
+   "blurb": {
+    "en": "In 2009 France passes Hadopi, cutting internet access for repeat file-sharers after warnings — the strictest graduated-response law in Europe."
+   },
+   "tags": [
+    "piracy",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/HADOPI_law",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2015-07",
+   "year": 2015,
+   "era": "social",
+   "title": {
+    "en": "Loi renseignement"
+   },
+   "blurb": {
+    "en": "The 2015 intelligence law legalises bulk collection of connection metadata and lets the prime minister authorise taps without a judge."
+   },
+   "tags": [
+    "regulation",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Intelligence_Act_(France)",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2016-08",
+   "year": 2016,
+   "era": "mobile",
+   "title": {
+    "en": "Loi République numérique"
+   },
+   "blurb": {
+    "en": "The 2016 digital republic law opens public data, writes net neutrality into statute and adds a right to control your accounts after death."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Loi_pour_une_République_numérique",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2019-09",
+   "year": 2019,
+   "era": "mobile",
+   "title": {
+    "en": "Taxe GAFA enacted"
+   },
+   "blurb": {
+    "en": "France imposes a 3% tax on large platforms' local revenue in 2019, triggering a US trade threat and opening the global digital-tax debate."
+   },
+   "tags": [
+    "payments",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Digital_Services_Tax",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2020-10",
+   "year": 2020,
+   "era": "mobile",
+   "title": {
+    "en": "Loi Avia struck down"
+   },
+   "blurb": {
+    "en": "The 2020 hate-speech law obliging platforms to delete flagged content within 24 hours is struck down by the Constitutional Council as disproportionate."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Loi_Avia",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2022-11",
+   "year": 2022,
+   "era": "ai",
+   "title": {
+    "en": "ARCOM replaces CSA and Hadopi"
+   },
+   "blurb": {
+    "en": "On 1 January 2022 ARCOM merges the broadcast regulator and Hadopi, becoming France's single watchdog for platforms, piracy and media."
+   },
+   "tags": [
+    "regulation",
+    "piracy"
+   ],
+   "source": "https://fr.wikipedia.org/wiki/Autorité_de_régulation_de_la_communication_audiovisuelle_et_numérique",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2024-12",
+   "year": 2024,
+   "era": "ai",
+   "title": {
+    "en": "Loi SREN"
+   },
+   "blurb": {
+    "en": "The 2024 SREN law adds mandatory age verification for porn sites, cloud-sovereignty rules and new powers against online scams."
+   },
+   "tags": [
+    "regulation",
+    "piracy"
+   ],
+   "source": "https://fr.wikipedia.org/wiki/Loi_visant_à_sécuriser_et_réguler_l'espace_numérique",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

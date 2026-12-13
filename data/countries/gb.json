@@ -1,0 +1,266 @@
+{
+ "code": "GB",
+ "name": {
+  "ru": "Великобритания",
+  "en": "United Kingdom"
+ },
+ "window": {
+  "from": 1989,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "gb-1989-01",
+   "year": 1989,
+   "era": "pioneers",
+   "title": {
+    "en": "JANET links to NSFNET"
+   },
+   "blurb": {
+    "en": "In 1989 Britain's academic network JANET connects to the American NSFNET, opening regular internet traffic between UK universities and the US."
+   },
+   "tags": [
+    "hardware",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/JANET",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-1991-02",
+   "year": 1991,
+   "era": "pioneers",
+   "title": {
+    "en": "JANET adopts TCP/IP"
+   },
+   "blurb": {
+    "en": "JANET switches from Coloured Book protocols to TCP/IP in 1991, putting UK universities on the same internet as the rest of the world."
+   },
+   "tags": [
+    "hardware",
+    "domains"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_the_United_Kingdom",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-1996-03",
+   "year": 1996,
+   "era": "pioneers",
+   "title": {
+    "en": "Nominet takes over .uk"
+   },
+   "blurb": {
+    "en": "Willie Black and John Carey found Nominet in 1996, running .uk as the first professionally managed country domain and a model for other registries."
+   },
+   "tags": [
+    "domains",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Nominet_UK",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-1997-04",
+   "year": 1997,
+   "era": "dial-up",
+   "title": {
+    "en": "BBC Online launches"
+   },
+   "blurb": {
+    "en": "The BBC opens its website in 1997 after winning permission to spend licence-fee money on it, creating one of the world's most visited news sites."
+   },
+   "tags": [
+    "regulation",
+    "video"
+   ],
+   "source": "https://en.wikipedia.org/wiki/BBC_Online",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-1998-05",
+   "year": 1998,
+   "era": "dial-up",
+   "title": {
+    "en": "Freeserve launches free ISP"
+   },
+   "blurb": {
+    "en": "Freeserve goes live in September 1998 with no subscription fee, signing 1.5 million users in months and forcing rivals to drop hourly charges."
+   },
+   "tags": [
+    "payments",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Freeserve",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2000-06",
+   "year": 2000,
+   "era": "dial-up",
+   "title": {
+    "en": "Boo.com collapses"
+   },
+   "blurb": {
+    "en": "Fashion retailer Boo.com burns through 135 million dollars and folds in May 2000, becoming Britain's symbol of dot-com excess."
+   },
+   "tags": [
+    "payments",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Boo.com",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2007-07",
+   "year": 2007,
+   "era": "forums",
+   "title": {
+    "en": "BBC iPlayer launches"
+   },
+   "blurb": {
+    "en": "BBC iPlayer opens on 25 December 2007 and makes catch-up TV normal, pushing British broadcasters and ISPs to rebuild for streaming video."
+   },
+   "tags": [
+    "video",
+    "mobile"
+   ],
+   "source": "https://en.wikipedia.org/wiki/BBC_iPlayer",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2010-08",
+   "year": 2010,
+   "era": "social",
+   "title": {
+    "en": "Digital Economy Act"
+   },
+   "blurb": {
+    "en": "The 2010 Digital Economy Act adds site blocking and graduated warnings for piracy and shapes UK copyright enforcement for a decade."
+   },
+   "tags": [
+    "piracy",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Digital_Economy_Act_2010",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2011-09",
+   "year": 2011,
+   "era": "social",
+   "title": {
+    "en": "Riots coordinated on BBM"
+   },
+   "blurb": {
+    "en": "During the August 2011 riots BlackBerry Messenger becomes the coordination tool, prompting calls to shut social media and a police monitoring unit."
+   },
+   "tags": [
+    "messengers",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/2011_England_riots",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2013-10",
+   "year": 2013,
+   "era": "social",
+   "title": {
+    "en": "Snooper's charter proposed"
+   },
+   "blurb": {
+    "en": "After Snowden the government drafts a Communications Data Bill forcing ISPs to log every user's web visits; the coalition blocks it in 2013."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Communications_Data_Bill",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2016-11",
+   "year": 2016,
+   "era": "mobile",
+   "title": {
+    "en": "Investigatory Powers Act"
+   },
+   "blurb": {
+    "en": "The 2016 Investigatory Powers Act legalises bulk data collection and obliges ISPs to keep customers' browsing histories for twelve months."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Investigatory_Powers_Act_2016",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2019-12",
+   "year": 2019,
+   "era": "mobile",
+   "title": {
+    "en": "Online Harms white paper"
+   },
+   "blurb": {
+    "en": "The 2019 white paper proposes a statutory duty of care for platforms, the blueprint that later becomes the Online Safety Act."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Online_Harms_White_Paper",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2023-13",
+   "year": 2023,
+   "era": "ai",
+   "title": {
+    "en": "Online Safety Act"
+   },
+   "blurb": {
+    "en": "The Online Safety Act becomes law in October 2023, making platforms liable for illegal content and requiring age checks for harmful material."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Online_Safety_Act_2023",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2025-14",
+   "year": 2025,
+   "era": "ai",
+   "title": {
+    "en": "Age verification enforced"
+   },
+   "blurb": {
+    "en": "From 25 July 2025 UK sites must verify age for porn and other content, the first mass deployment of the Act's checks and a template worldwide."
+   },
+   "tags": [
+    "regulation",
+    "mobile"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Online_age_verification_in_the_United_Kingdom",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "code": "US",
+ "name": {
+  "ru": "США",
+  "en": "United States"
+ },
+ "window": {
+  "from": 1988,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "us-1988-01",
+   "year": 1988,
+   "era": "pioneers",
+   "title": {
+    "en": "Morris worm hits the internet"
+   },
+   "blurb": {
+    "en": "On 2 November 1988 the Morris worm infects thousands of ARPANET machines within hours, prompting the first US cybercrime conviction and CERT."
+   },
+   "tags": [
+    "hardware",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Morris_worm",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-1991-02",
+   "year": 1991,
+   "era": "pioneers",
+   "title": {
+    "en": "NSFNET opens to commercial traffic"
+   },
+   "blurb": {
+    "en": "In 1991 the NSF lifts its ban on commercial use of the NSFNET backbone, letting firms sell internet access and turning a research net into a market."
+   },
+   "tags": [
+    "hardware",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/NSFNET",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-1993-03",
+   "year": 1993,
+   "era": "pioneers",
+   "title": {
+    "en": "NCSA Mosaic browser released"
+   },
+   "blurb": {
+    "en": "Mosaic, released in April 1993, adds inline images and clickable pages, making the web usable for non-scientists and sparking the first browser boom."
+   },
+   "tags": [
+    "hardware",
+    "search"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mosaic_(web_browser)",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-1995-04",
+   "year": 1995,
+   "era": "pioneers",
+   "title": {
+    "en": "Amazon and eBay start selling online"
+   },
+   "blurb": {
+    "en": "Amazon opens in July 1995 and eBay in September: two startups prove people will buy goods from strangers through a browser, inventing e-commerce."
+   },
+   "tags": [
+    "payments",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Amazon_(company)",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-1996-05",
+   "year": 1996,
+   "era": "pioneers",
+   "title": {
+    "en": "Section 230 shields platforms"
+   },
+   "blurb": {
+    "en": "The Communications Decency Act passes in February 1996; its Section 230 later lets platforms host user content without being sued for it."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Section_230",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-1998-06",
+   "year": 1998,
+   "era": "dial-up",
+   "title": {
+    "en": "Google is founded"
+   },
+   "blurb": {
+    "en": "Larry Page and Sergey Brin incorporate Google in September 1998 and launch PageRank, ranking pages by links and beating hand-made web directories."
+   },
+   "tags": [
+    "search",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Google",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-1999-07",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "en": "Napster launches peer-to-peer"
+   },
+   "blurb": {
+    "en": "Napster, released in June 1999, lets users trade MP3 files directly and signs tens of millions of users, breaking the music industry's business model."
+   },
+   "tags": [
+    "piracy",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Napster",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2000-08",
+   "year": 2000,
+   "era": "dial-up",
+   "title": {
+    "en": "Dot-com bubble bursts"
+   },
+   "blurb": {
+    "en": "In March 2000 the NASDAQ peaks and then halves; hundreds of internet startups die, ending the first web euphoria and reshaping the industry."
+   },
+   "tags": [
+    "payments",
+    "search"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dot-com_bubble",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2004-09",
+   "year": 2004,
+   "era": "forums",
+   "title": {
+    "en": "Facebook and Gmail launch"
+   },
+   "blurb": {
+    "en": "Facebook opens to Harvard students in February 2004 and Google releases Gmail on 1 April with 1 GB of storage, resetting free webmail standards."
+   },
+   "tags": [
+    "social",
+    "messengers"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Facebook",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2005-10",
+   "year": 2005,
+   "era": "forums",
+   "title": {
+    "en": "YouTube opens video hosting"
+   },
+   "blurb": {
+    "en": "YouTube launches in February 2005 and makes uploading and embedding video trivial; Google buys it 21 months later for 1.65 billion dollars."
+   },
+   "tags": [
+    "video",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/YouTube",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2007-11",
+   "year": 2007,
+   "era": "forums",
+   "title": {
+    "en": "Apple introduces the iPhone"
+   },
+   "blurb": {
+    "en": "The iPhone goes on sale on 29 June 2007 with a desktop-class browser, shifting the internet from keyboards and mice to fingers and apps."
+   },
+   "tags": [
+    "mobile",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2013-12",
+   "year": 2013,
+   "era": "social",
+   "title": {
+    "en": "Snowden reveals mass surveillance"
+   },
+   "blurb": {
+    "en": "In June 2013 Edward Snowden leaks PRISM and bulk-collection documents, exposing NSA access to user data at Google, Facebook and telecom carriers."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/PRISM",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2017-13",
+   "year": 2017,
+   "era": "mobile",
+   "title": {
+    "en": "Net neutrality is repealed"
+   },
+   "blurb": {
+    "en": "In December 2017 the FCC votes to drop net neutrality rules, letting US carriers prioritise or throttle traffic; the rules return again in 2024."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Net_neutrality_in_the_United_States",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2021-14",
+   "year": 2021,
+   "era": "mobile",
+   "title": {
+    "en": "Facebook rebrands as Meta"
+   },
+   "blurb": {
+    "en": "In October 2021 Facebook renames itself Meta and bets the company on the metaverse, while its apps keep serving three billion users every month."
+   },
+   "tags": [
+    "social",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Meta_Platforms",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}

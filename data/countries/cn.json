@@ -1,0 +1,266 @@
+{
+ "code": "CN",
+ "name": {
+  "ru": "Китай",
+  "en": "China"
+ },
+ "window": {
+  "from": 1994,
+  "to": 2026
+ },
+ "translation_status": "partial",
+ "facts": [
+  {
+   "id": "cn-1994-01",
+   "year": 1994,
+   "era": "pioneers",
+   "title": {
+    "en": "China joins the global internet"
+   },
+   "blurb": {
+    "en": "On 20 April 1994 the NCFC network in Beijing gets a full TCP/IP link to the internet, ending years of email-only access for Chinese researchers."
+   },
+   "tags": [
+    "hardware",
+    "domains"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_in_China",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-1998-02",
+   "year": 1998,
+   "era": "dial-up",
+   "title": {
+    "en": "Sina and Sohu portals launch"
+   },
+   "blurb": {
+    "en": "In 1998 Chinese portals such as Sina and Sohu launch, aggregating news, mail and forums for a fast-growing dial-up audience."
+   },
+   "tags": [
+    "social",
+    "search"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sina_Corp",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-1999-03",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "en": "Tencent launches QQ"
+   },
+   "blurb": {
+    "en": "Tencent releases OICQ, later renamed QQ, in February 1999; the messenger becomes China's default chat tool with hundreds of millions of accounts."
+   },
+   "tags": [
+    "messengers",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Tencent_QQ",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2000-04",
+   "year": 2000,
+   "era": "dial-up",
+   "title": {
+    "en": "Baidu search engine"
+   },
+   "blurb": {
+    "en": "Robin Li and Eric Xu found Baidu in January 2000; it beats Google in China by indexing Chinese pages and localising results."
+   },
+   "tags": [
+    "search",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Baidu",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2003-05",
+   "year": 2003,
+   "era": "dial-up",
+   "title": {
+    "en": "Taobao takes on eBay"
+   },
+   "blurb": {
+    "en": "Alibaba launches Taobao in May 2003 with free listings and escrow payments, beating eBay in China and making online shopping mass-market."
+   },
+   "tags": [
+    "payments",
+    "mobile"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Taobao",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2003-06",
+   "year": 2003,
+   "era": "dial-up",
+   "title": {
+    "en": "Great Firewall takes shape"
+   },
+   "blurb": {
+    "en": "China's filtering becomes systematic around 2003, a date historians still debate, blocking foreign sites at the backbone with DNS and packet tricks."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Great_Firewall",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2004-07",
+   "year": 2004,
+   "era": "forums",
+   "title": {
+    "en": "Alipay launches"
+   },
+   "blurb": {
+    "en": "Alipay spins out of Taobao in 2004 as an escrow payment service; by the 2010s QR payments make Chinese cities almost cashless."
+   },
+   "tags": [
+    "payments",
+    "mobile"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alipay",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2009-08",
+   "year": 2009,
+   "era": "forums",
+   "title": {
+    "en": "Sina Weibo"
+   },
+   "blurb": {
+    "en": "Sina launches Weibo in August 2009 after Twitter is blocked, creating China's own microblog, which peaks around 300 million users."
+   },
+   "tags": [
+    "social",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sina_Weibo",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2011-09",
+   "year": 2011,
+   "era": "social",
+   "title": {
+    "en": "WeChat launches"
+   },
+   "blurb": {
+    "en": "Tencent releases WeChat on 21 January 2011; it grows into a super-app with chat, payments and mini-programs used by a billion people."
+   },
+   "tags": [
+    "messengers",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/WeChat",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2014-10",
+   "year": 2014,
+   "era": "social",
+   "title": {
+    "en": "Alibaba's record IPO"
+   },
+   "blurb": {
+    "en": "Alibaba lists on the New York Stock Exchange in September 2014 raising 25 billion dollars, the largest IPO ever, as Chinese e-commerce goes global."
+   },
+   "tags": [
+    "payments",
+    "mobile"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Alibaba_Group",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2016-11",
+   "year": 2016,
+   "era": "mobile",
+   "title": {
+    "en": "Douyin, later TikTok, launches"
+   },
+   "blurb": {
+    "en": "ByteDance releases Douyin in September 2016 with algorithmic short video; its international twin TikTok becomes a global phenomenon."
+   },
+   "tags": [
+    "video",
+    "memes"
+   ],
+   "source": "https://en.wikipedia.org/wiki/TikTok",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2017-12",
+   "year": 2017,
+   "era": "mobile",
+   "title": {
+    "en": "Cybersecurity Law"
+   },
+   "blurb": {
+    "en": "China's Cybersecurity Law takes effect on 1 June 2017, requiring data localisation, real-name registration and security reviews."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Cybersecurity_Law_of_the_People%27s_Republic_of_China",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2021-13",
+   "year": 2021,
+   "era": "mobile",
+   "title": {
+    "en": "Personal Information Protection Law"
+   },
+   "blurb": {
+    "en": "The PIPL passes in August 2021, China's GDPR-style rules on consent, profiling and cross-border data transfer, effective that November."
+   },
+   "tags": [
+    "regulation",
+    "payments"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Personal_Information_Protection_Law_of_the_People%27s_Republic_of_China",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2025-14",
+   "year": 2025,
+   "era": "ai",
+   "title": {
+    "en": "DeepSeek R1 shocks markets"
+   },
+   "blurb": {
+    "en": "DeepSeek releases its R1 model in January 2025, matching US rivals at a fraction of the cost and wiping billions off AI stocks in a day."
+   },
+   "tags": [
+    "ai",
+    "search"
+   ],
+   "source": "https://en.wikipedia.org/wiki/DeepSeek",
+   "weight": 2,
+   "primary": false
+  }
+ ]
+}
