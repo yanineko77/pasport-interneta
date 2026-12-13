@@ -7,6 +7,7 @@
 Чего НЕ делает: не переводит. Недостающий язык пишется пустой строкой, `translation_status`
 в файле показывает, что тексты ждут редактуры (P1-2). Веса и `primary` — провизорные.
 """
+import hashlib
 import json
 import re
 import sys
@@ -32,12 +33,32 @@ def era_for(year: int, eras: list[dict]) -> str:
     raise ValueError(f"год {year} вне эпох")
 
 
+def norm(s: str) -> str:
+    """Ключ для дедупликации: только буквы/цифры в нижнем регистре."""
+    return re.sub(r"[^0-9a-zа-яё]+", "", s.casefold())
+
+
 def main() -> int:
     raw_files = sorted(DATA.glob("raw/facts-research-*.json"))
     if not raw_files:
         print("нет data/raw/facts-research-*.json", file=sys.stderr)
         return 2
-    raw = json.loads(raw_files[-1].read_text())
+
+    # Сливаем все выгрузки: каждая следующая дополняет предыдущие, дубли отсекаются ниже.
+    merged: dict[str, dict] = {}
+    for f in raw_files:
+        for pool in json.loads(f.read_text()):
+            code = CODE_MAP.get(pool["country"].upper(), pool["country"].upper())
+            slot = merged.setdefault(code, {"country": code, "facts": [], "seen": set()})
+            for fact in pool["facts"]:
+                key = (int(fact["year"]), norm(fact["event"])[:28])
+                if key in slot["seen"]:
+                    continue
+                slot["seen"].add(key)
+                slot["facts"].append(fact)
+    raw = [{"country": v["country"], "facts": v["facts"]} for v in merged.values()]
+    print("выгрузок:", len(raw_files), "| после склейки:",
+          ", ".join(f"{v['country']}={len(v['facts'])}" for v in raw))
     eras = json.loads((DATA / "eras.json").read_text())["eras"]
     index = json.loads((DATA / "countries/index.json").read_text())
     by_code = {c["code"]: c for c in index["countries"]}
@@ -64,7 +85,7 @@ def main() -> int:
             unknown = [t for t in f.get("tags", []) if t.strip().lower() not in TAGS]
             if unknown:
                 warnings.append(f"{code}-{year}: неизвестные теги {unknown}")
-            fid = f"{code.lower()}-{year}-{i:02d}"
+            fid = f"{code.lower()}-{year}-{hashlib.sha1(norm(title).encode()).hexdigest()[:6]}"
             if fid in seen_ids:
                 warnings.append(f"дубль id {fid}")
             seen_ids.add(fid)

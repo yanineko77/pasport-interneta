@@ -11,7 +11,7 @@
  "translation_status": "partial",
  "facts": [
   {
-   "id": "cn-1994-01",
+   "id": "cn-1994-d6642a",
    "year": 1994,
    "era": "pioneers",
    "title": {
@@ -29,7 +29,7 @@
    "primary": false
   },
   {
-   "id": "cn-1998-02",
+   "id": "cn-1998-d47861",
    "year": 1998,
    "era": "dial-up",
    "title": {
@@ -47,7 +47,7 @@
    "primary": false
   },
   {
-   "id": "cn-1999-03",
+   "id": "cn-1999-ffbf02",
    "year": 1999,
    "era": "dial-up",
    "title": {
@@ -65,7 +65,7 @@
    "primary": false
   },
   {
-   "id": "cn-2000-04",
+   "id": "cn-2000-5550e6",
    "year": 2000,
    "era": "dial-up",
    "title": {
@@ -83,7 +83,7 @@
    "primary": false
   },
   {
-   "id": "cn-2003-05",
+   "id": "cn-2003-f14326",
    "year": 2003,
    "era": "dial-up",
    "title": {
@@ -101,7 +101,7 @@
    "primary": false
   },
   {
-   "id": "cn-2003-06",
+   "id": "cn-2003-cef339",
    "year": 2003,
    "era": "dial-up",
    "title": {
@@ -119,7 +119,7 @@
    "primary": false
   },
   {
-   "id": "cn-2004-07",
+   "id": "cn-2004-3503ac",
    "year": 2004,
    "era": "forums",
    "title": {
@@ -137,7 +137,7 @@
    "primary": false
   },
   {
-   "id": "cn-2009-08",
+   "id": "cn-2009-e6f2b0",
    "year": 2009,
    "era": "forums",
    "title": {
@@ -155,7 +155,7 @@
    "primary": false
   },
   {
-   "id": "cn-2011-09",
+   "id": "cn-2011-17f563",
    "year": 2011,
    "era": "social",
    "title": {
@@ -173,7 +173,7 @@
    "primary": false
   },
   {
-   "id": "cn-2014-10",
+   "id": "cn-2014-cb8f9b",
    "year": 2014,
    "era": "social",
    "title": {
@@ -191,7 +191,7 @@
    "primary": false
   },
   {
-   "id": "cn-2016-11",
+   "id": "cn-2016-35e9f6",
    "year": 2016,
    "era": "mobile",
    "title": {
@@ -209,7 +209,7 @@
    "primary": false
   },
   {
-   "id": "cn-2017-12",
+   "id": "cn-2017-681462",
    "year": 2017,
    "era": "mobile",
    "title": {
@@ -227,7 +227,7 @@
    "primary": false
   },
   {
-   "id": "cn-2021-13",
+   "id": "cn-2021-35d069",
    "year": 2021,
    "era": "mobile",
    "title": {
@@ -245,7 +245,7 @@
    "primary": false
   },
   {
-   "id": "cn-2025-14",
+   "id": "cn-2025-3373b0",
    "year": 2025,
    "era": "ai",
    "title": {

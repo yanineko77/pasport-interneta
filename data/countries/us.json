@@ -11,7 +11,7 @@
  "translation_status": "partial",
  "facts": [
   {
-   "id": "us-1988-01",
+   "id": "us-1988-822d21",
    "year": 1988,
    "era": "pioneers",
    "title": {
@@ -29,7 +29,7 @@
    "primary": false
   },
   {
-   "id": "us-1991-02",
+   "id": "us-1991-bf6efa",
    "year": 1991,
    "era": "pioneers",
    "title": {
@@ -47,7 +47,7 @@
    "primary": false
   },
   {
-   "id": "us-1993-03",
+   "id": "us-1993-867e00",
    "year": 1993,
    "era": "pioneers",
    "title": {
@@ -65,7 +65,7 @@
    "primary": false
   },
   {
-   "id": "us-1995-04",
+   "id": "us-1995-d02b3b",
    "year": 1995,
    "era": "pioneers",
    "title": {
@@ -83,7 +83,7 @@
    "primary": false
   },
   {
-   "id": "us-1996-05",
+   "id": "us-1996-cc821b",
    "year": 1996,
    "era": "pioneers",
    "title": {
@@ -101,7 +101,7 @@
    "primary": false
   },
   {
-   "id": "us-1998-06",
+   "id": "us-1998-cdb97b",
    "year": 1998,
    "era": "dial-up",
    "title": {
@@ -119,7 +119,7 @@
    "primary": false
   },
   {
-   "id": "us-1999-07",
+   "id": "us-1999-247eca",
    "year": 1999,
    "era": "dial-up",
    "title": {
@@ -137,7 +137,7 @@
    "primary": false
   },
   {
-   "id": "us-2000-08",
+   "id": "us-2000-1ab012",
    "year": 2000,
    "era": "dial-up",
    "title": {
@@ -155,7 +155,7 @@
    "primary": false
   },
   {
-   "id": "us-2004-09",
+   "id": "us-2004-d04275",
    "year": 2004,
    "era": "forums",
    "title": {
@@ -173,7 +173,7 @@
    "primary": false
   },
   {
-   "id": "us-2005-10",
+   "id": "us-2005-f37ef0",
    "year": 2005,
    "era": "forums",
    "title": {
@@ -191,7 +191,7 @@
    "primary": false
   },
   {
-   "id": "us-2007-11",
+   "id": "us-2007-91ed8a",
    "year": 2007,
    "era": "forums",
    "title": {
@@ -209,7 +209,7 @@
    "primary": false
   },
   {
-   "id": "us-2013-12",
+   "id": "us-2013-3a8d6c",
    "year": 2013,
    "era": "social",
    "title": {
@@ -227,7 +227,7 @@
    "primary": false
   },
   {
-   "id": "us-2017-13",
+   "id": "us-2017-021152",
    "year": 2017,
    "era": "mobile",
    "title": {
@@ -245,7 +245,7 @@
    "primary": false
   },
   {
-   "id": "us-2021-14",
+   "id": "us-2021-c3e294",
    "year": 2021,
    "era": "mobile",
    "title": {

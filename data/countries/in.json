@@ -11,7 +11,7 @@
  "translation_status": "partial",
  "facts": [
   {
-   "id": "in-1995-01",
+   "id": "in-1995-d7dc95",
    "year": 1995,
    "era": "pioneers",
    "title": {
@@ -29,7 +29,7 @@
    "primary": false
   },
   {
-   "id": "in-1998-02",
+   "id": "in-1998-d7a9b3",
    "year": 1998,
    "era": "dial-up",
    "title": {
@@ -47,7 +47,7 @@
    "primary": false
   },
   {
-   "id": "in-2000-03",
+   "id": "in-2000-711030",
    "year": 2000,
    "era": "dial-up",
    "title": {
@@ -65,7 +65,7 @@
    "primary": false
   },
   {
-   "id": "in-2010-04",
+   "id": "in-2010-51ca6b",
    "year": 2010,
    "era": "social",
    "title": {
@@ -83,7 +83,7 @@
    "primary": false
   },
   {
-   "id": "in-2010-05",
+   "id": "in-2010-a97567",
    "year": 2010,
    "era": "social",
    "title": {
@@ -101,7 +101,7 @@
    "primary": false
   },
   {
-   "id": "in-2015-06",
+   "id": "in-2015-355b1b",
    "year": 2015,
    "era": "social",
    "title": {
@@ -119,7 +119,7 @@
    "primary": false
   },
   {
-   "id": "in-2016-07",
+   "id": "in-2016-565c31",
    "year": 2016,
    "era": "mobile",
    "title": {
@@ -137,7 +137,7 @@
    "primary": false
   },
   {
-   "id": "in-2016-08",
+   "id": "in-2016-555bc9",
    "year": 2016,
    "era": "mobile",
    "title": {
@@ -155,7 +155,7 @@
    "primary": false
   },
   {
-   "id": "in-2018-09",
+   "id": "in-2018-15882b",
    "year": 2018,
    "era": "mobile",
    "title": {
@@ -173,7 +173,7 @@
    "primary": false
   },
   {
-   "id": "in-2020-10",
+   "id": "in-2020-050cd4",
    "year": 2020,
    "era": "mobile",
    "title": {
@@ -191,7 +191,7 @@
    "primary": false
   },
   {
-   "id": "in-2021-11",
+   "id": "in-2021-3c66fe",
    "year": 2021,
    "era": "mobile",
    "title": {
@@ -209,7 +209,7 @@
    "primary": false
   },
   {
-   "id": "in-2022-12",
+   "id": "in-2022-c4fcf8",
    "year": 2022,
    "era": "ai",
    "title": {
@@ -227,7 +227,7 @@
    "primary": false
   },
   {
-   "id": "in-2023-13",
+   "id": "in-2023-d33c34",
    "year": 2023,
    "era": "ai",
    "title": {

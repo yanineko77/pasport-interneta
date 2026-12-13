@@ -11,7 +11,7 @@
  "translation_status": "partial",
  "facts": [
   {
-   "id": "kz-1994-01",
+   "id": "kz-1994-cc36a1",
    "year": 1994,
    "era": "pioneers",
    "title": {
@@ -29,7 +29,7 @@
    "primary": false
   },
   {
-   "id": "kz-1996-02",
+   "id": "kz-1996-45425c",
    "year": 1996,
    "era": "pioneers",
    "title": {
@@ -47,7 +47,7 @@
    "primary": false
   },
   {
-   "id": "kz-1998-03",
+   "id": "kz-1998-a2931c",
    "year": 1998,
    "era": "dial-up",
    "title": {
@@ -65,7 +65,7 @@
    "primary": false
   },
   {
-   "id": "kz-1999-04",
+   "id": "kz-1999-0aa21d",
    "year": 1999,
    "era": "dial-up",
    "title": {
@@ -83,7 +83,7 @@
    "primary": false
   },
   {
-   "id": "kz-2004-05",
+   "id": "kz-2004-bbbeff",
    "year": 2004,
    "era": "forums",
    "title": {
@@ -101,7 +101,7 @@
    "primary": false
   },
   {
-   "id": "kz-2011-06",
+   "id": "kz-2011-231e04",
    "year": 2011,
    "era": "social",
    "title": {
@@ -119,7 +119,7 @@
    "primary": false
   },
   {
-   "id": "kz-2015-07",
+   "id": "kz-2015-bf6ae5",
    "year": 2015,
    "era": "social",
    "title": {
@@ -137,7 +137,7 @@
    "primary": false
   },
   {
-   "id": "kz-2019-08",
+   "id": "kz-2019-b2b1cb",
    "year": 2019,
    "era": "mobile",
    "title": {
@@ -155,7 +155,7 @@
    "primary": false
   },
   {
-   "id": "kz-2022-09",
+   "id": "kz-2022-de0a38",
    "year": 2022,
    "era": "ai",
    "title": {

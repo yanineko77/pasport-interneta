@@ -11,7 +11,7 @@
  "translation_status": "partial",
  "facts": [
   {
-   "id": "br-1988-01",
+   "id": "br-1988-f84ba0",
    "year": 1988,
    "era": "pioneers",
    "title": {
@@ -29,7 +29,7 @@
    "primary": false
   },
   {
-   "id": "br-1991-02",
+   "id": "br-1991-735f73",
    "year": 1991,
    "era": "pioneers",
    "title": {
@@ -47,7 +47,7 @@
    "primary": false
   },
   {
-   "id": "br-1995-03",
+   "id": "br-1995-a4e403",
    "year": 1995,
    "era": "pioneers",
    "title": {
@@ -65,7 +65,7 @@
    "primary": false
   },
   {
-   "id": "br-1996-04",
+   "id": "br-1996-479286",
    "year": 1996,
    "era": "pioneers",
    "title": {
@@ -83,7 +83,7 @@
    "primary": false
   },
   {
-   "id": "br-2004-05",
+   "id": "br-2004-34b6fa",
    "year": 2004,
    "era": "forums",
    "title": {
@@ -101,7 +101,7 @@
    "primary": false
   },
   {
-   "id": "br-2009-06",
+   "id": "br-2009-d93f99",
    "year": 2009,
    "era": "forums",
    "title": {
@@ -119,7 +119,7 @@
    "primary": false
   },
   {
-   "id": "br-2014-07",
+   "id": "br-2014-90f062",
    "year": 2014,
    "era": "social",
    "title": {
@@ -137,7 +137,7 @@
    "primary": false
   },
   {
-   "id": "br-2015-08",
+   "id": "br-2015-aec7cb",
    "year": 2015,
    "era": "social",
    "title": {
@@ -155,7 +155,7 @@
    "primary": false
   },
   {
-   "id": "br-2016-09",
+   "id": "br-2016-dbdb48",
    "year": 2016,
    "era": "mobile",
    "title": {
@@ -173,7 +173,7 @@
    "primary": false
   },
   {
-   "id": "br-2018-10",
+   "id": "br-2018-907cf3",
    "year": 2018,
    "era": "mobile",
    "title": {
@@ -191,7 +191,7 @@
    "primary": false
   },
   {
-   "id": "br-2023-11",
+   "id": "br-2023-1c68f8",
    "year": 2023,
    "era": "ai",
    "title": {
@@ -209,7 +209,7 @@
    "primary": false
   },
   {
-   "id": "br-2024-12",
+   "id": "br-2024-21e44a",
    "year": 2024,
    "era": "ai",
    "title": {

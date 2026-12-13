@@ -11,7 +11,7 @@
  "translation_status": "partial",
  "facts": [
   {
-   "id": "xx-1989-01",
+   "id": "xx-1989-f8c618",
    "year": 1989,
    "era": "pioneers",
    "title": {
@@ -29,7 +29,7 @@
    "primary": false
   },
   {
-   "id": "xx-1991-02",
+   "id": "xx-1991-fd5a79",
    "year": 1991,
    "era": "pioneers",
    "title": {
@@ -47,7 +47,7 @@
    "primary": false
   },
   {
-   "id": "xx-1993-03",
+   "id": "xx-1993-790bc7",
    "year": 1993,
    "era": "pioneers",
    "title": {
@@ -65,7 +65,7 @@
    "primary": false
   },
   {
-   "id": "xx-1995-04",
+   "id": "xx-1995-d8e404",
    "year": 1995,
    "era": "pioneers",
    "title": {
@@ -83,7 +83,7 @@
    "primary": false
   },
   {
-   "id": "xx-1998-05",
+   "id": "xx-1998-21962e",
    "year": 1998,
    "era": "dial-up",
    "title": {
@@ -101,7 +101,7 @@
    "primary": false
   },
   {
-   "id": "xx-1999-06",
+   "id": "xx-1999-ad11f6",
    "year": 1999,
    "era": "dial-up",
    "title": {
@@ -119,7 +119,7 @@
    "primary": false
   },
   {
-   "id": "xx-2001-07",
+   "id": "xx-2001-db8233",
    "year": 2001,
    "era": "dial-up",
    "title": {
@@ -137,7 +137,7 @@
    "primary": false
   },
   {
-   "id": "xx-2005-08",
+   "id": "xx-2005-0816db",
    "year": 2005,
    "era": "forums",
    "title": {
@@ -155,7 +155,7 @@
    "primary": false
   },
   {
-   "id": "xx-2007-09",
+   "id": "xx-2007-e949b4",
    "year": 2007,
    "era": "forums",
    "title": {
@@ -173,7 +173,7 @@
    "primary": false
   },
   {
-   "id": "xx-2008-10",
+   "id": "xx-2008-9209af",
    "year": 2008,
    "era": "forums",
    "title": {
@@ -191,7 +191,7 @@
    "primary": false
   },
   {
-   "id": "xx-2012-11",
+   "id": "xx-2012-b36ba1",
    "year": 2012,
    "era": "social",
    "title": {
@@ -209,7 +209,7 @@
    "primary": false
   },
   {
-   "id": "xx-2013-12",
+   "id": "xx-2013-a99679",
    "year": 2013,
    "era": "social",
    "title": {
@@ -227,7 +227,7 @@
    "primary": false
   },
   {
-   "id": "xx-2018-13",
+   "id": "xx-2018-c7a3c0",
    "year": 2018,
    "era": "mobile",
    "title": {
@@ -245,7 +245,7 @@
    "primary": false
   },
   {
-   "id": "xx-2022-14",
+   "id": "xx-2022-b5200b",
    "year": 2022,
    "era": "ai",
    "title": {
