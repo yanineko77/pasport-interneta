@@ -191,6 +191,61 @@
    "primary": false
   },
   {
+   "id": "jp-2012-269590",
+   "year": 2012,
+   "era": "social",
+   "title": {
+    "en": "Japan criminalises illegal downloading"
+   },
+   "blurb": {
+    "en": "The Diet added prison terms of up to two years for knowingly downloading pirated music and video, a rule critics said could criminalise ordinary viewers."
+   },
+   "tags": [
+    "piracy",
+    "regulation"
+   ],
+   "source": "https://www.wired.com/2012/06/japan-download-copyright-law",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2016-0d0de0",
+   "year": 2016,
+   "era": "mobile",
+   "title": {
+    "en": "Pokémon GO turns Japan's streets into a game board"
+   },
+   "blurb": {
+    "en": "Released in Japan on 22 July 2016, the AR game sent millions walking into parks and stations and became the country's defining mobile-meme moment of the decade."
+   },
+   "tags": [
+    "games",
+    "memes",
+    "mobile"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2018-94a961",
+   "year": 2018,
+   "era": "mobile",
+   "title": {
+    "en": "PayPay brings QR payments to Japan"
+   },
+   "blurb": {
+    "en": "SoftBank and Yahoo Japan's joint venture put barcode payments in Japanese shops, then fuelled a cashback war that pushed a cash-loving country onto apps."
+   },
+   "tags": [
+    "payments",
+    "mobile"
+   ],
+   "source": "https://about.paypay.ne.jp/en/pr/20180727/01",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "jp-2019-95cf9c",
    "year": 2019,
    "era": "mobile",
@@ -241,6 +296,42 @@
     "payments"
    ],
    "source": "https://en.wikipedia.org/wiki/Digital_Agency",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2023-d62ce0",
+   "year": 2023,
+   "era": "ai",
+   "title": {
+    "en": "Japan launches the Hiroshima AI Process"
+   },
+   "blurb": {
+    "en": "Under its G7 presidency Japan drove the Hiroshima AI Process, which produced the first international code of conduct for advanced AI developers, backed by all G7 leaders."
+   },
+   "tags": [
+    "ai",
+    "regulation"
+   ],
+   "source": "https://digital-strategy.ec.europa.eu/en/library/g7-leaders-statement-hiroshima-ai-process",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "jp-2024-0f262c",
+   "year": 2024,
+   "era": "ai",
+   "title": {
+    "en": "Sakana AI raises $200M, Japan's AI unicorn"
+   },
+   "blurb": {
+    "en": "Tokyo-based Sakana AI, founded by former Google researchers, raised about $200 million with NVIDIA among investors, becoming one of Japan's first AI unicorns."
+   },
+   "tags": [
+    "ai",
+    "hardware"
+   ],
+   "source": "https://sakana.ai/series-a/",
    "weight": 2,
    "primary": false
   }

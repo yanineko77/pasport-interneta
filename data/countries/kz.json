@@ -83,6 +83,23 @@
    "primary": false
   },
   {
+   "id": "kz-2003-7fa4f9",
+   "year": 2003,
+   "era": "dial-up",
+   "title": {
+    "ru": "Принят закон об электронной цифровой подписи"
+   },
+   "blurb": {
+    "ru": "7 января 2003 года вступил в силу закон «Об электронном документе и ЭЦП»: он впервые придал юридическую силу документам, подписанным в электронном виде."
+   },
+   "tags": [
+    "regulation"
+   ],
+   "source": "https://adilet.zan.kz/rus/docs/Z030000370_",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "kz-2004-bbbeff",
    "year": 2004,
    "era": "forums",
@@ -97,6 +114,40 @@
     "regulation"
    ],
    "source": "https://en.wikipedia.org/wiki/Internet_in_Kazakhstan",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-2006-fa50ff",
+   "year": 2006,
+   "era": "forums",
+   "title": {
+    "ru": "Запущен портал электронного правительства"
+   },
+   "blurb": {
+    "ru": "12 апреля 2006 года заработал egov.kz: сначала это был справочник госуслуг, а онлайн-заявки и электронная подпись появились позже, в 2007–2009 годах."
+   },
+   "tags": [
+    "regulation"
+   ],
+   "source": "https://ru.wikipedia.org/wiki/Электронное_правительство_Казахстана",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "kz-2009-73b305",
+   "year": 2009,
+   "era": "forums",
+   "title": {
+    "ru": "Сайты приравняли к СМИ"
+   },
+   "blurb": {
+    "ru": "13 июля 2009 года Нурсултан Назарбаев подписал закон № 178-IV: блоги, форумы и чаты получили статус СМИ и ответственность наравне с прессой."
+   },
+   "tags": [
+    "regulation"
+   ],
+   "source": "https://adilet.zan.kz/rus/docs/Z090000178_/info",
    "weight": 2,
    "primary": false
   },

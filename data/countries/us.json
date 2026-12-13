@@ -209,6 +209,44 @@
    "primary": false
   },
   {
+   "id": "us-2008-94fc2e",
+   "year": 2008,
+   "era": "forums",
+   "title": {
+    "en": "Apple opens the App Store with 500 apps"
+   },
+   "blurb": {
+    "en": "When the iPhone 3G went on sale on 11 July 2008, Apple's App Store opened with over 500 native apps, 125 free, turning phones into software platforms and launching the app economy."
+   },
+   "tags": [
+    "mobile",
+    "hardware",
+    "culture"
+   ],
+   "source": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2012-c07866",
+   "year": 2012,
+   "era": "social",
+   "title": {
+    "en": "SOPA/PIPA blackout: 115,000 sites go dark"
+   },
+   "blurb": {
+    "en": "On 18 January 2012 Wikipedia, Reddit and Google joined a blackout of over 115,000 sites against the SOPA and PIPA copyright bills; both bills died within days."
+   },
+   "tags": [
+    "regulation",
+    "piracy",
+    "culture"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Protests_against_SOPA_and_PIPA",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "us-2013-3a8d6c",
    "year": 2013,
    "era": "social",
@@ -259,6 +297,42 @@
     "hardware"
    ],
    "source": "https://en.wikipedia.org/wiki/Meta_Platforms",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2023-b9744b",
+   "year": 2023,
+   "era": "ai",
+   "title": {
+    "en": "Biden signs Executive Order 14110 on AI"
+   },
+   "blurb": {
+    "en": "Signed on 30 October 2023, the order required safety testing and reporting for frontier AI models, set rules on labelling AI-generated content and told agencies to hire AI talent."
+   },
+   "tags": [
+    "regulation",
+    "ai"
+   ],
+   "source": "https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "us-2025-acc204",
+   "year": 2025,
+   "era": "ai",
+   "title": {
+    "en": "Stargate: $500bn US AI data-centre buildout"
+   },
+   "blurb": {
+    "en": "Announced on 21 January 2025, Stargate is a venture of OpenAI, SoftBank, Oracle and MGX pledging $500bn over four years for American AI data centres, starting in Texas."
+   },
+   "tags": [
+    "ai",
+    "hardware"
+   ],
+   "source": "https://openai.com/index/announcing-the-stargate-project/",
    "weight": 2,
    "primary": false
   }

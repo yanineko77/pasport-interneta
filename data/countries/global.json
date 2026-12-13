@@ -227,6 +227,24 @@
    "primary": false
   },
   {
+   "id": "xx-2016-a6c92b",
+   "year": 2016,
+   "era": "mobile",
+   "title": {
+    "en": "WhatsApp switches on end-to-end encryption"
+   },
+   "blurb": {
+    "en": "In April 2016 messages, calls and media are encrypted by default for a billion users, putting the Signal protocol into pockets from Delhi to Sao Paulo."
+   },
+   "tags": [
+    "messengers",
+    "culture"
+   ],
+   "source": "https://blog.whatsapp.com/end-to-end-encryption",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "xx-2018-c7a3c0",
    "year": 2018,
    "era": "mobile",

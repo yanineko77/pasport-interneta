@@ -225,6 +225,42 @@
    "source": "https://en.wikipedia.org/wiki/Corona-Warn-App",
    "weight": 2,
    "primary": false
+  },
+  {
+   "id": "de-2024-b1d603",
+   "year": 2024,
+   "era": "ai",
+   "title": {
+    "en": "EU AI Act enters into force"
+   },
+   "blurb": {
+    "en": "Europe's risk-based rulebook for artificial intelligence became binding law, banning some practices and obliging model providers to disclose — the text Berlin must now enforce."
+   },
+   "tags": [
+    "regulation",
+    "ai"
+   ],
+   "source": "https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "de-2025-f46bd8",
+   "year": 2025,
+   "era": "ai",
+   "title": {
+    "en": "Telekom and NVIDIA launch Munich AI factory"
+   },
+   "blurb": {
+    "en": "Deutsche Telekom and NVIDIA opened a one-billion-euro industrial AI cloud in Munich: up to 10,000 Blackwell GPUs, sold as a 50 percent lift for German AI compute."
+   },
+   "tags": [
+    "ai",
+    "hardware"
+   ],
+   "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/11/ai-sovereignty-for-germany-and-europe",
+   "weight": 2,
+   "primary": false
   }
  ]
 }

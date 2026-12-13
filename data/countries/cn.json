@@ -137,6 +137,42 @@
    "primary": false
   },
   {
+   "id": "cn-2005-5ce239",
+   "year": 2005,
+   "era": "forums",
+   "title": {
+    "en": "Baidu soars 354 percent on its Nasdaq debut"
+   },
+   "blurb": {
+    "en": "The Chinese search engine raises 109 million dollars and more than quadruples on day one, the loudest Wall Street debut since the dot-com bubble burst."
+   },
+   "tags": [
+    "search",
+    "payments"
+   ],
+   "source": "https://www.marketwatch.com/story/baidu-ipo-jumps-354-into-the-record-books",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "cn-2008-d2024f",
+   "year": 2008,
+   "era": "forums",
+   "title": {
+    "en": "China becomes the world's largest online nation"
+   },
+   "blurb": {
+    "en": "Official CNNIC data put Chinese internet users at 253 million by mid-2008, overtaking the United States inside a web shaped by state filtering."
+   },
+   "tags": [
+    "culture",
+    "social"
+   ],
+   "source": "http://news.bbc.co.uk/2/hi/technology/7528396.stm",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "cn-2009-e6f2b0",
    "year": 2009,
    "era": "forums",

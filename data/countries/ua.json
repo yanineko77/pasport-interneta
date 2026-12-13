@@ -29,6 +29,40 @@
    "primary": false
   },
   {
+   "id": "ua-1993-ebd2d2",
+   "year": 1993,
+   "era": "pioneers",
+   "title": {
+    "ru": "UARNet підключив Україну до світового інтернету"
+   },
+   "blurb": {
+    "ru": "У лютому 1993 року «Уарнет» разом зі Шведською космічною корпорацією збудував супутниковий канал через Tele-X — перше пряме включення України в глобальну мережу."
+   },
+   "tags": [
+    "hardware"
+   ],
+   "source": "https://uk.wikipedia.org/wiki/Інтернет_в_Україні",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-1999-844aa6",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "ru": "Стартувала Українська банерна мережа"
+   },
+   "blurb": {
+    "ru": "Олексій Мась і Руслан Дмитракович 1999 року запустили УБМ, з якої почалася українська цифрова реклама; тоді ж з'явилися перші онлайн-ЗМІ."
+   },
+   "tags": [
+    "culture"
+   ],
+   "source": "https://speka.ua/science-and-space/istoriya-ukrayinskogo-internetu-klyucovi-etapi-ta-vikliki-98j55m",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "ua-2000-35fd2c",
    "year": 2000,
    "era": "dial-up",
@@ -43,6 +77,57 @@
     "social"
    ],
    "source": "https://uk.wikipedia.org/wiki/Українська_правда",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2004-8b80f4",
+   "year": 2004,
+   "era": "forums",
+   "title": {
+    "ru": "Помаранчева революція стала «мережевою»"
+   },
+   "blurb": {
+    "ru": "Термін «помаранчева революція» вперше з'явився 25 жовтня 2004 року на форумі сайту «Майдан» і звідти розійшовся мережею: інтернет уперше став рушієм протесту."
+   },
+   "tags": [
+    "social"
+   ],
+   "source": "https://uk.wikipedia.org/wiki/Помаранчева_революція",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2007-60452b",
+   "year": 2007,
+   "era": "forums",
+   "title": {
+    "ru": "Запущено торент-трекер Hurtom"
+   },
+   "blurb": {
+    "ru": "Восени 2007 року в Україні з'явився перший великий відкритий трекер: там викладали українськомовні фільми, музику й книжки, попри відсутність ліцензій."
+   },
+   "tags": [
+    "piracy"
+   ],
+   "source": "https://uk.wikipedia.org/wiki/Інтернет_в_Україні",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "ua-2009-8e9631",
+   "year": 2009,
+   "era": "forums",
+   "title": {
+    "ru": "Засновано конференцію iForum"
+   },
+   "blurb": {
+    "ru": "Олексій Мась провів у Києві перший iForum — згодом найбільшу технологічну подію країни; того ж року в МВС створили підрозділ боротьби з кіберзлочинами."
+   },
+   "tags": [
+    "culture"
+   ],
+   "source": "https://speka.ua/science-and-space/istoriya-ukrayinskogo-internetu-klyucovi-etapi-ta-vikliki-98j55m",
    "weight": 2,
    "primary": false
   },

@@ -65,6 +65,42 @@
    "primary": false
   },
   {
+   "id": "fr-1996-f0dfbd",
+   "year": 1996,
+   "era": "pioneers",
+   "title": {
+    "en": "France Télécom launches Wanadoo"
+   },
+   "blurb": {
+    "en": "The state telco split its internet access business into a new company, betting French households would pay monthly for dial-up — the brand later renamed Orange."
+   },
+   "tags": [
+    "social",
+    "hardware"
+   ],
+   "source": "https://fr.wikipedia.org/wiki/Wanadoo",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-1999-54e0c7",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "en": "Free launches unmetered dial-up"
+   },
+   "blurb": {
+    "en": "Xavier Niel's Free offered dial-up with no subscription and no time limit, sparking a price war that made France one of Europe's biggest dial-up markets."
+   },
+   "tags": [
+    "social",
+    "regulation"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Free_(French_ISP)",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "fr-2002-acea97",
    "year": 2002,
    "era": "dial-up",
@@ -115,6 +151,24 @@
     "regulation"
    ],
    "source": "https://en.wikipedia.org/wiki/HADOPI_law",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "fr-2012-07af5e",
+   "year": 2012,
+   "era": "social",
+   "title": {
+    "en": "France switches off the Minitel"
+   },
+   "blurb": {
+    "en": "France Télécom shut the Minitel after 30 years; at its peak 20 million people a day used the beige terminal that taught France to bank, shop and chat online."
+   },
+   "tags": [
+    "culture",
+    "hardware"
+   ],
+   "source": "https://www.rfi.fr/en/economy/20120629-france-says-farewell-minitel-precursor-internet",
    "weight": 2,
    "primary": false
   },

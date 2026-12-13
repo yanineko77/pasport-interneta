@@ -83,6 +83,42 @@
    "primary": false
   },
   {
+   "id": "br-1999-418aa3",
+   "year": 1999,
+   "era": "dial-up",
+   "title": {
+    "en": "Telefonica launches Speedy ADSL in Sao Paulo"
+   },
+   "blurb": {
+    "en": "Brazil's first consumer broadband arrives over ordinary phone lines, promising always-on speeds far beyond dial-up, though it stays pricey and limited to big cities for years."
+   },
+   "tags": [
+    "hardware",
+    "regulation"
+   ],
+   "source": "https://pt.wikipedia.org/wiki/Telef%C3%B4nica_Brasil",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2000-69bb50",
+   "year": 2000,
+   "era": "dial-up",
+   "title": {
+    "en": "iG launches as Brazil's first free dial-up ISP"
+   },
+   "blurb": {
+    "en": "Backed by GP Investments and Banco Opportunity, the portal gives away dial-up access and e-mail, sparking a free-internet war that pulls millions of Brazilians online."
+   },
+   "tags": [
+    "culture",
+    "social"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Internet_Group",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "br-2004-34b6fa",
    "year": 2004,
    "era": "forums",
@@ -101,6 +137,24 @@
    "primary": false
   },
   {
+   "id": "br-2005-f5200a",
+   "year": 2005,
+   "era": "forums",
+   "title": {
+    "en": "PC Conectado subsidises cheap home computers"
+   },
+   "blurb": {
+    "en": "A federal decree caps desktop prices at 1,400 reais with tax breaks, aiming to put a machine in low-income homes instead of leaving the web to lan houses and offices."
+   },
+   "tags": [
+    "hardware",
+    "culture"
+   ],
+   "source": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/Decreto/D5542.htm",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "br-2009-d93f99",
    "year": 2009,
    "era": "forums",
@@ -115,6 +169,24 @@
     "social"
    ],
    "source": "https://en.wikipedia.org/wiki/Brazilian_Civil_Rights_Framework_for_the_Internet",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2012-84ff21",
+   "year": 2012,
+   "era": "social",
+   "title": {
+    "en": "Facebook overtakes Orkut in Brazil"
+   },
+   "blurb": {
+    "en": "ComScore figures for December 2011 show Facebook passing Google's Orkut as the country's top social network, ending years of Brazilian Orkut dominance."
+   },
+   "tags": [
+    "social",
+    "culture"
+   ],
+   "source": "https://www.bbc.com/news/technology-16611554",
    "weight": 2,
    "primary": false
   },
@@ -187,6 +259,24 @@
     "regulation"
    ],
    "source": "https://en.wikipedia.org/wiki/2018_Brazilian_general_election",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "br-2020-85572d",
+   "year": 2020,
+   "era": "mobile",
+   "title": {
+    "en": "Central Bank of Brazil launches Pix"
+   },
+   "blurb": {
+    "en": "Free instant transfers run around the clock by the Banco Central, adopted within months by banks, shops and street vendors, quickly rivalling cash and DOC payments."
+   },
+   "tags": [
+    "payments",
+    "mobile"
+   ],
+   "source": "https://www.reuters.com/world/americas/brazil-launches-pix-instant-payments-system-whatsapp-enter-soon-2020-11-16",
    "weight": 2,
    "primary": false
   },

@@ -24,6 +24,8 @@ TAGS = {
     "ии": "ai", "игры": "games", "культура": "culture", "соцсети/медиа": "social",
 }
 CYR = re.compile(r"[А-Яа-яЁё]")
+CLOSED = {"social", "search", "messengers", "memes", "video", "games", "piracy",
+          "regulation", "mobile", "ai", "hardware", "domains", "payments", "culture"}
 
 
 def era_for(year: int, eras: list[dict]) -> str:
@@ -81,8 +83,12 @@ def main() -> int:
                 continue
             title, blurb = f["event"].strip(), f["blurb"].strip()
             lang = "ru" if CYR.search(title + blurb) else "en"
-            tags = [TAGS[t.strip().lower()] for t in f.get("tags", []) if t.strip().lower() in TAGS]
-            unknown = [t for t in f.get("tags", []) if t.strip().lower() not in TAGS]
+            tags = []
+            unknown = []
+            for t in f.get("tags", []):
+                key = t.strip().lower()
+                mapped = TAGS.get(key, key)          # RU-синоним или уже английский тег
+                (tags if mapped in CLOSED else unknown).append(mapped if mapped in CLOSED else key)
             if unknown:
                 warnings.append(f"{code}-{year}: неизвестные теги {unknown}")
             fid = f"{code.lower()}-{year}-{hashlib.sha1(norm(title).encode()).hexdigest()[:6]}"

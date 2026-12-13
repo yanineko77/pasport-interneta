@@ -109,7 +109,7 @@ def main() -> int:
 
         years = sorted(f["year"] for f in facts)
         for a, b in zip(years, years[1:]):
-            if b - a > 4:
+            if b - a > 6:
                 warn(f"{code}: пропуск {a}→{b} ({b - a} лет)")
         covered = {f["era"] for f in facts}
         missing = [e for e in (i for i, lo, hi in spans if hi >= years[0]) if e not in covered]

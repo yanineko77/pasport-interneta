@@ -65,6 +65,42 @@
    "primary": false
   },
   {
+   "id": "in-2004-5e5e92",
+   "year": 2004,
+   "era": "forums",
+   "title": {
+    "en": "India announces its first Broadband Policy"
+   },
+   "blurb": {
+    "en": "New Delhi defines broadband as an always-on 256 kbps line and sets subscriber targets, while most Indians still reach the web through cyber cafes and dial-up."
+   },
+   "tags": [
+    "regulation",
+    "hardware"
+   ],
+   "source": "https://cis-india.org/telecom/resources/broadband-policy-2004",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2008-153a91",
+   "year": 2008,
+   "era": "forums",
+   "title": {
+    "en": "Orkut peaks as India's favourite network"
+   },
+   "blurb": {
+    "en": "ComScore counts 12.8 million Orkut visitors in December 2008, up 81 percent in a year, with India and Brazil the site's two biggest markets on earth."
+   },
+   "tags": [
+    "social",
+    "culture"
+   ],
+   "source": "https://www.comscore.com/Insights/Press-Releases/2009/2/India-Social-Networking",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "in-2010-51ca6b",
    "year": 2010,
    "era": "social",
@@ -97,6 +133,24 @@
     "regulation"
    ],
    "source": "https://en.wikipedia.org/wiki/Aadhaar",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "in-2012-b94456",
+   "year": 2012,
+   "era": "social",
+   "title": {
+    "en": "Palghar women arrested for a Facebook post"
+   },
+   "blurb": {
+    "en": "Police in Thane district arrest two women under Section 66A for a comment about a shutdown; the outcry brings the Supreme Court into India's online speech debate."
+   },
+   "tags": [
+    "regulation",
+    "social"
+   ],
+   "source": "https://www.thehindu.com/news/national/Maharashtra-told-to-explain-Facebook-arrests/article15618609.ece",
    "weight": 2,
    "primary": false
   },

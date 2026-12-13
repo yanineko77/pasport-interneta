@@ -47,6 +47,24 @@
    "primary": false
   },
   {
+   "id": "gb-1992-449321",
+   "year": 1992,
+   "era": "pioneers",
+   "title": {
+    "en": "Demon Internet sells dial-up access for £10 a month"
+   },
+   "blurb": {
+    "en": "Launched on 1 June 1992 by Cliff Stanford, Demon Internet sold dial-up IP access for £10 a month, becoming Britain's first mass-market consumer ISP and model for its free-ISP boom."
+   },
+   "tags": [
+    "hardware",
+    "culture"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Demon_Internet",
+   "weight": 2,
+   "primary": false
+  },
+  {
    "id": "gb-1996-1baac8",
    "year": 1996,
    "era": "pioneers",
@@ -115,6 +133,42 @@
     "hardware"
    ],
    "source": "https://en.wikipedia.org/wiki/Boo.com",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2003-930199",
+   "year": 2003,
+   "era": "dial-up",
+   "title": {
+    "en": "Hutchison's 3 opens the UK's first 3G network"
+   },
+   "blurb": {
+    "en": "On 3 March 2003 Patricia Hewitt made the UK's first public video call as Hutchison 3G switched on 3, the country's first mainland 3G network; handsets cost around £400."
+   },
+   "tags": [
+    "mobile",
+    "hardware"
+   ],
+   "source": "http://news.bbc.co.uk/1/hi/technology/2808761.stm",
+   "weight": 2,
+   "primary": false
+  },
+  {
+   "id": "gb-2005-44523a",
+   "year": 2005,
+   "era": "forums",
+   "title": {
+    "en": "ITV buys Friends Reunited for £120m"
+   },
+   "blurb": {
+    "en": "In December 2005 ITV paid £120m for Friends Reunited, the school-reunion website with 15 million UK users, betting social networking traffic could be turned into ad money."
+   },
+   "tags": [
+    "social",
+    "culture"
+   ],
+   "source": "https://news.bbc.co.uk/2/hi/business/4502550.stm",
    "weight": 2,
    "primary": false
   },

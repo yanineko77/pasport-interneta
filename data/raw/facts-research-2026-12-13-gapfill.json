@@ -1,0 +1,474 @@
+[
+ {
+  "country": "RU",
+  "facts": [
+   {
+    "year": 1998,
+    "event": "Запущен почтовый сервис Mail.ru",
+    "blurb": "Петербургские программисты из DataArt выложили в сеть почтовый сервис на домене mail.ru; к 2000 году каждый третий пользователь Рунета имел там ящик.",
+    "tags": [
+     "messengers",
+     "social"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/Почта_Mail"
+   },
+   {
+    "year": 1999,
+    "event": "Основана «Лента.ру» — новостное интернет-СМИ",
+    "blurb": "Проект Антона Носика при «Рамблере» начал работать осенью 1999 года; круглосуточная лента новостей стала образцом для русскоязычных онлайн-СМИ.",
+    "tags": [
+     "culture"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/Lenta.ru"
+   },
+   {
+    "year": 2001,
+    "event": "«Яндекс.Директ»: старт контекстной рекламы",
+    "blurb": "В 2001 году «Яндекс» запустил первый в Рунете сервис поисковой рекламы — на год раньше конкурентов Ads и Begun; за первый год к нему подключились 2,5 тыс. рекламодателей.",
+    "tags": [
+     "search"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/Яндекс_Директ"
+   },
+   {
+    "year": 2009,
+    "event": "Запущен портал госуслуг gosuslugi.ru",
+    "blurb": "15 декабря 2009 года единый портал госуслуг заработал в тестовом режиме: сначала там были только справочники и бланки, подача заявлений появилась в 2010-м.",
+    "tags": [
+     "regulation",
+     "culture"
+    ],
+    "source": "https://rg.ru/2009/12/15/gosuslugi-portal-site.html"
+   },
+   {
+    "year": 2010,
+    "event": "Делегирован кириллический домен .рф",
+    "blurb": "12 мая 2010 года в корневой зоне DNS появился первый в мире кириллический домен верхнего уровня; первыми заработали президент.рф и правительство.рф.",
+    "tags": [
+     "domains"
+    ],
+    "source": "https://cctld.ru/media/news/kc/25829"
+   },
+   {
+    "year": 2002,
+    "event": "Запущена система «Яндекс.Деньги»",
+    "blurb": "Летом 2002 года «Яндекс» открыл первый массовый электронный кошелёк в Рунете: пополнить его можно было картой в офисе или через платёжный терминал.",
+    "tags": [
+     "payments",
+     "culture"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/ЮMoney"
+   }
+  ]
+ },
+ {
+  "country": "UA",
+  "facts": [
+   {
+    "year": 1993,
+    "event": "UARNet підключив Україну до світового інтернету",
+    "blurb": "У лютому 1993 року «Уарнет» разом зі Шведською космічною корпорацією збудував супутниковий канал через Tele-X — перше пряме включення України в глобальну мережу.",
+    "tags": [
+     "hardware"
+    ],
+    "source": "https://uk.wikipedia.org/wiki/Інтернет_в_Україні"
+   },
+   {
+    "year": 1999,
+    "event": "Стартувала Українська банерна мережа",
+    "blurb": "Олексій Мась і Руслан Дмитракович 1999 року запустили УБМ, з якої почалася українська цифрова реклама; тоді ж з'явилися перші онлайн-ЗМІ.",
+    "tags": [
+     "culture"
+    ],
+    "source": "https://speka.ua/science-and-space/istoriya-ukrayinskogo-internetu-klyucovi-etapi-ta-vikliki-98j55m"
+   },
+   {
+    "year": 2004,
+    "event": "Помаранчева революція стала «мережевою»",
+    "blurb": "Термін «помаранчева революція» вперше з'явився 25 жовтня 2004 року на форумі сайту «Майдан» і звідти розійшовся мережею: інтернет уперше став рушієм протесту.",
+    "tags": [
+     "social"
+    ],
+    "source": "https://uk.wikipedia.org/wiki/Помаранчева_революція"
+   },
+   {
+    "year": 2007,
+    "event": "Запущено торент-трекер Hurtom",
+    "blurb": "Восени 2007 року в Україні з'явився перший великий відкритий трекер: там викладали українськомовні фільми, музику й книжки, попри відсутність ліцензій.",
+    "tags": [
+     "piracy"
+    ],
+    "source": "https://uk.wikipedia.org/wiki/Інтернет_в_Україні"
+   },
+   {
+    "year": 2009,
+    "event": "Засновано конференцію iForum",
+    "blurb": "Олексій Мась провів у Києві перший iForum — згодом найбільшу технологічну подію країни; того ж року в МВС створили підрозділ боротьби з кіберзлочинами.",
+    "tags": [
+     "culture"
+    ],
+    "source": "https://speka.ua/science-and-space/istoriya-ukrayinskogo-internetu-klyucovi-etapi-ta-vikliki-98j55m"
+   }
+  ]
+ },
+ {
+  "country": "KZ",
+  "facts": [
+   {
+    "year": 2003,
+    "event": "Принят закон об электронной цифровой подписи",
+    "blurb": "7 января 2003 года вступил в силу закон «Об электронном документе и ЭЦП»: он впервые придал юридическую силу документам, подписанным в электронном виде.",
+    "tags": [
+     "regulation"
+    ],
+    "source": "https://adilet.zan.kz/rus/docs/Z030000370_"
+   },
+   {
+    "year": 2006,
+    "event": "Запущен портал электронного правительства",
+    "blurb": "12 апреля 2006 года заработал egov.kz: сначала это был справочник госуслуг, а онлайн-заявки и электронная подпись появились позже, в 2007–2009 годах.",
+    "tags": [
+     "regulation"
+    ],
+    "source": "https://ru.wikipedia.org/wiki/Электронное_правительство_Казахстана"
+   },
+   {
+    "year": 2009,
+    "event": "Сайты приравняли к СМИ",
+    "blurb": "13 июля 2009 года Нурсултан Назарбаев подписал закон № 178-IV: блоги, форумы и чаты получили статус СМИ и ответственность наравне с прессой.",
+    "tags": [
+     "regulation"
+    ],
+    "source": "https://adilet.zan.kz/rus/docs/Z090000178_/info"
+   }
+  ]
+ },
+ {
+  "country": "US",
+  "facts": [
+   {
+    "year": 2008,
+    "event": "Apple opens the App Store with 500 apps",
+    "blurb": "When the iPhone 3G went on sale on 11 July 2008, Apple's App Store opened with over 500 native apps, 125 free, turning phones into software platforms and launching the app economy.",
+    "tags": [
+     "mobile",
+     "hardware",
+     "culture"
+    ],
+    "source": "https://www.apple.com/newsroom/2008/07/10iPhone-3G-on-Sale-Tomorrow/"
+   },
+   {
+    "year": 2012,
+    "event": "SOPA/PIPA blackout: 115,000 sites go dark",
+    "blurb": "On 18 January 2012 Wikipedia, Reddit and Google joined a blackout of over 115,000 sites against the SOPA and PIPA copyright bills; both bills died within days.",
+    "tags": [
+     "regulation",
+     "piracy",
+     "culture"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Protests_against_SOPA_and_PIPA"
+   },
+   {
+    "year": 2023,
+    "event": "Biden signs Executive Order 14110 on AI",
+    "blurb": "Signed on 30 October 2023, the order required safety testing and reporting for frontier AI models, set rules on labelling AI-generated content and told agencies to hire AI talent.",
+    "tags": [
+     "regulation",
+     "ai"
+    ],
+    "source": "https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence"
+   },
+   {
+    "year": 2025,
+    "event": "Stargate: $500bn US AI data-centre buildout",
+    "blurb": "Announced on 21 January 2025, Stargate is a venture of OpenAI, SoftBank, Oracle and MGX pledging $500bn over four years for American AI data centres, starting in Texas.",
+    "tags": [
+     "ai",
+     "hardware"
+    ],
+    "source": "https://openai.com/index/announcing-the-stargate-project/"
+   }
+  ]
+ },
+ {
+  "country": "GB",
+  "facts": [
+   {
+    "year": 1992,
+    "event": "Demon Internet sells dial-up access for £10 a month",
+    "blurb": "Launched on 1 June 1992 by Cliff Stanford, Demon Internet sold dial-up IP access for £10 a month, becoming Britain's first mass-market consumer ISP and model for its free-ISP boom.",
+    "tags": [
+     "hardware",
+     "culture"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Demon_Internet"
+   },
+   {
+    "year": 2003,
+    "event": "Hutchison's 3 opens the UK's first 3G network",
+    "blurb": "On 3 March 2003 Patricia Hewitt made the UK's first public video call as Hutchison 3G switched on 3, the country's first mainland 3G network; handsets cost around £400.",
+    "tags": [
+     "mobile",
+     "hardware"
+    ],
+    "source": "http://news.bbc.co.uk/1/hi/technology/2808761.stm"
+   },
+   {
+    "year": 2005,
+    "event": "ITV buys Friends Reunited for £120m",
+    "blurb": "In December 2005 ITV paid £120m for Friends Reunited, the school-reunion website with 15 million UK users, betting social networking traffic could be turned into ad money.",
+    "tags": [
+     "social",
+     "culture"
+    ],
+    "source": "https://news.bbc.co.uk/2/hi/business/4502550.stm"
+   }
+  ]
+ },
+ {
+  "country": "DE",
+  "facts": [
+   {
+    "year": 2024,
+    "event": "EU AI Act enters into force",
+    "blurb": "Europe's risk-based rulebook for artificial intelligence became binding law, banning some practices and obliging model providers to disclose — the text Berlin must now enforce.",
+    "tags": [
+     "regulation",
+     "ai"
+    ],
+    "source": "https://commission.europa.eu/news-and-media/news/ai-act-enters-force-2024-08-01_en"
+   },
+   {
+    "year": 2025,
+    "event": "Telekom and NVIDIA launch Munich AI factory",
+    "blurb": "Deutsche Telekom and NVIDIA opened a one-billion-euro industrial AI cloud in Munich: up to 10,000 Blackwell GPUs, sold as a 50 percent lift for German AI compute.",
+    "tags": [
+     "ai",
+     "hardware"
+    ],
+    "source": "https://www.telekom.com/en/newsroom/latest-updates/media-information/2025/11/ai-sovereignty-for-germany-and-europe"
+   }
+  ]
+ },
+ {
+  "country": "FR",
+  "facts": [
+   {
+    "year": 1996,
+    "event": "France Télécom launches Wanadoo",
+    "blurb": "The state telco split its internet access business into a new company, betting French households would pay monthly for dial-up — the brand later renamed Orange.",
+    "tags": [
+     "social",
+     "hardware"
+    ],
+    "source": "https://fr.wikipedia.org/wiki/Wanadoo"
+   },
+   {
+    "year": 1999,
+    "event": "Free launches unmetered dial-up",
+    "blurb": "Xavier Niel's Free offered dial-up with no subscription and no time limit, sparking a price war that made France one of Europe's biggest dial-up markets.",
+    "tags": [
+     "social",
+     "regulation"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Free_(French_ISP)"
+   },
+   {
+    "year": 2012,
+    "event": "France switches off the Minitel",
+    "blurb": "France Télécom shut the Minitel after 30 years; at its peak 20 million people a day used the beige terminal that taught France to bank, shop and chat online.",
+    "tags": [
+     "culture",
+     "hardware"
+    ],
+    "source": "https://www.rfi.fr/en/economy/20120629-france-says-farewell-minitel-precursor-internet"
+   }
+  ]
+ },
+ {
+  "country": "JP",
+  "facts": [
+   {
+    "year": 2012,
+    "event": "Japan criminalises illegal downloading",
+    "blurb": "The Diet added prison terms of up to two years for knowingly downloading pirated music and video, a rule critics said could criminalise ordinary viewers.",
+    "tags": [
+     "piracy",
+     "regulation"
+    ],
+    "source": "https://www.wired.com/2012/06/japan-download-copyright-law"
+   },
+   {
+    "year": 2018,
+    "event": "PayPay brings QR payments to Japan",
+    "blurb": "SoftBank and Yahoo Japan's joint venture put barcode payments in Japanese shops, then fuelled a cashback war that pushed a cash-loving country onto apps.",
+    "tags": [
+     "payments",
+     "mobile"
+    ],
+    "source": "https://about.paypay.ne.jp/en/pr/20180727/01"
+   },
+   {
+    "year": 2023,
+    "event": "Japan launches the Hiroshima AI Process",
+    "blurb": "Under its G7 presidency Japan drove the Hiroshima AI Process, which produced the first international code of conduct for advanced AI developers, backed by all G7 leaders.",
+    "tags": [
+     "ai",
+     "regulation"
+    ],
+    "source": "https://digital-strategy.ec.europa.eu/en/library/g7-leaders-statement-hiroshima-ai-process"
+   },
+   {
+    "year": 2024,
+    "event": "Sakana AI raises $200M, Japan's AI unicorn",
+    "blurb": "Tokyo-based Sakana AI, founded by former Google researchers, raised about $200 million with NVIDIA among investors, becoming one of Japan's first AI unicorns.",
+    "tags": [
+     "ai",
+     "hardware"
+    ],
+    "source": "https://sakana.ai/series-a/"
+   },
+   {
+    "year": 2016,
+    "event": "Pokémon GO turns Japan's streets into a game board",
+    "blurb": "Released in Japan on 22 July 2016, the AR game sent millions walking into parks and stations and became the country's defining mobile-meme moment of the decade.",
+    "tags": [
+     "games",
+     "memes",
+     "mobile"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go"
+   }
+  ]
+ },
+ {
+  "country": "BR",
+  "facts": [
+   {
+    "year": 1999,
+    "event": "Telefonica launches Speedy ADSL in Sao Paulo",
+    "blurb": "Brazil's first consumer broadband arrives over ordinary phone lines, promising always-on speeds far beyond dial-up, though it stays pricey and limited to big cities for years.",
+    "tags": [
+     "hardware",
+     "regulation"
+    ],
+    "source": "https://pt.wikipedia.org/wiki/Telef%C3%B4nica_Brasil"
+   },
+   {
+    "year": 2000,
+    "event": "iG launches as Brazil's first free dial-up ISP",
+    "blurb": "Backed by GP Investments and Banco Opportunity, the portal gives away dial-up access and e-mail, sparking a free-internet war that pulls millions of Brazilians online.",
+    "tags": [
+     "culture",
+     "social"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Internet_Group"
+   },
+   {
+    "year": 2005,
+    "event": "PC Conectado subsidises cheap home computers",
+    "blurb": "A federal decree caps desktop prices at 1,400 reais with tax breaks, aiming to put a machine in low-income homes instead of leaving the web to lan houses and offices.",
+    "tags": [
+     "hardware",
+     "culture"
+    ],
+    "source": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/Decreto/D5542.htm"
+   },
+   {
+    "year": 2012,
+    "event": "Facebook overtakes Orkut in Brazil",
+    "blurb": "ComScore figures for December 2011 show Facebook passing Google's Orkut as the country's top social network, ending years of Brazilian Orkut dominance.",
+    "tags": [
+     "social",
+     "culture"
+    ],
+    "source": "https://www.bbc.com/news/technology-16611554"
+   },
+   {
+    "year": 2020,
+    "event": "Central Bank of Brazil launches Pix",
+    "blurb": "Free instant transfers run around the clock by the Banco Central, adopted within months by banks, shops and street vendors, quickly rivalling cash and DOC payments.",
+    "tags": [
+     "payments",
+     "mobile"
+    ],
+    "source": "https://www.reuters.com/world/americas/brazil-launches-pix-instant-payments-system-whatsapp-enter-soon-2020-11-16"
+   }
+  ]
+ },
+ {
+  "country": "IN",
+  "facts": [
+   {
+    "year": 2004,
+    "event": "India announces its first Broadband Policy",
+    "blurb": "New Delhi defines broadband as an always-on 256 kbps line and sets subscriber targets, while most Indians still reach the web through cyber cafes and dial-up.",
+    "tags": [
+     "regulation",
+     "hardware"
+    ],
+    "source": "https://cis-india.org/telecom/resources/broadband-policy-2004"
+   },
+   {
+    "year": 2008,
+    "event": "Orkut peaks as India's favourite network",
+    "blurb": "ComScore counts 12.8 million Orkut visitors in December 2008, up 81 percent in a year, with India and Brazil the site's two biggest markets on earth.",
+    "tags": [
+     "social",
+     "culture"
+    ],
+    "source": "https://www.comscore.com/Insights/Press-Releases/2009/2/India-Social-Networking"
+   },
+   {
+    "year": 2012,
+    "event": "Palghar women arrested for a Facebook post",
+    "blurb": "Police in Thane district arrest two women under Section 66A for a comment about a shutdown; the outcry brings the Supreme Court into India's online speech debate.",
+    "tags": [
+     "regulation",
+     "social"
+    ],
+    "source": "https://www.thehindu.com/news/national/Maharashtra-told-to-explain-Facebook-arrests/article15618609.ece"
+   }
+  ]
+ },
+ {
+  "country": "CN",
+  "facts": [
+   {
+    "year": 2005,
+    "event": "Baidu soars 354 percent on its Nasdaq debut",
+    "blurb": "The Chinese search engine raises 109 million dollars and more than quadruples on day one, the loudest Wall Street debut since the dot-com bubble burst.",
+    "tags": [
+     "search",
+     "payments"
+    ],
+    "source": "https://www.marketwatch.com/story/baidu-ipo-jumps-354-into-the-record-books"
+   },
+   {
+    "year": 2008,
+    "event": "China becomes the world's largest online nation",
+    "blurb": "Official CNNIC data put Chinese internet users at 253 million by mid-2008, overtaking the United States inside a web shaped by state filtering.",
+    "tags": [
+     "culture",
+     "social"
+    ],
+    "source": "http://news.bbc.co.uk/2/hi/technology/7528396.stm"
+   }
+  ]
+ },
+ {
+  "country": "XX",
+  "facts": [
+   {
+    "year": 2016,
+    "event": "WhatsApp switches on end-to-end encryption",
+    "blurb": "In April 2016 messages, calls and media are encrypted by default for a billion users, putting the Signal protocol into pockets from Delhi to Sao Paulo.",
+    "tags": [
+     "messengers",
+     "culture"
+    ],
+    "source": "https://blog.whatsapp.com/end-to-end-encryption"
+   }
+  ]
+ }
+]
