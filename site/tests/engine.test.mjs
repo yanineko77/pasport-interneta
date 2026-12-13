@@ -284,6 +284,102 @@ test('выдача не зависит от порядка фактов в пу�
                    b.pages.flatMap((p) => p.stamps.map((f) => f.id)));
 });
 
+test('splitPages: реальный паспорт → 9 частей, каждая — страница, без плейсхолдеров', () => {
+  for (const lang of ['ru', 'en']) {
+    const res = E.renderPassport(TEMPLATES, DATA, PROFILE, lang);
+    assert.equal(res.ok, true);
+    const parts = E.splitPages(res.html);
+    assert.equal(parts.length, 9, lang + ': частей ' + parts.length);
+    for (const s of parts) {
+      assert.ok(s.startsWith('<div class="page'), lang + ': кусок не начинается со страницы: ' + s.slice(0, 60));
+      assert.ok(!s.includes('{{'), lang + ': плейсхолдер в куске');
+      assert.ok(!s.includes('</body>'), lang + ': в кусок попал </body>');
+      assert.ok(s.includes('</div>'), lang + ': кусок без закрывающего div');
+    }
+    assert.ok(parts[0].includes(lang === 'ru' ? 'ПАСПОРТ' : 'PASSPORT'), 'первая часть — не обложка');
+    assert.ok(parts[1].includes(res.number), 'вторая часть — не страница данных');
+    assert.ok(parts[8].includes('backcover'), 'последняя часть — не задняя обложка');
+  }
+});
+
+/* Порядок страниц внутри листа: вытаскиваем маркеры P1…P9 по ячейкам. */
+function sheetOrders(html) {
+  return html.split('<div class="sheet"').slice(1).map((s) =>
+    (s.match(/>P(\d)</g) || []).map((x) => x.slice(2, -1)));
+}
+const FAKE_PAGES = Array.from({ length: 9 }, (_, i) => '<div class="page">P' + (i + 1) + '</div>');
+
+test('buildPrintHtml: раскладка по листам, инструкция, метки, линейка, A4', () => {
+  const css = '.tpl-marker { color: #123456; }';
+  const html = E.buildPrintHtml(FAKE_PAGES, css, 'ru');
+  assert.ok(!html.includes('{{'), 'остались плейсхолдеры');
+  assert.ok(html.includes(css), 'CSS шаблона не вставлен как есть');
+  assert.equal((html.match(/class="sheet"/g) || []).length, 4, 'листов не 4');
+  assert.match(html, /@page\s*\{\s*size:\s*210mm 297mm;\s*margin:\s*0;/, 'нет @page A4');
+
+  const orders = sheetOrders(html);
+  assert.deepEqual(orders[0], ['1', '3', '5', '7'], 'лист 1 лицо');
+  assert.deepEqual(orders[1], ['2', '4', '6', '8'], 'лист 1 оборот (вариант 2)');
+  assert.deepEqual(orders[2], ['9'], 'лист 2 лицо: страница 9');
+  assert.deepEqual(orders[3], [], 'лист 2 оборот должен быть пустым');
+
+  /* Инструкция — во второй ячейке листа 2, после страницы 9; дальше 2 пустышки. */
+  const sheet2 = html.split('<div class="sheet"')[3];
+  const i9 = sheet2.indexOf('>P9<'), iInstr = sheet2.indexOf('ИНСТРУКЦИЯ ПО СБОРКЕ');
+  assert.ok(i9 >= 0 && iInstr > i9, 'инструкция не после страницы 9');
+  assert.equal((sheet2.match(/class="cell empty"/g) || []).length, 2, 'лист 2 лицо: пустышек не 2');
+  const sheet4 = html.split('<div class="sheet"')[4];
+  assert.equal((sheet4.match(/class="cell empty"/g) || []).length, 4, 'лист 2 оборот: пустышек не 4');
+  assert.ok(sheet2.indexOf('class="cell empty"') > iInstr, 'пустышка раньше инструкции');
+
+  /* Линии реза: cyan, полноразмерные, на каждом листе. */
+  assert.ok(html.includes('#00AEEF'), 'нет cyan-линий');
+  for (const x of ['17mm', '105mm', '193mm']) {
+    assert.equal((html.match(new RegExp('class="cut v" style="left:' + x + '"', 'g')) || []).length, 4, 'вертикаль ' + x);
+  }
+  for (const y of ['23.5mm', '148.5mm', '273.5mm']) {
+    assert.equal((html.match(new RegExp('class="cut h" style="top:' + y + '"', 'g')) || []).length, 4, 'горизонталь ' + y);
+  }
+  assert.match(html, /\.cut\.v \{ width: 0\.1mm; top: 18\.5mm; height: 260mm; \}/, 'вертикали не полноразмерные');
+  assert.match(html, /\.cut\.h \{ height: 0\.1mm; left: 12mm; width: 186mm; \}/, 'горизонтали не полноразмерные');
+
+  /* Калибровочная линейка 100 мм с подписью по языку — на каждом листе. */
+  assert.equal((html.match(/class="ruler"/g) || []).length, 4, 'линейка не на каждом листе');
+  assert.match(html, /\.ruler \{ position: absolute; left: 17mm; top: 8mm; width: 100mm;/, 'линейка не 100mm');
+  assert.equal((html.match(/100 mm — проверь линейкой/g) || []).length, 4, 'нет RU-подписи линейки');
+
+  const en = E.buildPrintHtml(FAKE_PAGES, css, 'en');
+  assert.ok(en.includes('ASSEMBLY INSTRUCTION'), 'нет EN-инструкции');
+  assert.ok(en.includes('100 mm — check with a ruler'), 'нет EN-подписи линейки');
+  assert.deepEqual(sheetOrders(en), orders, 'раскладка не зависит от языка');
+});
+
+test('buildPrintHtml: PRINT_MIRROR_BACK=true зеркалит оборот листа 1', () => {
+  assert.equal(E.PRINT_MIRROR_BACK, false, 'по умолчанию вариант 2 «как есть»');
+  /* Константа приватная: собираем зеркальную копию движка из исходника. */
+  const src = readFileSync(path.join(ROOT, 'site/engine.js'), 'utf8');
+  const flipped = src.replace('var PRINT_MIRROR_BACK = false;', 'var PRINT_MIRROR_BACK = true;');
+  assert.notEqual(flipped, src, 'константа не найдена в исходнике');
+  const mod = { exports: {} };
+  new Function('module', flipped)(mod);
+  const EM = mod.exports;
+  assert.equal(EM.PRINT_MIRROR_BACK, true);
+  const orders = sheetOrders(EM.buildPrintHtml(FAKE_PAGES, '', 'ru'));
+  assert.deepEqual(orders[0], ['1', '3', '5', '7'], 'лицо не должно меняться');
+  assert.deepEqual(orders[1], ['4', '2', '8', '6'], 'оборот не зеркалён');
+  assert.deepEqual(orders[2], ['9'], 'лист 2 не должен меняться');
+  assert.deepEqual(orders[3], [], 'оборот листа 2 пуст');
+});
+
+test('PRINT_STRINGS: RU и EN, заголовок и 7 шагов инструкции', () => {
+  assert.equal(E.PRINT_STRINGS.ru.title, 'ИНСТРУКЦИЯ ПО СБОРКЕ');
+  assert.equal(E.PRINT_STRINGS.en.title, 'ASSEMBLY INSTRUCTION');
+  for (const lang of ['ru', 'en']) {
+    assert.equal(E.PRINT_STRINGS[lang].steps.length, 7, lang + ': шагов не 7');
+    for (const s of E.PRINT_STRINGS[lang].steps) assert.ok(s && s.length > 10, lang + ': пустой шаг');
+  }
+});
+
 test('год знакомства: указанный человеком главнее балла, вне диапазона — игнорируется', () => {
   const given = E.issue(DATA, { ...PROFILE, since: 2015 }, 'ru');
   assert.equal(given.ok, true);
