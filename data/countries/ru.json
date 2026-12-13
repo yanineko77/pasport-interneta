@@ -8,17 +8,19 @@
   "from": 1990,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "ru-1990-14a24a",
    "year": 1990,
    "era": "pioneers",
    "title": {
-    "ru": "Relcom: первая сеть Рунета"
+    "ru": "Relcom: первая сеть Рунета",
+    "en": "Relcom: Runet's first network"
    },
    "blurb": {
-    "ru": "Кооператив «Демос» и Курчатовский институт создают Relcom и налаживают регулярную почту с Хельсинки — первая постоянная связь СССР с интернетом."
+    "ru": "Кооператив «Демос» и Курчатовский институт создают Relcom и налаживают регулярную почту с Хельсинки — первая постоянная связь СССР с интернетом.",
+    "en": "The Demos cooperative and the Kurchatov Institute build Relcom and set up a regular mail link to Helsinki — the USSR's first permanent connection to the internet."
    },
    "tags": [
     "messengers",
@@ -33,10 +35,12 @@
    "year": 1991,
    "era": "pioneers",
    "title": {
-    "ru": "Путч и первая онлайн-хроника"
+    "ru": "Путч и первая онлайн-хроника",
+    "en": "The putsch and Runet's first live news feed"
    },
    "blurb": {
-    "ru": "Во время августовского путча Relcom рассылает новости по всему миру, пока КГБ глушит газеты: Рунет впервые работает как независимое СМИ."
+    "ru": "Во время августовского путча Relcom рассылает новости по всему миру, пока КГБ глушит газеты: Рунет впервые работает как независимое СМИ.",
+    "en": "During the August putsch Relcom sends news around the world while the KGB shuts down the newspapers: for the first time Runet works as an independent news outlet."
    },
    "tags": [
     "hardware",
@@ -51,10 +55,12 @@
    "year": 1994,
    "era": "pioneers",
    "title": {
-    "ru": "Домен .ru делегирован"
+    "ru": "Домен .ru делегирован",
+    "en": ".ru domain delegated"
    },
    "blurb": {
-    "ru": "7 апреля 1994 года домен .ru официально делегирован России и зарегистрирован на РосНИИРОС — с этого дня существует национальный домен."
+    "ru": "7 апреля 1994 года домен .ru официально делегирован России и зарегистрирован на РосНИИРОС — с этого дня существует национальный домен.",
+    "en": "On 7 April 1994 the .ru domain is officially delegated to Russia and registered to RosNIIROS — the national domain has existed ever since."
    },
    "tags": [
     "domains",
@@ -69,10 +75,12 @@
    "year": 1996,
    "era": "pioneers",
    "title": {
-    "ru": "Rambler — первая поисковая машина Рунета"
+    "ru": "Rambler — первая поисковая машина Рунета",
+    "en": "Rambler, Runet's first search engine"
    },
    "blurb": {
-    "ru": "«Рамблер» запускает поиск по русским сайтам с учётом морфологии языка и на годы становится главной точкой входа в Рунет."
+    "ru": "«Рамблер» запускает поиск по русским сайтам с учётом морфологии языка и на годы становится главной точкой входа в Рунет.",
+    "en": "Rambler launches search across Russian sites that understands the language's morphology, and for years remains the main entry point into Runet."
    },
    "tags": [
     "search",
@@ -87,10 +95,12 @@
    "year": 1997,
    "era": "dial-up",
    "title": {
-    "ru": "Запуск Яндекс.ру"
+    "ru": "Запуск Яндекс.ру",
+    "en": "Yandex.ru goes live"
    },
    "blurb": {
-    "ru": "23 сентября 1997 года открывается yandex.ru: поиск с учётом русской морфологии превращает компанию в главный сервис Рунета."
+    "ru": "23 сентября 1997 года открывается yandex.ru: поиск с учётом русской морфологии превращает компанию в главный сервис Рунета.",
+    "en": "On 23 September 1997 yandex.ru opens: search that handles Russian morphology turns the company into Runet's flagship service."
    },
    "tags": [
     "search",
@@ -105,10 +115,12 @@
    "year": 1998,
    "era": "dial-up",
    "title": {
-    "ru": "Запущен почтовый сервис Mail.ru"
+    "ru": "Запущен почтовый сервис Mail.ru",
+    "en": "Mail.ru email service launches"
    },
    "blurb": {
-    "ru": "Петербургские программисты из DataArt выложили в сеть почтовый сервис на домене mail.ru; к 2000 году каждый третий пользователь Рунета имел там ящик."
+    "ru": "Петербургские программисты из DataArt выложили в сеть почтовый сервис на домене mail.ru; к 2000 году каждый третий пользователь Рунета имел там ящик.",
+    "en": "Programmers from DataArt in St Petersburg put a mail service on mail.ru; by 2000 every third Runet user had a mailbox there."
    },
    "tags": [
     "messengers",
@@ -123,10 +135,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "ru": "Основана «Лента.ру» — новостное интернет-СМИ"
+    "ru": "Основана «Лента.ру» — новостное интернет-СМИ",
+    "en": "Lenta.ru founded as an online news outlet"
    },
    "blurb": {
-    "ru": "Проект Антона Носика при «Рамблере» начал работать осенью 1999 года; круглосуточная лента новостей стала образцом для русскоязычных онлайн-СМИ."
+    "ru": "Проект Антона Носика при «Рамблере» начал работать осенью 1999 года; круглосуточная лента новостей стала образцом для русскоязычных онлайн-СМИ.",
+    "en": "Anton Nossik's project at Rambler went live in autumn 1999; its round-the-clock news feed became the model for Russian-language online media."
    },
    "tags": [
     "culture"
@@ -140,10 +154,12 @@
    "year": 2001,
    "era": "dial-up",
    "title": {
-    "ru": "«Яндекс.Директ»: старт контекстной рекламы"
+    "ru": "«Яндекс.Директ»: старт контекстной рекламы",
+    "en": "Yandex.Direct kicks off search ads"
    },
    "blurb": {
-    "ru": "В 2001 году «Яндекс» запустил первый в Рунете сервис поисковой рекламы — на год раньше конкурентов Ads и Begun; за первый год к нему подключились 2,5 тыс. рекламодателей."
+    "ru": "В 2001 году «Яндекс» запустил первый в Рунете сервис поисковой рекламы — на год раньше конкурентов Ads и Begun; за первый год к нему подключились 2,5 тыс. рекламодателей.",
+    "en": "In 2001 Yandex launched Runet's first search advertising service, a year ahead of its rivals Ads and Begun; 2,500 advertisers joined in the first year."
    },
    "tags": [
     "search"
@@ -157,10 +173,12 @@
    "year": 2002,
    "era": "dial-up",
    "title": {
-    "ru": "Запущена система «Яндекс.Деньги»"
+    "ru": "Запущена система «Яндекс.Деньги»",
+    "en": "Yandex.Money launches"
    },
    "blurb": {
-    "ru": "Летом 2002 года «Яндекс» открыл первый массовый электронный кошелёк в Рунете: пополнить его можно было картой в офисе или через платёжный терминал."
+    "ru": "Летом 2002 года «Яндекс» открыл первый массовый электронный кошелёк в Рунете: пополнить его можно было картой в офисе или через платёжный терминал.",
+    "en": "In summer 2002 Yandex opened Runet's first mass-market e-wallet: you topped it up with a card at the office or at a payment terminal."
    },
    "tags": [
     "payments",
@@ -175,10 +193,12 @@
    "year": 2006,
    "era": "forums",
    "title": {
-    "ru": "Запуск ВКонтакте"
+    "ru": "Запуск ВКонтакте",
+    "en": "VKontakte launches"
    },
    "blurb": {
-    "ru": "В октябре 2006 года Павел Дуров открывает «ВКонтакте», и клон Facebook становится главной соцсетью Рунета с десятками миллионов профилей."
+    "ru": "В октябре 2006 года Павел Дуров открывает «ВКонтакте», и клон Facebook становится главной соцсетью Рунета с десятками миллионов профилей.",
+    "en": "In October 2006 Pavel Durov opens VKontakte, and the Facebook clone becomes Runet's biggest social network, with tens of millions of profiles."
    },
    "tags": [
     "social",
@@ -193,10 +213,12 @@
    "year": 2009,
    "era": "forums",
    "title": {
-    "ru": "Запущен портал госуслуг gosuslugi.ru"
+    "ru": "Запущен портал госуслуг gosuslugi.ru",
+    "en": "Gosuslugi.ru public services portal opens"
    },
    "blurb": {
-    "ru": "15 декабря 2009 года единый портал госуслуг заработал в тестовом режиме: сначала там были только справочники и бланки, подача заявлений появилась в 2010-м."
+    "ru": "15 декабря 2009 года единый портал госуслуг заработал в тестовом режиме: сначала там были только справочники и бланки, подача заявлений появилась в 2010-м.",
+    "en": "On 15 December 2009 the unified public services portal went live in test mode: only directories and forms at first, online applications came in 2010."
    },
    "tags": [
     "regulation",
@@ -211,10 +233,12 @@
    "year": 2010,
    "era": "social",
    "title": {
-    "ru": "Делегирован кириллический домен .рф"
+    "ru": "Делегирован кириллический домен .рф",
+    "en": "Cyrillic .рф domain delegated"
    },
    "blurb": {
-    "ru": "12 мая 2010 года в корневой зоне DNS появился первый в мире кириллический домен верхнего уровня; первыми заработали президент.рф и правительство.рф."
+    "ru": "12 мая 2010 года в корневой зоне DNS появился первый в мире кириллический домен верхнего уровня; первыми заработали президент.рф и правительство.рф.",
+    "en": "On 12 May 2010 the world's first Cyrillic top-level domain appears in the DNS root; президент.рф and правительство.рф went live first."
    },
    "tags": [
     "domains"
@@ -228,10 +252,12 @@
    "year": 2011,
    "era": "social",
    "title": {
-    "ru": "IPO Яндекса на NASDAQ"
+    "ru": "IPO Яндекса на NASDAQ",
+    "en": "Yandex IPO on NASDAQ"
    },
    "blurb": {
-    "ru": "В мае 2011 года Яндекс проводит IPO на NASDAQ и привлекает 1,3 млрд долларов — первое большое размещение российской интернет-компании."
+    "ru": "В мае 2011 года Яндекс проводит IPO на NASDAQ и привлекает 1,3 млрд долларов — первое большое размещение российской интернет-компании.",
+    "en": "In May 2011 Yandex holds an IPO on NASDAQ and raises $1.3 billion — the first big listing by a Russian internet company."
    },
    "tags": [
     "search",
@@ -246,10 +272,12 @@
    "year": 2012,
    "era": "social",
    "title": {
-    "ru": "Реестр запрещённых сайтов"
+    "ru": "Реестр запрещённых сайтов",
+    "en": "The blacklist of banned sites"
    },
    "blurb": {
-    "ru": "1 ноября 2012 года вступает в силу закон 139-ФЗ: Роскомнадзор получает право вносить сайты в чёрный реестр и блокировать их."
+    "ru": "1 ноября 2012 года вступает в силу закон 139-ФЗ: Роскомнадзор получает право вносить сайты в чёрный реестр и блокировать их.",
+    "en": "On 1 November 2012 law 139-FZ takes effect: Roskomnadzor gains the right to put sites on a black register and block them."
    },
    "tags": [
     "regulation",
@@ -264,10 +292,12 @@
    "year": 2015,
    "era": "social",
    "title": {
-    "ru": "Локализация персональных данных"
+    "ru": "Локализация персональных данных",
+    "en": "Personal data localisation"
    },
    "blurb": {
-    "ru": "С 1 сентября 2015 года персональные данные россиян должны храниться на серверах внутри страны — первый шаг к изоляции Рунета."
+    "ru": "С 1 сентября 2015 года персональные данные россиян должны храниться на серверах внутри страны — первый шаг к изоляции Рунета.",
+    "en": "From 1 September 2015 Russians' personal data must be kept on servers inside the country — the first step towards isolating Runet."
    },
    "tags": [
     "regulation",
@@ -282,10 +312,12 @@
    "year": 2016,
    "era": "mobile",
    "title": {
-    "ru": "Пакет Яровой"
+    "ru": "Пакет Яровой",
+    "en": "The Yarovaya package"
    },
    "blurb": {
-    "ru": "Госдума принимает антитеррористический пакет: операторы обязаны хранить переписку и трафик до полугода, а мессенджеры — давать ключи ФСБ."
+    "ru": "Госдума принимает антитеррористический пакет: операторы обязаны хранить переписку и трафик до полугода, а мессенджеры — давать ключи ФСБ.",
+    "en": "The Duma passes an anti-terror package: operators must keep messages and traffic for up to six months, messengers must give the FSB their keys."
    },
    "tags": [
     "regulation",
@@ -300,10 +332,12 @@
    "year": 2018,
    "era": "mobile",
    "title": {
-    "ru": "Блокировка Telegram"
+    "ru": "Блокировка Telegram",
+    "en": "Telegram blocked"
    },
    "blurb": {
-    "ru": "Суд запрещает Telegram в России, и Роскомнадзор пытается блокировать его по IP: под удар попадают миллионы посторонних адресов."
+    "ru": "Суд запрещает Telegram в России, и Роскомнадзор пытается блокировать его по IP: под удар попадают миллионы посторонних адресов.",
+    "en": "A court bans Telegram in Russia and Roskomnadzor tries to block it by IP: millions of unrelated addresses get caught in the crossfire."
    },
    "tags": [
     "messengers",
@@ -318,10 +352,12 @@
    "year": 2019,
    "era": "mobile",
    "title": {
-    "ru": "Закон о «суверенном интернете»"
+    "ru": "Закон о «суверенном интернете»",
+    "en": "The \"sovereign internet\" law"
    },
    "blurb": {
-    "ru": "90-ФЗ предписывает Роскомнадзору уметь отключать страну от глобальной сети и ставить DPI на операторов — проект ТСПУ запущен."
+    "ru": "90-ФЗ предписывает Роскомнадзору уметь отключать страну от глобальной сети и ставить DPI на операторов — проект ТСПУ запущен.",
+    "en": "Law 90-FZ orders Roskomnadzor to be able to cut the country off from the global network and to install DPI at carriers — the TSPU project starts."
    },
    "tags": [
     "regulation",
@@ -336,10 +372,12 @@
    "year": 2022,
    "era": "ai",
    "title": {
-    "ru": "Блокировка Instagram и Facebook"
+    "ru": "Блокировка Instagram и Facebook",
+    "en": "Instagram and Facebook blocked"
    },
    "blurb": {
-    "ru": "В марте 2022 года Роскомнадзор блокирует Instagram и Facebook, а суд признаёт Meta экстремистской: аудитория уходит во «ВКонтакте» и Telegram."
+    "ru": "В марте 2022 года Роскомнадзор блокирует Instagram и Facebook, а суд признаёт Meta экстремистской: аудитория уходит во «ВКонтакте» и Telegram.",
+    "en": "In March 2022 Roskomnadzor blocks Instagram and Facebook and a court brands Meta extremist: audiences move to VKontakte and Telegram."
    },
    "tags": [
     "social",
@@ -354,10 +392,12 @@
    "year": 2025,
    "era": "ai",
    "title": {
-    "ru": "Запрет звонков в WhatsApp и Telegram"
+    "ru": "Запрет звонков в WhatsApp и Telegram",
+    "en": "Calls banned in WhatsApp and Telegram"
    },
    "blurb": {
-    "ru": "Летом 2025 года власти запрещают звонки в WhatsApp и Telegram и продвигают мессенджер MAX, обязательный к предустановке на смартфоны."
+    "ru": "Летом 2025 года власти запрещают звонки в WhatsApp и Telegram и продвигают мессенджер MAX, обязательный к предустановке на смартфоны.",
+    "en": "In summer 2025 the authorities ban calls in WhatsApp and Telegram and push MAX, a messenger that must be preinstalled on smartphones."
    },
    "tags": [
     "messengers",

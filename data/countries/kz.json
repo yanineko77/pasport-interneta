@@ -8,17 +8,19 @@
   "from": 1994,
   "to": 2026
  },
- "translation_status": "partial",
+ "translation_status": "complete",
  "facts": [
   {
    "id": "kz-1994-cc36a1",
    "year": 1994,
    "era": "pioneers",
    "title": {
-    "ru": "Домен .kz зарегистрирован"
+    "ru": "Домен .kz зарегистрирован",
+    "en": ".kz domain registered"
    },
    "blurb": {
-    "ru": "19 сентября 1994 года домен .kz официально регистрируется как национальный домен Казахстана — точка отсчёта Казнета."
+    "ru": "19 сентября 1994 года домен .kz официально регистрируется как национальный домен Казахстана — точка отсчёта Казнета.",
+    "en": "On 19 September 1994 the .kz domain is officially registered as Kazakhstan's national domain — the starting point of Kaznet."
    },
    "tags": [
     "domains",
@@ -33,10 +35,12 @@
    "year": 1996,
    "era": "pioneers",
    "title": {
-    "ru": "Портал Lyakhov.kz"
+    "ru": "Портал Lyakhov.kz",
+    "en": "The Lyakhov.kz portal"
    },
    "blurb": {
-    "ru": "24 декабря 1996 года Александр Ляхов открывает Lyakhov.kz — «Большую энциклопедию Казнета», первый каталог казахстанских сайтов."
+    "ru": "24 декабря 1996 года Александр Ляхов открывает Lyakhov.kz — «Большую энциклопедию Казнета», первый каталог казахстанских сайтов.",
+    "en": "On 24 December 1996 Alexander Lyakhov opens Lyakhov.kz, the \"Great Encyclopedia of Kaznet\" and the first catalogue of Kazakhstani websites."
    },
    "tags": [
     "search",
@@ -51,10 +55,12 @@
    "year": 1998,
    "era": "dial-up",
    "title": {
-    "ru": "Первый сайт на казахском"
+    "ru": "Первый сайт на казахском",
+    "en": "The first site in Kazakh"
    },
    "blurb": {
-    "ru": "В июне 1998 года появляется первый сайт на казахском языке, а затем и первый интернет-магазин — Казнет становится двуязычным."
+    "ru": "В июне 1998 года появляется первый сайт на казахском языке, а затем и первый интернет-магазин — Казнет становится двуязычным.",
+    "en": "In June 1998 the first website in the Kazakh language appears, soon followed by the first online shop — Kaznet turns bilingual."
    },
    "tags": [
     "domains",
@@ -69,10 +75,12 @@
    "year": 1999,
    "era": "dial-up",
    "title": {
-    "ru": "Создан KazNIC"
+    "ru": "Создан KazNIC",
+    "en": "KazNIC is created"
    },
    "blurb": {
-    "ru": "В 1999 году IANA создаёт Казахстанский сетевой информационный центр, который становится администратором домена .kz."
+    "ru": "В 1999 году IANA создаёт Казахстанский сетевой информационный центр, который становится администратором домена .kz.",
+    "en": "In 1999 IANA sets up the Kazakhstan Network Information Center, which becomes the administrator of the .kz domain."
    },
    "tags": [
     "domains",
@@ -87,10 +95,12 @@
    "year": 2003,
    "era": "dial-up",
    "title": {
-    "ru": "Принят закон об электронной цифровой подписи"
+    "ru": "Принят закон об электронной цифровой подписи",
+    "en": "Digital signature law adopted"
    },
    "blurb": {
-    "ru": "7 января 2003 года вступил в силу закон «Об электронном документе и ЭЦП»: он впервые придал юридическую силу документам, подписанным в электронном виде."
+    "ru": "7 января 2003 года вступил в силу закон «Об электронном документе и ЭЦП»: он впервые придал юридическую силу документам, подписанным в электронном виде.",
+    "en": "On 7 January 2003 the law on electronic documents and digital signatures took effect, giving legal force to papers signed electronically."
    },
    "tags": [
     "regulation"
@@ -104,10 +114,12 @@
    "year": 2004,
    "era": "forums",
    "title": {
-    "ru": "KAITK и передача .kz"
+    "ru": "KAITK и передача .kz",
+    "en": "KAITK and the handover of .kz"
    },
    "blurb": {
-    "ru": "В 2004 году создаётся Казахстанская ассоциация IT-компаний, а домен .kz переходит под контроль государственного агентства."
+    "ru": "В 2004 году создаётся Казахстанская ассоциация IT-компаний, а домен .kz переходит под контроль государственного агентства.",
+    "en": "In 2004 the Kazakhstan Association of IT Companies is founded, and the .kz domain passes under the control of a state agency."
    },
    "tags": [
     "domains",
@@ -122,10 +134,12 @@
    "year": 2006,
    "era": "forums",
    "title": {
-    "ru": "Запущен портал электронного правительства"
+    "ru": "Запущен портал электронного правительства",
+    "en": "E-government portal goes live"
    },
    "blurb": {
-    "ru": "12 апреля 2006 года заработал egov.kz: сначала это был справочник госуслуг, а онлайн-заявки и электронная подпись появились позже, в 2007–2009 годах."
+    "ru": "12 апреля 2006 года заработал egov.kz: сначала это был справочник госуслуг, а онлайн-заявки и электронная подпись появились позже, в 2007–2009 годах.",
+    "en": "On 12 April 2006 egov.kz went live: at first a directory of public services, with online applications and e-signatures arriving in 2007–2009."
    },
    "tags": [
     "regulation"
@@ -139,10 +153,12 @@
    "year": 2009,
    "era": "forums",
    "title": {
-    "ru": "Сайты приравняли к СМИ"
+    "ru": "Сайты приравняли к СМИ",
+    "en": "Websites made equal to media"
    },
    "blurb": {
-    "ru": "13 июля 2009 года Нурсултан Назарбаев подписал закон № 178-IV: блоги, форумы и чаты получили статус СМИ и ответственность наравне с прессой."
+    "ru": "13 июля 2009 года Нурсултан Назарбаев подписал закон № 178-IV: блоги, форумы и чаты получили статус СМИ и ответственность наравне с прессой.",
+    "en": "On 13 July 2009 Nursultan Nazarbayev signs law No. 178-IV: blogs, forums and chats get the status of media, with liability to match."
    },
    "tags": [
     "regulation"
@@ -156,10 +172,12 @@
    "year": 2011,
    "era": "social",
    "title": {
-    "ru": "Google ушёл с google.kz"
+    "ru": "Google ушёл с google.kz",
+    "en": "Google pulls out of google.kz"
    },
    "blurb": {
-    "ru": "В 2011 году власти требуют хранить сайты .kz внутри страны, и Google на месяц перенаправляет google.kz на google.com."
+    "ru": "В 2011 году власти требуют хранить сайты .kz внутри страны, и Google на месяц перенаправляет google.kz на google.com.",
+    "en": "In 2011 the authorities demand that .kz sites be hosted inside the country, and Google redirects google.kz to google.com for a month."
    },
    "tags": [
     "search",
@@ -174,10 +192,12 @@
    "year": 2015,
    "era": "social",
    "title": {
-    "ru": "Попытка госсертификата"
+    "ru": "Попытка госсертификата",
+    "en": "The state certificate attempt"
    },
    "blurb": {
-    "ru": "В 2015 году Казахстан планирует обязательный государственный корневой сертификат для перехвата HTTPS, но откладывает проект из-за протестов."
+    "ru": "В 2015 году Казахстан планирует обязательный государственный корневой сертификат для перехвата HTTPS, но откладывает проект из-за протестов.",
+    "en": "In 2015 Kazakhstan plans a mandatory state root certificate to intercept HTTPS, but postpones the project after protests."
    },
    "tags": [
     "regulation",
@@ -192,10 +212,12 @@
    "year": 2019,
    "era": "mobile",
    "title": {
-    "ru": "Корневой сертификат внедрён"
+    "ru": "Корневой сертификат внедрён",
+    "en": "Root certificate forced in"
    },
    "blurb": {
-    "ru": "В июле 2019 года операторы обязаны заставить абонентов установить госсертификат — легализованный перехват HTTPS-трафика."
+    "ru": "В июле 2019 года операторы обязаны заставить абонентов установить госсертификат — легализованный перехват HTTPS-трафика.",
+    "en": "In July 2019 carriers must make subscribers install the state certificate — HTTPS interception with a legal blessing."
    },
    "tags": [
     "regulation",
@@ -210,10 +232,12 @@
    "year": 2022,
    "era": "ai",
    "title": {
-    "ru": "Пятидневное отключение интернета"
+    "ru": "Пятидневное отключение интернета",
+    "en": "A five-day internet shutdown"
    },
    "blurb": {
-    "ru": "5 января 2022 года во время протестов интернет выключают по всей стране на несколько дней — один из самых длинных шатдаунов в мире."
+    "ru": "5 января 2022 года во время протестов интернет выключают по всей стране на несколько дней — один из самых длинных шатдаунов в мире.",
+    "en": "On 5 January 2022, during the protests, the internet is cut off nationwide for several days — one of the longest shutdowns in the world."
    },
    "tags": [
     "regulation",

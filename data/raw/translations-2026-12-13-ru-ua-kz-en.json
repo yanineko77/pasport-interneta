@@ -1,0 +1,370 @@
+{
+ "ru-1990-14a24a": {
+  "title": {
+   "en": "Relcom: Runet's first network"
+  },
+  "blurb": {
+   "en": "The Demos cooperative and the Kurchatov Institute build Relcom and set up a regular mail link to Helsinki — the USSR's first permanent connection to the internet."
+  }
+ },
+ "ru-1991-c28c94": {
+  "title": {
+   "en": "The putsch and Runet's first live news feed"
+  },
+  "blurb": {
+   "en": "During the August putsch Relcom sends news around the world while the KGB shuts down the newspapers: for the first time Runet works as an independent news outlet."
+  }
+ },
+ "ru-1994-393cb4": {
+  "title": {
+   "en": ".ru domain delegated"
+  },
+  "blurb": {
+   "en": "On 7 April 1994 the .ru domain is officially delegated to Russia and registered to RosNIIROS — the national domain has existed ever since."
+  }
+ },
+ "ru-1996-63f767": {
+  "title": {
+   "en": "Rambler, Runet's first search engine"
+  },
+  "blurb": {
+   "en": "Rambler launches search across Russian sites that understands the language's morphology, and for years remains the main entry point into Runet."
+  }
+ },
+ "ru-1997-b9cede": {
+  "title": {
+   "en": "Yandex.ru goes live"
+  },
+  "blurb": {
+   "en": "On 23 September 1997 yandex.ru opens: search that handles Russian morphology turns the company into Runet's flagship service."
+  }
+ },
+ "ru-1998-bb9acf": {
+  "title": {
+   "en": "Mail.ru email service launches"
+  },
+  "blurb": {
+   "en": "Programmers from DataArt in St Petersburg put a mail service on mail.ru; by 2000 every third Runet user had a mailbox there."
+  }
+ },
+ "ru-1999-d15f24": {
+  "title": {
+   "en": "Lenta.ru founded as an online news outlet"
+  },
+  "blurb": {
+   "en": "Anton Nossik's project at Rambler went live in autumn 1999; its round-the-clock news feed became the model for Russian-language online media."
+  }
+ },
+ "ru-2001-691feb": {
+  "title": {
+   "en": "Yandex.Direct kicks off search ads"
+  },
+  "blurb": {
+   "en": "In 2001 Yandex launched Runet's first search advertising service, a year ahead of its rivals Ads and Begun; 2,500 advertisers joined in the first year."
+  }
+ },
+ "ru-2002-105989": {
+  "title": {
+   "en": "Yandex.Money launches"
+  },
+  "blurb": {
+   "en": "In summer 2002 Yandex opened Runet's first mass-market e-wallet: you topped it up with a card at the office or at a payment terminal."
+  }
+ },
+ "ru-2006-97ac60": {
+  "title": {
+   "en": "VKontakte launches"
+  },
+  "blurb": {
+   "en": "In October 2006 Pavel Durov opens VKontakte, and the Facebook clone becomes Runet's biggest social network, with tens of millions of profiles."
+  }
+ },
+ "ru-2009-a138db": {
+  "title": {
+   "en": "Gosuslugi.ru public services portal opens"
+  },
+  "blurb": {
+   "en": "On 15 December 2009 the unified public services portal went live in test mode: only directories and forms at first, online applications came in 2010."
+  }
+ },
+ "ru-2010-d05b45": {
+  "title": {
+   "en": "Cyrillic .рф domain delegated"
+  },
+  "blurb": {
+   "en": "On 12 May 2010 the world's first Cyrillic top-level domain appears in the DNS root; президент.рф and правительство.рф went live first."
+  }
+ },
+ "ru-2011-cc2b36": {
+  "title": {
+   "en": "Yandex IPO on NASDAQ"
+  },
+  "blurb": {
+   "en": "In May 2011 Yandex holds an IPO on NASDAQ and raises $1.3 billion — the first big listing by a Russian internet company."
+  }
+ },
+ "ru-2012-eb1556": {
+  "title": {
+   "en": "The blacklist of banned sites"
+  },
+  "blurb": {
+   "en": "On 1 November 2012 law 139-FZ takes effect: Roskomnadzor gains the right to put sites on a black register and block them."
+  }
+ },
+ "ru-2015-ce98e2": {
+  "title": {
+   "en": "Personal data localisation"
+  },
+  "blurb": {
+   "en": "From 1 September 2015 Russians' personal data must be kept on servers inside the country — the first step towards isolating Runet."
+  }
+ },
+ "ru-2016-80d227": {
+  "title": {
+   "en": "The Yarovaya package"
+  },
+  "blurb": {
+   "en": "The Duma passes an anti-terror package: operators must keep messages and traffic for up to six months, messengers must give the FSB their keys."
+  }
+ },
+ "ru-2018-30a6bd": {
+  "title": {
+   "en": "Telegram blocked"
+  },
+  "blurb": {
+   "en": "A court bans Telegram in Russia and Roskomnadzor tries to block it by IP: millions of unrelated addresses get caught in the crossfire."
+  }
+ },
+ "ru-2019-6447d1": {
+  "title": {
+   "en": "The \"sovereign internet\" law"
+  },
+  "blurb": {
+   "en": "Law 90-FZ orders Roskomnadzor to be able to cut the country off from the global network and to install DPI at carriers — the TSPU project starts."
+  }
+ },
+ "ru-2022-24fd9f": {
+  "title": {
+   "en": "Instagram and Facebook blocked"
+  },
+  "blurb": {
+   "en": "In March 2022 Roskomnadzor blocks Instagram and Facebook and a court brands Meta extremist: audiences move to VKontakte and Telegram."
+  }
+ },
+ "ru-2025-eb252d": {
+  "title": {
+   "en": "Calls banned in WhatsApp and Telegram"
+  },
+  "blurb": {
+   "en": "In summer 2025 the authorities ban calls in WhatsApp and Telegram and push MAX, a messenger that must be preinstalled on smartphones."
+  }
+ },
+ "kz-1994-cc36a1": {
+  "title": {
+   "en": ".kz domain registered"
+  },
+  "blurb": {
+   "en": "On 19 September 1994 the .kz domain is officially registered as Kazakhstan's national domain — the starting point of Kaznet."
+  }
+ },
+ "kz-1996-45425c": {
+  "title": {
+   "en": "The Lyakhov.kz portal"
+  },
+  "blurb": {
+   "en": "On 24 December 1996 Alexander Lyakhov opens Lyakhov.kz, the \"Great Encyclopedia of Kaznet\" and the first catalogue of Kazakhstani websites."
+  }
+ },
+ "kz-1998-a2931c": {
+  "title": {
+   "en": "The first site in Kazakh"
+  },
+  "blurb": {
+   "en": "In June 1998 the first website in the Kazakh language appears, soon followed by the first online shop — Kaznet turns bilingual."
+  }
+ },
+ "kz-1999-0aa21d": {
+  "title": {
+   "en": "KazNIC is created"
+  },
+  "blurb": {
+   "en": "In 1999 IANA sets up the Kazakhstan Network Information Center, which becomes the administrator of the .kz domain."
+  }
+ },
+ "kz-2003-7fa4f9": {
+  "title": {
+   "en": "Digital signature law adopted"
+  },
+  "blurb": {
+   "en": "On 7 January 2003 the law on electronic documents and digital signatures took effect, giving legal force to papers signed electronically."
+  }
+ },
+ "kz-2004-bbbeff": {
+  "title": {
+   "en": "KAITK and the handover of .kz"
+  },
+  "blurb": {
+   "en": "In 2004 the Kazakhstan Association of IT Companies is founded, and the .kz domain passes under the control of a state agency."
+  }
+ },
+ "kz-2006-fa50ff": {
+  "title": {
+   "en": "E-government portal goes live"
+  },
+  "blurb": {
+   "en": "On 12 April 2006 egov.kz went live: at first a directory of public services, with online applications and e-signatures arriving in 2007–2009."
+  }
+ },
+ "kz-2009-73b305": {
+  "title": {
+   "en": "Websites made equal to media"
+  },
+  "blurb": {
+   "en": "On 13 July 2009 Nursultan Nazarbayev signs law No. 178-IV: blogs, forums and chats get the status of media, with liability to match."
+  }
+ },
+ "kz-2011-231e04": {
+  "title": {
+   "en": "Google pulls out of google.kz"
+  },
+  "blurb": {
+   "en": "In 2011 the authorities demand that .kz sites be hosted inside the country, and Google redirects google.kz to google.com for a month."
+  }
+ },
+ "kz-2015-bf6ae5": {
+  "title": {
+   "en": "The state certificate attempt"
+  },
+  "blurb": {
+   "en": "In 2015 Kazakhstan plans a mandatory state root certificate to intercept HTTPS, but postpones the project after protests."
+  }
+ },
+ "kz-2019-b2b1cb": {
+  "title": {
+   "en": "Root certificate forced in"
+  },
+  "blurb": {
+   "en": "In July 2019 carriers must make subscribers install the state certificate — HTTPS interception with a legal blessing."
+  }
+ },
+ "kz-2022-de0a38": {
+  "title": {
+   "en": "A five-day internet shutdown"
+  },
+  "blurb": {
+   "en": "On 5 January 2022, during the protests, the internet is cut off nationwide for several days — one of the longest shutdowns in the world."
+  }
+ },
+ "ua-1992-f81909": {
+  "title": {
+   "en": ".ua domain delegated"
+  },
+  "blurb": {
+   "en": "On 1 December 1992 the .ua domain was officially delegated to Ukraine — from that day the Ukrainian national internet segment exists."
+  }
+ },
+ "ua-1993-ebd2d2": {
+  "title": {
+   "en": "UARNet links Ukraine to the global internet"
+  },
+  "blurb": {
+   "en": "In February 1993 UARNet, together with the Swedish Space Corporation, built a satellite link via Tele-X — Ukraine's first direct hook-up to the global network."
+  }
+ },
+ "ua-1999-844aa6": {
+  "title": {
+   "en": "The Ukrainian Banner Network starts"
+  },
+  "blurb": {
+   "en": "In 1999 Oleksiy Mas and Ruslan Dmytrakovych launched UBN, where Ukrainian digital advertising began; the first online media appeared that same year."
+  }
+ },
+ "ua-2000-35fd2c": {
+  "title": {
+   "en": "Ukrainska Pravda and the Gongadze case"
+  },
+  "blurb": {
+   "en": "In April 2000 Heorhiy Gongadze launches Ukrainska Pravda, and in September he is abducted and killed — online media's first big scandal."
+  }
+ },
+ "ua-2004-8b80f4": {
+  "title": {
+   "en": "The Orange Revolution goes online"
+  },
+  "blurb": {
+   "en": "The term \"Orange Revolution\" first appeared on 25 October 2004 on the Maidan site's forum and spread from there across the web: the internet became a driver of protest."
+  }
+ },
+ "ua-2007-60452b": {
+  "title": {
+   "en": "Torrent tracker Hurtom launches"
+  },
+  "blurb": {
+   "en": "In autumn 2007 Ukraine got its first big open tracker: Ukrainian-language films, music and books were uploaded there, licences or no licences."
+  }
+ },
+ "ua-2009-8e9631": {
+  "title": {
+   "en": "The iForum conference is founded"
+  },
+  "blurb": {
+   "en": "Oleksiy Mas held the first iForum in Kyiv, later the country's biggest tech event; that same year the interior ministry set up a cybercrime unit."
+  }
+ },
+ "ua-2013-7e39f2": {
+  "title": {
+   "en": "Euromaidan and social media"
+  },
+  "blurb": {
+   "en": "In November 2013 Euromaidan organises itself through Facebook and Twitter, and live streams become the main source of news."
+  }
+ },
+ "ua-2017-0503b7": {
+  "title": {
+   "en": "VK, OK and Yandex blocked"
+  },
+  "blurb": {
+   "en": "On 16 May 2017 Poroshenko signs a decree blocking VK, Odnoklassniki, Yandex and Mail.ru — the biggest wave of blocking in Ukraine."
+  }
+ },
+ "ua-2018-80ce12": {
+  "title": {
+   "en": "4G launches"
+  },
+  "blurb": {
+   "en": "In 2018 carriers launch 4G in the 2600 MHz band, and for the first time mobile internet becomes the main connection for most users."
+  }
+ },
+ "ua-2020-1d1b41": {
+  "title": {
+   "en": "The Diia app"
+  },
+  "blurb": {
+   "en": "In 2020 Diia launches: digital passports, documents and services in one app that becomes the face of the digital state."
+  }
+ },
+ "ua-2022-369ea5": {
+  "title": {
+   "en": "Starlink keeps the lines open"
+  },
+  "blurb": {
+   "en": "After the 2022 invasion SpaceX hands Ukraine thousands of Starlink terminals that keep communications alive at the front and in ruined cities."
+  }
+ },
+ "ua-2023-5285dd": {
+  "title": {
+   "en": "The cyberattack on Kyivstar"
+  },
+  "blurb": {
+   "en": "On 12 December 2023 an attack takes Kyivstar down — 24 million subscribers offline for days, the biggest hack of a telecom operator."
+  }
+ },
+ "ua-2024-5995f6": {
+  "title": {
+   "en": "Telegram restricted for officials"
+  },
+  "blurb": {
+   "en": "In September 2024 the authorities bar officials from using Telegram on work devices, citing the threat from Russian intelligence services."
+  }
+ }
+}
