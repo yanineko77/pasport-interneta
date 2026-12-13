@@ -61,7 +61,7 @@
 site/                  # приложение
   src/app.html         # UI + тексты RU/EN (шаблон сборки, не отдаётся как есть)
   engine.js            # движок выдачи: чистые функции, тестируется в node
-  tests/engine.test.mjs# node --test site/tests/
+  tests/engine.test.mjs  # node --test site/tests/*.test.mjs
   dist/index.html      # собранное приложение (один файл, вшиты данные и шаблоны) — это и деплоится
   template-ru.html     # макет паспорта RU, плейсхолдеры {{...}}
   template-en.html     # макет паспорта EN

@@ -20,7 +20,7 @@ VPS + nginx, TLS от Let's Encrypt (до 11.03.2027, автообновлени
 - `engine.js` — движок выдачи, чистые функции без DOM, без `fetch` и без `Math.random`:
   `buildExam` (8 вопросов = 4 общих + 4 страновых), `resolveSince` (год знакомства главнее балла),
   `selectFacts` (до 16 фактов страны в окне `[since, current_year]`), `docNumber`, `mrzLines`,
-  `issue`, `fillTemplate`. Тесты: `node --test site/tests/` (21 тест).
+  `issue`, `fillTemplate`. Тесты: `node --test site/tests/*.test.mjs` (21 тест).
 - `src/app.html` — UI, тексты RU/EN и три маркера сборки. Язык: авто по `navigator.language`
   (`ru*` → русский, иначе английский) плюс переключатель.
 - `template-ru.html`, `template-en.html` — макеты из `v1/` с плейсхолдерами `{{SURNAME}}`,
@@ -39,7 +39,7 @@ VPS + nginx, TLS от Let's Encrypt (до 11.03.2027, автообновлени
 ```bash
 python3 site/scripts/make-templates.py   # v1/ → template-{ru,en}.html (плейсхолдеры + 4 эпохи)
 python3 site/scripts/build.py            # + engine.js + data/ → site/dist/index.html
-node --test site/tests/                  # тесты движка
+node --test site/tests/*.test.mjs        # тесты движка
 ```
 
 Открывать для проверки — `site/dist/index.html`: работает и по `file://`, дев-сервер не нужен.

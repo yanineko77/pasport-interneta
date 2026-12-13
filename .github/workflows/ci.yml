@@ -48,7 +48,7 @@ jobs:
           node-version: "22"
 
       - name: тесты движка (детерминизм, экзамен, факты, номер, MRZ, шаблоны)
-        run: node --test site/tests/
+        run: node --test site/tests/*.test.mjs
 
       - name: собранный дистрибутив совпадает с исходниками
         run: |
