@@ -1,0 +1,296 @@
+{
+ "version": 1,
+ "time_limit": null,
+ "questions": [
+  {
+   "id": "q-us-iphone",
+   "q": {
+    "ru": "Что изменил iPhone, когда вышел в 2007-м?",
+    "en": "What did the iPhone change when it arrived in 2007?"
+   },
+   "options": {
+    "ru": [
+     "Только цену мобильной связи",
+     "Интернет стал листаться пальцем",
+     "Отменил нужду в браузере",
+     "Сделал почту платной"
+    ],
+    "en": [
+     "Only the price of mobile calls",
+     "The web became something you scroll with a finger",
+     "It removed the need for a browser",
+     "It made email paid"
+    ]
+   },
+   "c": 1,
+   "why": {
+    "ru": "iPhone дал полноценный браузер и управление пальцем — интернет переехал с клавиатуры на экран.",
+    "en": "The iPhone paired a desktop-class browser with touch, so the web moved from keyboard to screen."
+   },
+   "tags": [
+    "mobile"
+   ]
+  },
+  {
+   "id": "q-us-app-store",
+   "q": {
+    "ru": "Что открыла Apple вместе с iPhone 3G в 2008-м?",
+    "en": "What did Apple open alongside the iPhone 3G in 2008?"
+   },
+   "options": {
+    "ru": [
+     "Свою поисковую систему",
+     "Собственный мессенджер",
+     "Музыкальный стриминг",
+     "Магазин приложений для чужих программ"
+    ],
+    "en": [
+     "Its own search engine",
+     "Its own messenger",
+     "A music streaming service",
+     "An app store for other people's software"
+    ]
+   },
+   "c": 3,
+   "why": {
+    "ru": "App Store открылся в 2008-м с сотнями приложений и превратил телефон в платформу.",
+    "en": "The App Store opened in 2008 with hundreds of apps and turned the phone into a platform."
+   },
+   "tags": [
+    "mobile"
+   ]
+  },
+  {
+   "id": "q-us-amazon-ebay",
+   "q": {
+    "ru": "Чему Amazon и eBay научили людей в середине 90-х?",
+    "en": "What did Amazon and eBay teach people in the mid-90s?"
+   },
+   "options": {
+    "ru": [
+     "Покупать вещи у незнакомцев через браузер",
+     "Платить за почту",
+     "Искать информацию без ссылок",
+     "Смотреть видео по подписке"
+    ],
+    "en": [
+     "To buy things from strangers in a browser",
+     "To pay for email",
+     "To find things without links",
+     "To watch video by subscription"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "Два стартапа 1995 года доказали, что в интернете можно торговать, — так появился e-commerce.",
+    "en": "Two startups in 1995 proved you could sell goods online, and e-commerce was born."
+   },
+   "tags": [
+    "payments"
+   ]
+  },
+  {
+   "id": "q-us-napster",
+   "q": {
+    "ru": "Чем прославился Napster в 1999-м?",
+    "en": "What made Napster famous in 1999?"
+   },
+   "options": {
+    "ru": [
+     "Продажей MP3 по доллару",
+     "Поиском музыки по радио",
+     "Обменом музыкой напрямую между людьми",
+     "Стримингом фильмов"
+    ],
+    "en": [
+     "Selling MP3s for a dollar",
+     "Finding music on the radio",
+     "Trading music directly between people",
+     "Streaming films"
+    ]
+   },
+   "c": 2,
+   "why": {
+    "ru": "Napster дал людям меняться файлами друг с другом и пошатнул музыкальную индустрию.",
+    "en": "Napster let people swap files directly and shook up the music industry."
+   },
+   "tags": [
+    "piracy"
+   ]
+  },
+  {
+   "id": "q-us-google",
+   "q": {
+    "ru": "Чем Google обошёл первые каталоги сайтов?",
+    "en": "How did Google beat the first web directories?"
+   },
+   "options": {
+    "ru": [
+     "Платил сайтам за место в выдаче",
+     "Считал ссылки на страницы и ранжировал по ним",
+     "Показывал только университетские сайты",
+     "Брал деньги за каждый запрос"
+    ],
+    "en": [
+     "It paid sites for a place in results",
+     "It counted links to a page and ranked by them",
+     "It showed only university sites",
+     "It charged for every search"
+    ]
+   },
+   "c": 1,
+   "why": {
+    "ru": "PageRank смотрел на ссылки между страницами, и выдача оказалась точнее ручных каталогов.",
+    "en": "PageRank looked at links between pages, and the results beat hand-made directories."
+   },
+   "tags": [
+    "search"
+   ]
+  },
+  {
+   "id": "q-us-youtube",
+   "q": {
+    "ru": "Что стало проще всего делать с приходом YouTube?",
+    "en": "What became effortless with YouTube?"
+   },
+   "options": {
+    "ru": [
+     "Бесплатно звонить за границу",
+     "Хранить файлы в облаке",
+     "Писать длинные посты",
+     "Заливать и вставлять видео на любой сайт"
+    ],
+    "en": [
+     "Call abroad for free",
+     "Keep files in the cloud",
+     "Write long blog posts",
+     "Upload video and embed it anywhere"
+    ]
+   },
+   "c": 3,
+   "why": {
+    "ru": "С 2005-го загрузка и встраивание видео стали делом пары кликов, а через год сервис купил Google.",
+    "en": "From 2005 uploading and embedding video took a couple of clicks; a year later Google bought the site."
+   },
+   "tags": [
+    "video"
+   ]
+  },
+  {
+   "id": "q-us-facebook",
+   "q": {
+    "ru": "С чего начинался Facebook?",
+    "en": "Where did Facebook start?"
+   },
+   "options": {
+    "ru": [
+     "С сети для студентов одного университета",
+     "С магазина приложений",
+     "С видеосервиса для музыкантов",
+     "С мессенджера для геймеров"
+    ],
+    "en": [
+     "As a network for students of one university",
+     "As an app store",
+     "As a video site for musicians",
+     "As a messenger for gamers"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "В 2004-м это была сеть для Гарварда, и лишь потом она открылась всем желающим.",
+    "en": "In 2004 it was a Harvard network, and only later did it open to everyone."
+   },
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "q-us-sopa",
+   "q": {
+    "ru": "Почему в 2012-м тысячи сайтов в США погасли на день?",
+    "en": "Why did thousands of US sites go dark for a day in 2012?"
+   },
+   "options": {
+    "ru": [
+     "Из-за сбоя серверов",
+     "В знак траура по Стиву Джобсу",
+     "В знак протеста против законов об авторском праве",
+     "Из-за экономии электричества"
+    ],
+    "en": [
+     "A server outage",
+     "Mourning Steve Jobs",
+     "To protest copyright bills",
+     "To save electricity"
+    ]
+   },
+   "c": 2,
+   "why": {
+    "ru": "Wikipedia, Reddit и тысячи других сайтов протестовали против SOPA и PIPA, и законы не прошли.",
+    "en": "Wikipedia, Reddit and thousands of sites protested SOPA and PIPA, and both bills died."
+   },
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "id": "q-us-snowden",
+   "q": {
+    "ru": "О чём рассказал миру Эдвард Сноуден в 2013-м?",
+    "en": "What did Edward Snowden reveal to the world in 2013?"
+   },
+   "options": {
+    "ru": [
+     "Что соцсети продают данные рекламщикам",
+     "Что пароли можно подобрать за минуту",
+     "Что интернет кончится к 2020-му",
+     "Что спецслужбы читают данные с серверов компаний"
+    ],
+    "en": [
+     "That social networks sell data to advertisers",
+     "That passwords fall in a minute",
+     "That the internet would run out by 2020",
+     "That spy agencies read user data off company servers"
+    ]
+   },
+   "c": 3,
+   "why": {
+    "ru": "Документы PRISM показали, что АНБ получало данные пользователей Google, Facebook и операторов связи.",
+    "en": "The PRISM files showed the NSA pulling user data from Google, Facebook and telecom carriers."
+   },
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "q-us-meta",
+   "q": {
+    "ru": "Во что Facebook переименовался в 2021-м?",
+    "en": "What did Facebook rename itself to in 2021?"
+   },
+   "options": {
+    "ru": [
+     "В Meta — ставка на метавселенную",
+     "В Alphabet — ставка на поиск",
+     "В X — ставка на платежи",
+     "В Threads — ставка на мессенджер"
+    ],
+    "en": [
+     "Meta, betting on the metaverse",
+     "Alphabet, betting on search",
+     "X, betting on payments",
+     "Threads, betting on messaging"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "Компания сменила имя на Meta и сделала ставку на виртуальные миры, а приложения остались прежними.",
+    "en": "The company took the name Meta and bet on virtual worlds, while its apps stayed the same."
+   },
+   "tags": [
+    "social"
+   ]
+  }
+ ]
+}

@@ -28,6 +28,77 @@ def warn(m: str) -> None:
     warns.append(m)
 
 
+def check_quizzes(index: dict) -> tuple[int, int]:
+    """Проверка банков вопросов data/quiz/*.json. Возвращает (файлов, вопросов)."""
+    qdir = DATA / "quiz"
+    refs = {c["quiz"] for c in index["countries"]} | {index["countries"][-1].get("quiz", "default.json")}
+    missing = sorted(r for r in refs if not (qdir / r).exists())
+    for r in missing:
+        err(f"quiz: index ссылается на отсутствующий файл {r}")
+    if not qdir.exists():
+        return 0, 0
+
+    total, seen_qids = 0, {}
+    for path in sorted(qdir.glob("*.json")):
+        name = path.name
+        try:
+            doc = json.loads(path.read_text())
+        except Exception as e:  # noqa: BLE001
+            err(f"quiz/{name}: не JSON ({e})")
+            continue
+        if doc.get("version") != 1:
+            err(f"quiz/{name}: version {doc.get('version')}, ожидается 1")
+        if doc.get("time_limit") is not None:
+            warn(f"quiz/{name}: time_limit задан — в контракте экзамен без таймера")
+        questions = doc.get("questions") or []
+        if not 8 <= len(questions) <= 16:
+            warn(f"quiz/{name}: вопросов {len(questions)}, нужно 8–16 (иначе выдача 8 не набирается)")
+        total += len(questions)
+        for q in questions:
+            qid = q.get("id", "")
+            if not re.match(r"^q-[a-z0-9-]{3,40}$", qid):
+                err(f"quiz/{name}: плохой id {qid!r}")
+            if qid in seen_qids:
+                err(f"quiz/{name}: дубль id {qid} (уже в {seen_qids[qid]})")
+            seen_qids[qid] = name
+
+            text = q.get("q") or {}
+            opts = q.get("options") or {}
+            why = q.get("why") or {}
+            for lang in LANGS:
+                if not (text.get(lang) or "").strip():
+                    err(f"{qid}: пустой q.{lang}")
+                if not (why.get(lang) or "").strip():
+                    err(f"{qid}: пустой why.{lang}")
+                items = opts.get(lang) or []
+                if len(items) != 4:
+                    err(f"{qid}: options.{lang} — {len(items)} вариантов, нужно 4")
+                if len({s.strip().casefold() for s in items}) != len(items):
+                    err(f"{qid}: options.{lang} — повторяющиеся варианты")
+                if any(not str(s).strip() for s in items):
+                    err(f"{qid}: options.{lang} — пустой вариант")
+                if text.get(lang) and len(text[lang]) > 90:
+                    warn(f"{qid}: q.{lang} {len(text[lang])} знаков (норма ≤ 90)")
+                for s in items:
+                    if len(s) > 60:
+                        warn(f"{qid}: вариант {len(s)} знаков (норма ≤ 60): {s[:40]}…")
+                        break
+                if why.get(lang) and len(why[lang]) > 140:
+                    warn(f"{qid}: why.{lang} {len(why[lang])} знаков (норма ≤ 140)")
+            if len(opts.get("ru") or []) != len(opts.get("en") or []):
+                err(f"{qid}: разное число вариантов ru/en")
+            c = q.get("c")
+            if not isinstance(c, int) or not 0 <= c <= 3:
+                err(f"{qid}: c={c!r}, нужен индекс 0–3")
+            tags = q.get("tags") or []
+            if not 1 <= len(tags) <= 3:
+                err(f"{qid}: тегов {len(tags)}, нужно 1–3")
+            bad = [t for t in tags if t not in TAGS]
+            if bad:
+                err(f"{qid}: неизвестные теги {bad}")
+    return len(list(qdir.glob("*.json"))), total
+
+
 def main() -> int:
     current_year = 2026
     try:
@@ -119,7 +190,10 @@ def main() -> int:
         if len(heavy) > 3:
             warn(f"{code}: weight=3 у {len(heavy)} фактов (максимум 3)")
 
+    quiz_count, quiz_questions = check_quizzes(index)
+
     print(f"пулов: {len(files)}, фактов: {len(seen_ids)}, эпох: {len(eras)}")
+    print(f"экзаменов: {quiz_count}, вопросов: {quiz_questions}")
     for w in warns:
         print("WARN:", w)
     for e in errors:

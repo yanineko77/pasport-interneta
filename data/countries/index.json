@@ -1,30 +1,126 @@
 {
-  "version": 1,
-  "default": "XX",
-  "countries": [
-    { "code": "RU", "file": "ru.json", "quiz": "ru.json", "available": true,
-      "name": { "ru": "Россия", "en": "Russia" } },
-    { "code": "US", "file": "us.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "США", "en": "United States" } },
-    { "code": "DE", "file": "de.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Германия", "en": "Germany" } },
-    { "code": "FR", "file": "fr.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Франция", "en": "France" } },
-    { "code": "GB", "file": "gb.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Великобритания", "en": "United Kingdom" } },
-    { "code": "CN", "file": "cn.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Китай", "en": "China" } },
-    { "code": "JP", "file": "jp.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Япония", "en": "Japan" } },
-    { "code": "BR", "file": "br.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Бразилия", "en": "Brazil" } },
-    { "code": "IN", "file": "in.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Индия", "en": "India" } },
-    { "code": "UA", "file": "ua.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Украина", "en": "Ukraine" } },
-    { "code": "KZ", "file": "kz.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Казахстан", "en": "Kazakhstan" } },
-    { "code": "XX", "file": "global.json", "quiz": "default.json", "available": true,
-      "name": { "ru": "Другая страна — общая история", "en": "Other country — shared history" } }
-  ]
+ "version": 1,
+ "default": "XX",
+ "countries": [
+  {
+   "code": "RU",
+   "file": "ru.json",
+   "quiz": "ru.json",
+   "available": true,
+   "name": {
+    "ru": "Россия",
+    "en": "Russia"
+   }
+  },
+  {
+   "code": "US",
+   "file": "us.json",
+   "quiz": "us.json",
+   "available": true,
+   "name": {
+    "ru": "США",
+    "en": "United States"
+   }
+  },
+  {
+   "code": "DE",
+   "file": "de.json",
+   "quiz": "de.json",
+   "available": true,
+   "name": {
+    "ru": "Германия",
+    "en": "Germany"
+   }
+  },
+  {
+   "code": "FR",
+   "file": "fr.json",
+   "quiz": "fr.json",
+   "available": true,
+   "name": {
+    "ru": "Франция",
+    "en": "France"
+   }
+  },
+  {
+   "code": "GB",
+   "file": "gb.json",
+   "quiz": "gb.json",
+   "available": true,
+   "name": {
+    "ru": "Великобритания",
+    "en": "United Kingdom"
+   }
+  },
+  {
+   "code": "CN",
+   "file": "cn.json",
+   "quiz": "cn.json",
+   "available": true,
+   "name": {
+    "ru": "Китай",
+    "en": "China"
+   }
+  },
+  {
+   "code": "JP",
+   "file": "jp.json",
+   "quiz": "jp.json",
+   "available": true,
+   "name": {
+    "ru": "Япония",
+    "en": "Japan"
+   }
+  },
+  {
+   "code": "BR",
+   "file": "br.json",
+   "quiz": "br.json",
+   "available": true,
+   "name": {
+    "ru": "Бразилия",
+    "en": "Brazil"
+   }
+  },
+  {
+   "code": "IN",
+   "file": "in.json",
+   "quiz": "in.json",
+   "available": true,
+   "name": {
+    "ru": "Индия",
+    "en": "India"
+   }
+  },
+  {
+   "code": "UA",
+   "file": "ua.json",
+   "quiz": "ua.json",
+   "available": true,
+   "name": {
+    "ru": "Украина",
+    "en": "Ukraine"
+   }
+  },
+  {
+   "code": "KZ",
+   "file": "kz.json",
+   "quiz": "kz.json",
+   "available": true,
+   "name": {
+    "ru": "Казахстан",
+    "en": "Kazakhstan"
+   }
+  },
+  {
+   "code": "XX",
+   "file": "global.json",
+   "quiz": "default.json",
+   "available": true,
+   "name": {
+    "ru": "Другая страна — общая история",
+    "en": "Other country — shared history"
+   }
+  }
+ ]
 }

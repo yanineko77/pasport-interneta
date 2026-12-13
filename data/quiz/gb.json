@@ -1,0 +1,267 @@
+{
+ "version": 1,
+ "time_limit": null,
+ "questions": [
+  {
+   "id": "q-gb-demon",
+   "q": {
+    "ru": "Чем в 1992-м прославился британский провайдер Demon Internet?",
+    "en": "What made the British provider Demon Internet famous in 1992?"
+   },
+   "options": {
+    "ru": [
+     "Бесплатными доменами .uk",
+     "Первым интернет-банком",
+     "Дешёвым домашним dial-up за £10 в месяц",
+     "Спутниковым интернетом для села"
+    ],
+    "en": [
+     "Free .uk domains",
+     "The first online bank",
+     "Cheap home dial-up at £10 a month",
+     "Satellite internet for villages"
+    ]
+   },
+   "c": 2,
+   "why": {
+    "ru": "За десятку в месяц любой британец мог поставить модем дома — интернет перестал быть университетским.",
+    "en": "For ten quid a month anyone could put a modem at home, and the internet stopped being a university thing."
+   },
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "id": "q-gb-iplayer",
+   "q": {
+    "ru": "Что дал британцам BBC iPlayer, запущенный в 2007-м?",
+    "en": "What did the BBC iPlayer give Britons when it launched in 2007?"
+   },
+   "options": {
+    "ru": [
+     "Возможность смотреть телепередачи в интернете когда удобно",
+     "Бесплатные звонки по Wi-Fi",
+     "Свой почтовый ящик",
+     "Доступ к архиву газет"
+    ],
+    "en": [
+     "TV shows on the internet, whenever you like",
+     "Free calls over Wi-Fi",
+     "An email inbox of their own",
+     "Access to newspaper archives"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "iPlayer сделал телевидение смотрибельным по запросу — задолго до массовых стримингов.",
+    "en": "The iPlayer made TV watchable on demand, years before streaming went mainstream."
+   },
+   "tags": [
+    "video"
+   ]
+  },
+  {
+   "id": "q-gb-freeserve",
+   "q": {
+    "ru": "Чем Freeserve перевернул британский рынок в 1998-м?",
+    "en": "How did Freeserve shake up the British market in 1998?"
+   },
+   "options": {
+    "ru": [
+     "Дал интернет только по подписке",
+     "Придумал интернет-кафе",
+     "Сделал ставку на спутник",
+     "Убрал абонплату за домашний интернет"
+    ],
+    "en": [
+     "It sold internet by subscription only",
+     "It invented the internet cafe",
+     "It bet on satellite",
+     "It dropped the monthly fee for home internet"
+    ]
+   },
+   "c": 3,
+   "why": {
+    "ru": "Подключение стало бесплатным, платили только за телефонные минуты, и интернет пошёл в массы.",
+    "en": "Signing up was free and you only paid for phone minutes, so the internet reached the masses."
+   },
+   "tags": [
+    "payments"
+   ]
+  },
+  {
+   "id": "q-gb-boo",
+   "q": {
+    "ru": "Чем закончился Boo.com — модный магазин одежды конца 90-х?",
+    "en": "How did Boo.com, the fashionable clothes shop of the late 90s, end?"
+   },
+   "options": {
+    "ru": [
+     "Его купила Amazon",
+     "Он сгорел за полтора года, потратив миллионы",
+     "Он стал банком",
+     "Он до сих пор работает"
+    ],
+    "en": [
+     "Amazon bought it",
+     "It burned out in 18 months after spending millions",
+     "It became a bank",
+     "It is still running"
+    ]
+   },
+   "c": 1,
+   "why": {
+    "ru": "Boo.com жёг деньги на рекламу и тяжёлый сайт и лопнул в 2000-м — символ пузыря доткомов.",
+    "en": "Boo.com burned cash on ads and a heavy site and collapsed in 2000, a symbol of the dot-com bubble."
+   },
+   "tags": [
+    "payments"
+   ]
+  },
+  {
+   "id": "q-gb-3g",
+   "q": {
+    "ru": "Что запустила Hutchison под маркой «3» в 2003-м?",
+    "en": "What did Hutchison launch under the brand '3' in 2003?"
+   },
+   "options": {
+    "ru": [
+     "Первую в Британии сеть 3G",
+     "Первый смартфон",
+     "Спутниковое телевидение",
+     "Кабельный интернет"
+    ],
+    "en": [
+     "Britain's first 3G network",
+     "The first smartphone",
+     "Satellite television",
+     "Cable internet"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "«3» принесла в Британию мобильный интернет третьего поколения: видео и звонки с картинкой.",
+    "en": "Three brought third-generation mobile internet to Britain, with video calls and pictures."
+   },
+   "tags": [
+    "mobile"
+   ]
+  },
+  {
+   "id": "q-gb-friends-reunited",
+   "q": {
+    "ru": "Чем был Friends Reunited до эпохи соцсетей?",
+    "en": "What was Friends Reunited before the social network era?"
+   },
+   "options": {
+    "ru": [
+     "Сайтом знакомств для взрослых",
+     "Форумом для программистов",
+     "Сервисом проката видео",
+     "Сайтом, где искали школьных друзей"
+    ],
+    "en": [
+     "A dating site for adults",
+     "A forum for programmers",
+     "A video rental service",
+     "A site for finding old school friends"
+    ]
+   },
+   "c": 3,
+   "why": {
+    "ru": "Британцы искали там одноклассников; в 2005-м ITV купил сайт за большие деньги, а позже закрыл.",
+    "en": "Britons used it to find old classmates; ITV bought it for a fortune in 2005 and later shut it down."
+   },
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "q-gb-bbm",
+   "q": {
+    "ru": "Как в 2011-м координировались толпы во время лондонских беспорядков?",
+    "en": "How did crowds coordinate during the 2011 London riots?"
+   },
+   "options": {
+    "ru": [
+     "Через открытые форумы",
+     "Через BlackBerry Messenger",
+     "Через электронную почту",
+     "Через радиоприёмники"
+    ],
+    "en": [
+     "Through open forums",
+     "Through BlackBerry Messenger",
+     "Through email",
+     "Through radio sets"
+    ]
+   },
+   "c": 1,
+   "why": {
+    "ru": "Закрытые группы в BBM были недоступны полиции, и после этого мессенджеры стали частью разговора о порядке.",
+    "en": "Private BBM groups were closed to the police, and after that messengers became part of the law-and-order debate."
+   },
+   "tags": [
+    "messengers"
+   ]
+  },
+  {
+   "id": "q-gb-snoopers",
+   "q": {
+    "ru": "Что разрешил британский «закон о шпионаже» 2016 года?",
+    "en": "What did Britain's 2016 'snooper's charter' allow?"
+   },
+   "options": {
+    "ru": [
+     "Отключать сайты без суда",
+     "Читать переписку без ордера",
+     "Хранить историю посещений сайтов",
+     "Блокировать VPN навсегда"
+    ],
+    "en": [
+     "Shutting sites down without a court",
+     "Reading messages without a warrant",
+     "Keeping a log of the sites people visit",
+     "Banning VPNs for good"
+    ]
+   },
+   "c": 2,
+   "why": {
+    "ru": "Investigatory Powers Act обязал провайдеров год хранить, кто и когда заходил на какие сайты.",
+    "en": "The Investigatory Powers Act made providers keep a year of records of who visited which sites."
+   },
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "q-gb-age-check",
+   "q": {
+    "ru": "Что с 2025-го требуют в Британии от сайтов для взрослых?",
+    "en": "What have UK adult sites had to do since 2025?"
+   },
+   "options": {
+    "ru": [
+     "Проверять возраст пользователя",
+     "Платить налог на трафик",
+     "Показывать только британский контент",
+     "Открываться лишь по паспорту в отделении"
+    ],
+    "en": [
+     "Check the user's age",
+     "Pay a traffic tax",
+     "Show only British content",
+     "Open only with a passport at a branch"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "Online Safety Act заставил сайты с контентом 18+ ввести настоящую проверку возраста.",
+    "en": "The Online Safety Act forced 18+ sites to introduce real age verification."
+   },
+   "tags": [
+    "regulation"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "version": 1,
+ "time_limit": null,
+ "questions": [
+  {
+   "id": "q-de-t-online",
+   "q": {
+    "ru": "Что запустила Deutsche Telekom в 1996-м?",
+    "en": "What did Deutsche Telekom launch in 1996?"
+   },
+   "options": {
+    "ru": [
+     "Свою поисковую систему",
+     "Сеть кабельного ТВ",
+     "Первый немецкий смартфон",
+     "T-Online — онлайн-сервис для всех"
+    ],
+    "en": [
+     "Its own search engine",
+     "A cable TV network",
+     "The first German smartphone",
+     "T-Online, an online service for everyone"
+    ]
+   },
+   "c": 3,
+   "why": {
+    "ru": "T-Online принёс немцам почту, новости и форумы в одном окне — ещё на модеме.",
+    "en": "T-Online put mail, news and forums in one window for Germans, back in the modem days."
+   },
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "id": "q-de-dsl",
+   "q": {
+    "ru": "Что принёс T-DSL в немецкие квартиры в 1999-м?",
+    "en": "What did T-DSL bring into German flats in 1999?"
+   },
+   "options": {
+    "ru": [
+     "Бесплатный Wi-Fi в кафе",
+     "Быстрый интернет по телефонному проводу",
+     "Цифровое телевидение",
+     "Мобильную связь 4G"
+    ],
+    "en": [
+     "Free Wi-Fi in cafes",
+     "Fast internet over the phone line",
+     "Digital television",
+     "4G mobile"
+    ]
+   },
+   "c": 1,
+   "why": {
+    "ru": "DSL дал постоянное соединение вместо писка модема, и интернет стал по-настоящему домашним.",
+    "en": "DSL gave a permanent connection instead of modem screeching, and the internet became truly domestic."
+   },
+   "tags": [
+    "hardware"
+   ]
+  },
+  {
+   "id": "q-de-umts",
+   "q": {
+    "ru": "Чем запомнился немецкий аукцион UMTS 2000 года?",
+    "en": "What is remembered about Germany's 2000 UMTS auction?"
+   },
+   "options": {
+    "ru": [
+     "Лицензии 3G ушли за астрономические деньги",
+     "Он был отменён судом",
+     "На нём раздавали телефоны бесплатно",
+     "Он длился один час"
+    ],
+    "en": [
+     "3G licences sold for astronomical sums",
+     "A court cancelled it",
+     "Phones were handed out free",
+     "It lasted one hour"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "Операторы заплатили десятки миллиардов марок за частоты, и это надолго изменило рынок связи.",
+    "en": "Carriers paid tens of billions of marks for the frequencies, which reshaped the market for years."
+   },
+   "tags": [
+    "payments"
+   ]
+  },
+  {
+   "id": "q-de-studivz",
+   "q": {
+    "ru": "На кого был похож StudiVZ, запущенный в 2005-м?",
+    "en": "What was StudiVZ, launched in 2005, modelled on?"
+   },
+   "options": {
+    "ru": [
+     "На YouTube",
+     "На «Википедию»",
+     "На Facebook — но для немецких студентов",
+     "На почтовый клиент"
+    ],
+    "en": [
+     "YouTube",
+     "Wikipedia",
+     "Facebook, but for German students",
+     "An email client"
+    ]
+   },
+   "c": 2,
+   "why": {
+    "ru": "Немецкая соцсеть с «лапкой» вместо лайка выросла до миллионов, а потом уступила Facebook.",
+    "en": "The German network with a paw instead of a like grew to millions, then lost out to Facebook."
+   },
+   "tags": [
+    "social"
+   ]
+  },
+  {
+   "id": "q-de-blocking",
+   "q": {
+    "ru": "Что случилось с немецким законом о блокировке сайтов?",
+    "en": "What happened to Germany's website-blocking law?"
+   },
+   "options": {
+    "ru": [
+     "Его отменили через два года после принятия",
+     "Его расширили на все сайты",
+     "Он так и не вступил в силу",
+     "Он касался только телевидения"
+    ],
+    "en": [
+     "It was scrapped two years after passing",
+     "It was extended to every site",
+     "It never came into force",
+     "It only covered television"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "Закон 2009-го велел провайдерам блокировать сайты по DNS, критики звали это цензурой, и в 2011-м его отменили.",
+    "en": "The 2009 law told providers to block sites at DNS level, critics called it censorship, and it was repealed in 2011."
+   },
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "q-de-netzdg",
+   "q": {
+    "ru": "Зачем в Германии приняли NetzDG в 2017-м?",
+    "en": "Why did Germany pass the NetzDG in 2017?"
+   },
+   "options": {
+    "ru": [
+     "Чтобы следить за школьниками",
+     "Чтобы соцсети быстро удаляли явно незаконные посты",
+     "Чтобы запретить анонимные форумы",
+     "Чтобы ввести налог на рекламу"
+    ],
+    "en": [
+     "To monitor schoolchildren",
+     "To make social networks delete clearly illegal posts fast",
+     "To ban anonymous forums",
+     "To tax online ads"
+    ]
+   },
+   "c": 1,
+   "why": {
+    "ru": "Закон дал соцсетям жёсткие сроки на удаление пожалованного контента и штрафы за нерасторопность.",
+    "en": "The law set tight deadlines for removing reported posts and fined networks that dragged their feet."
+   },
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "q-de-corona",
+   "q": {
+    "ru": "Чем была немецкая Corona-Warn-App?",
+    "en": "What was Germany's Corona-Warn-App?"
+   },
+   "options": {
+    "ru": [
+     "Магазином масок",
+     "Картой вакцинации",
+     "Приложением, что предупреждало о контакте с больным",
+     "Сервисом доставки тестов"
+    ],
+    "en": [
+     "A mask shop",
+     "A vaccination map",
+     "An app warning you about contact with an infected person",
+     "A test delivery service"
+    ]
+   },
+   "c": 2,
+   "why": {
+    "ru": "Через Bluetooth она сообщала о риске заражения, не отправляя данные на сервер.",
+    "en": "It used Bluetooth to warn about exposure risk without sending your data to a server."
+   },
+   "tags": [
+    "mobile"
+   ]
+  },
+  {
+   "id": "q-de-nsa",
+   "q": {
+    "ru": "Что вскрылось в Берлине после разоблачений Сноудена?",
+    "en": "What came to light in Berlin after Snowden's leaks?"
+   },
+   "options": {
+    "ru": [
+     "Что немецкие компании продавали данные",
+     "Что почта Telekom читала письма",
+     "Что парламент вёл свой архив",
+     "Что американцы слушали и канцлера"
+    ],
+    "en": [
+     "That German firms sold data",
+     "That Telekom mail read letters",
+     "That parliament kept its own archive",
+     "That the Americans had tapped the chancellor"
+    ]
+   },
+   "c": 3,
+   "why": {
+    "ru": "Выяснилось, что под наблюдением была и мобильная связь Ангелы Меркель, — скандал гремел месяцами.",
+    "en": "It turned out Angela Merkel's mobile phone had been tapped too, and the scandal ran for months."
+   },
+   "tags": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "q-de-ai-act",
+   "q": {
+    "ru": "Что ввёл ЕС законом об ИИ в 2024-м?",
+    "en": "What did the EU's AI Act introduce in 2024?"
+   },
+   "options": {
+    "ru": [
+     "Правила для ИИ по уровню риска",
+     "Запрет на нейросети в школах",
+     "Обязательную лицензию для программистов",
+     "Налог на каждый запрос к ИИ"
+    ],
+    "en": [
+     "Rules for AI graded by risk",
+     "A ban on neural nets in schools",
+     "A licence required for programmers",
+     "A tax on every AI query"
+    ]
+   },
+   "c": 0,
+   "why": {
+    "ru": "Закон делит системы ИИ по уровню риска: чем опаснее применение, тем строже требования.",
+    "en": "The act sorts AI systems by risk: the more dangerous the use, the stricter the rules."
+   },
+   "tags": [
+    "ai"
+   ]
+  }
+ ]
+}
