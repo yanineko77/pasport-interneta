@@ -81,7 +81,11 @@ def main() -> int:
             if not 1988 <= year <= current_year:
                 warnings.append(f"{code}-{year}: год вне окна, факт пропущен")
                 continue
-            title, blurb = f["event"].strip(), f["blurb"].strip()
+            title = str(f.get("event", "")).strip()
+            blurb = str(f.get("blurb", "")).strip()
+            if not title or not blurb:
+                warnings.append(f"{code}-{year}: нет event/blurb — факт пропущен")
+                continue
             lang = "ru" if CYR.search(title + blurb) else "en"
             tags = []
             unknown = []
