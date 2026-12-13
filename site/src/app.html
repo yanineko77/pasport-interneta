@@ -6,8 +6,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; frame-src 'self' blob:; form-action 'none'; base-uri 'none'; object-src 'none'; worker-src 'none'">
 <style>
 * { box-sizing: border-box; }
-body { background:#c0c0c0; color:#000; font-family:"Times New Roman",Times,serif; margin:0; padding:0; overflow-wrap:break-word; }
-.wrap { max-width:860px; margin:0 auto; background:#ffffe1; border:2px outset #fff; padding:0 0 14px; }
+body { background:#c0c0c0; color:#000; font-family:"Times New Roman",Times,serif; margin:0; padding:0; overflow-wrap:break-word; display:flex; flex-direction:column; min-height:100vh; min-height:100dvh; }
+.wrap { flex:1; width:100%; background:#ffffe1; border:2px outset #fff; padding:0 0 14px; }
 .topbar { background:#000080; color:#ffff00; padding:6px; text-align:center; font-family:Arial,sans-serif; font-size:13px; font-weight:bold; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:4px 8px; }
 .topbar select { font-family:Arial,sans-serif; font-size:12px; background:#fff; color:#000; margin-left:0; }
 .inner { padding:0 16px; }
@@ -37,7 +37,8 @@ button:focus-visible { outline:2px solid #000080; outline-offset:1px; }
 .resultbox { border:2px solid #000080; background:#fff; padding:8px 10px; font-size:14px; line-height:1.5; }
 .resultbox b { font-family:"Courier New",monospace; color:#000080; }
 .summary { margin-top:6px; padding-top:6px; border-top:2px groove #c0c0c0; }
-iframe { width:100%; height:min(72vh, 640px); border:2px inset #808080; background:#fff; margin-top:8px; }
+iframe { width:100%; height:min(85vh, 1100px); height:min(85dvh, 1100px); border:2px inset #808080; background:#fff; margin-top:8px; }
+@media (min-width:1100px) { input[type=text], input[type=date], input[type=number], select.field { width:380px; } }
 .actions { margin-top:8px; display:flex; flex-wrap:wrap; gap:6px; }
 .nextbody { font-size:14px; line-height:1.5; }
 .nextbody ol { margin:6px 0; padding-left:24px; }
